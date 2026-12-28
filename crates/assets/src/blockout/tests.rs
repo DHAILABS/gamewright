@@ -3347,6 +3347,7 @@ fn route_marks_give_routes_in_waypoint_order_with_pauses() -> Result<(), String>
     Ok(())
 }
 
+#[test]
 fn relief_height_parallax_and_model_surfaces_validate_roundtrip_and_keep_glb_identical()
 -> Result<(), String> {
     let base: Plan = serde_json::from_value(json!({

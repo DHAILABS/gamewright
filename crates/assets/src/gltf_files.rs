@@ -40,7 +40,8 @@ pub(crate) fn external(source: &str, uri: &str) -> Result<String, String> {
         .join(name.as_ref())
         .to_str()
         .ok_or("non-UTF8 path")?
-        .into())
+        // Names inside a document have forward slashes on every system.
+        .replace(std::path::MAIN_SEPARATOR, "/"))
 }
 
 type Document<'a> = (Value, Option<std::borrow::Cow<'a, [u8]>>);
