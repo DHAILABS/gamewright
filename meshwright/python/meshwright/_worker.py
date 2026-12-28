@@ -8,7 +8,6 @@ import inspect
 import json
 
 from meshwright._version import stamp as _version_stamp
-import resource
 import sys
 import time
 import traceback
@@ -52,6 +51,8 @@ ADDRESS_SPACE_BACKSTOP_BYTES = 16 * 1024 * 1024 * 1024  # 16 GiB
 
 
 def _lower_limit(which: int, limit: int) -> None:
+    import resource
+
     try:
         soft, hard = resource.getrlimit(which)
     except (OSError, ValueError):
@@ -69,10 +70,12 @@ def _apply_memory_limit() -> None:
     """Set the 2 GiB limit and record which one holds (slice 38, item 1): `RLIMIT_DATA` where the
     kernel enforces it, else `RLIMIT_AS` at 2 GiB as before slice 35 (gVisor does not enforce
     `RLIMIT_DATA`, so the container's cap killed the build without the worker's own error)."""
-    from meshwright._memlimit import apply_memory_limit
-
     global _MEMORY_LIMIT
-    _MEMORY_LIMIT = apply_memory_limit(MEMORY_LIMIT_BYTES, ADDRESS_SPACE_BACKSTOP_BYTES, _lower_limit)
+    # Windows has no such limits, so there the report names none.
+    if sys.platform != "win32":
+        from meshwright._memlimit import apply_memory_limit
+
+        _MEMORY_LIMIT = apply_memory_limit(MEMORY_LIMIT_BYTES, ADDRESS_SPACE_BACKSTOP_BYTES, _lower_limit)
 
     # Slice 34: on an abort (memory) or the runner's SIGUSR1 (time), write the script's stack to
     # stderr, so the runner can name the call and the part that was running (meshwright._where).

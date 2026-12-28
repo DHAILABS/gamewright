@@ -152,6 +152,9 @@ fn server() -> Result<Option<Vec<String>>> {
     };
     Ok(Some(vec![
         python.to_string_lossy().into_owned(),
+        // UTF-8 for every file and pipe, on Windows too.
+        "-X".into(),
+        "utf8".into(),
         "-m".into(),
         "meshwright.cli".into(),
         "mcp".into(),
@@ -186,7 +189,7 @@ pub fn command(args: &[String]) -> Result<()> {
         }
     };
     let status = Command::new(python)
-        .args(["-m", "meshwright.cli"])
+        .args(["-X", "utf8", "-m", "meshwright.cli"])
         .args(args)
         .env("MESHWRIGHT_LIBRARY", library()?)
         .status()?;

@@ -16,6 +16,11 @@ from typing import Sequence
 
 def kill_group(proc: subprocess.Popen[str]) -> None:
     """Kill `proc`'s process group (it leads one) and `proc` itself."""
+    if os.name != "posix":
+        # Windows: the process and everything it started.
+        subprocess.run(["taskkill", "/F", "/T", "/PID", str(proc.pid)], capture_output=True)
+        proc.kill()
+        return
     try:
         os.killpg(proc.pid, signal.SIGKILL)
     except (ProcessLookupError, PermissionError):
@@ -35,6 +40,9 @@ def run_in_group(cmd: Sequence[str], timeout: float | None) -> subprocess.Comple
         stdout=subprocess.PIPE,
         stderr=subprocess.PIPE,
         text=True,
+        encoding="utf-8",
+        errors="replace",
+        env=dict(os.environ, PYTHONUTF8="1"),
         start_new_session=posix,
     )
     try:
@@ -48,17 +56,12 @@ def run_in_group(cmd: Sequence[str], timeout: float | None) -> subprocess.Comple
                 time.sleep(0.3)
             except (ProcessLookupError, PermissionError):
                 pass
-            kill_group(proc)
-        else:
-            proc.kill()
+        kill_group(proc)
         out, err = proc.communicate()
         exc.output, exc.stderr = out, err
         raise
     except BaseException:
-        if posix:
-            kill_group(proc)
-        else:
-            proc.kill()
+        kill_group(proc)
         proc.wait()
         raise
     return subprocess.CompletedProcess(list(cmd), proc.returncode, out, err)
