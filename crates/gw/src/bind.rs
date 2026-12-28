@@ -31,8 +31,7 @@ pub fn bind(project: &Path, change: bool) -> Result<PathBuf> {
     #[cfg(unix)]
     std::os::unix::fs::symlink(&target, &tmp)?;
     #[cfg(windows)]
-    std::os::windows::fs::symlink_dir(&target, &tmp)
-        .map_err(|e| format!("SDK link failed, enable Windows Developer Mode for symlinks. {e}"))?;
+    link(&target, &tmp)?;
     #[cfg(windows)]
     if path.is_symlink() {
         fs::remove_dir(&path)?;
@@ -45,6 +44,29 @@ pub fn bind(project: &Path, change: bool) -> Result<PathBuf> {
         return Err(e.into());
     }
     Ok(target)
+}
+/// A junction needs no special rights. It can't reach another computer, so an
+/// engine on a network drive gets a symbolic link.
+#[cfg(windows)]
+fn link(target: &Path, at: &Path) -> Result<()> {
+    use std::os::windows::process::CommandExt;
+    let plain = target.to_string_lossy().into_owned();
+    let plain = plain.strip_prefix(r"\\?\").unwrap_or(&plain);
+    let made = std::process::Command::new("cmd")
+        .raw_arg(format!(r#"/D /C mklink /J "{}" "{plain}""#, at.display()))
+        .output();
+    if made.is_ok_and(|out| out.status.success()) && at.join("tools").is_dir() {
+        return Ok(());
+    }
+    let _ = fs::remove_dir(at);
+    std::os::windows::fs::symlink_dir(target, at).map_err(|e| {
+        format!(
+            "Could not link {} to the engine in {plain}: {e}. Keep both on a local NTFS drive, \
+             or switch on Developer Mode in the Windows settings and try again.",
+            at.display()
+        )
+        .into()
+    })
 }
 pub fn ensure(project: &Path) -> Result<()> {
     let manifest = project.join("Cargo.toml");

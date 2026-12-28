@@ -267,6 +267,11 @@ impl Place {
         use std::sync::atomic::Ordering::Relaxed;
         static MOST: std::sync::LazyLock<usize> =
             std::sync::LazyLock::new(|| thread::available_parallelism().map_or(2, |n| (n.get() / 3).max(2)));
+        // Tests run side by side, and each counts on the workers of its own queue.
+        if cfg!(test) {
+            WORKING.fetch_add(1, Relaxed);
+            return Some(Self);
+        }
         WORKING.fetch_update(Relaxed, Relaxed, |n| (n < *MOST).then_some(n + 1)).ok().map(|_| Self)
     }
 }

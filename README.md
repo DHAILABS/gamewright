@@ -16,7 +16,7 @@ You need [Rust](https://rustup.rs) 1.95 or newer, [Python](https://www.python.or
 
 - **Linux:** a C linker, `pkg-config` and the PulseAudio development files. On Ubuntu or Debian: `sudo apt install build-essential pkg-config libpulse-dev`.
 - **macOS:** the Xcode command line tools, `xcode-select --install`.
-- **Windows:** the Visual Studio C++ build tools, and Developer Mode switched on so that `gw` can create links.
+- **Windows:** the Visual Studio C++ build tools.
 
 Then clone the repository, or download [the ZIP](https://gamewright.app/) and unpack it. Both hold the same files, for every system.
 

@@ -28,7 +28,7 @@ impl Environment {
             if light
                 .breaks
                 .as_ref()
-                .is_some_and(|name| name.is_absolute() || name.to_string_lossy().trim().is_empty())
+                .is_some_and(|name| name.has_root() || name.to_string_lossy().trim().is_empty())
             {
                 return Err("light.breaks needs a relative grey PNG path".into());
             }

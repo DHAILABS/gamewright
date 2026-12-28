@@ -407,7 +407,7 @@ impl Environment {
             return Err("sky colours must be non-negative".into());
         }
         if let Some(path) = self.sky.as_ref().and_then(|s| s.panorama.as_ref())
-            && (path.is_absolute() || path.to_string_lossy().trim().is_empty())
+            && (path.has_root() || path.to_string_lossy().trim().is_empty())
         {
             return Err("sky.panorama requires a non-empty relative path".into());
         }

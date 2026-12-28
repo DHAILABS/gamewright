@@ -11,7 +11,7 @@ use std::{
 /// Require a regular file under the canonical project root, including after
 /// resolving symbolic links. All returned paths are local.
 pub fn resolve(root: &Path, name: &str) -> Result<PathBuf, String> {
-    if Path::new(name).is_absolute() {
+    if Path::new(name).has_root() {
         return Err("expected a project-relative source".into());
     }
     let path = root

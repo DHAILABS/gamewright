@@ -39,9 +39,12 @@ def install(binary, docs=False):
     base = HOME / ".gamewright" / "local"
     cargo = HOME / ".cargo" / "bin"
     name = "gw.exe" if WINDOWS else "gw"
-    launcher = cargo / ("gw.cmd" if WINDOWS else "gw")
-    if launcher.is_symlink() or (launcher.exists() and MARKER not in launcher.read_bytes()[:150]):
-        raise ValueError(f"Leaving the existing launcher at {launcher} unchanged")
+    # On Windows, gw.cmd serves cmd and PowerShell. Git Bash, where assistants
+    # run their commands, only finds the plain one.
+    names = ["gw", "gw.cmd"] if WINDOWS else ["gw"]
+    for launcher in (cargo / n for n in names):
+        if launcher.is_symlink() or (launcher.exists() and MARKER not in launcher.read_bytes()[:150]):
+            raise ValueError(f"Leaving the existing launcher at {launcher} unchanged")
     base.mkdir(parents=True, exist_ok=True)
     cargo.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory(dir=base) as work:
@@ -67,21 +70,29 @@ def install(binary, docs=False):
             raise ValueError(f"Modified SDK at {sdk}, leaving it unchanged")
     verify(sdk / name, sdk)
     header = MARKER.decode() + " - " + LOCAL.decode()
+    texts = {}
     if WINDOWS:
-        text = (f'@echo off\r\nrem {header}\r\nsetlocal\r\n'
+        # The backslashes keep the engine's path the same from every shell.
+        texts["gw"] = (f'#!/bin/sh\n# {header}\n'
+                       f'export GW_ENGINE_ROOT="$USERPROFILE\\\\.gamewright\\\\local\\\\{fingerprint}"\n'
+                       'unset GW_INSTALLATION_ID\nexec "$GW_ENGINE_ROOT\\\\gw.exe" "$@"\n')
+        texts["gw.cmd"] = (f'@echo off\r\nrem {header}\r\nsetlocal\r\n'
                 f'set "GW_ENGINE_ROOT=%USERPROFILE%\\.gamewright\\local\\{fingerprint}"\r\n'
                 'set "GW_INSTALLATION_ID="\r\n"%GW_ENGINE_ROOT%\\gw.exe" %*\r\n')
     else:
-        text = (f'#!/bin/sh\n# {header}\n'
+        texts["gw"] = (f'#!/bin/sh\n# {header}\n'
                 f'export GW_ENGINE_ROOT="$HOME/.gamewright/local/{fingerprint}"\n'
                 'unset GW_INSTALLATION_ID\nexec "$GW_ENGINE_ROOT/gw" "$@"\n')
     with tempfile.TemporaryDirectory(dir=cargo) as tmp:
-        candidate = Path(tmp) / launcher.name
-        candidate.write_bytes(text.encode())
-        candidate.chmod(0o700)
-        os.replace(candidate, launcher)
-    print(json.dumps(dict(launcher=str(launcher), root=str(sdk), revision=fingerprint,
-                          on_path=shutil.which("gw") == str(launcher))))
+        for file in names:
+            candidate = Path(tmp) / file
+            candidate.write_bytes(texts[file].encode())
+            candidate.chmod(0o700)
+        for file in names:
+            os.replace(Path(tmp) / file, cargo / file)
+    found = shutil.which("gw")
+    print(json.dumps(dict(launcher=str(cargo / names[-1]), root=str(sdk), revision=fingerprint,
+                          on_path=found is not None and Path(found).parent == cargo)))
 
 
 if __name__ == "__main__":
