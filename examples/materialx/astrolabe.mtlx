@@ -1,0 +1,125 @@
+<?xml version="1.0"?>
+<materialx version="1.39">
+  <surfacematerial name="astrolabe" type="material">
+    <input name="surfaceshader" type="surfaceshader" nodename="finish" />
+  </surfacematerial>
+  <multiply name="circuits" type="float">
+    <input name="in1" type="float" nodename="longitude" />
+    <input name="in2" type="float" value="75.39822360000001" />
+  </multiply>
+  <time name="clock" type="float">
+  </time>
+  <texcoord name="coordinates" type="vector2">
+  </texcoord>
+  <remap name="dusk" type="float">
+    <input name="in" type="float" nodename="dusk_sin" />
+    <input name="inhigh" type="float" value="1" />
+    <input name="inlow" type="float" value="-1" />
+  </remap>
+  <sin name="dusk_sin" type="float">
+    <input name="in" type="float" nodename="motion" />
+  </sin>
+  <mix name="enamel" type="color3">
+    <input name="bg" type="color3" nodename="metalwork" />
+    <input name="fg" type="color3" value="0.008, 0.42, 0.35" />
+    <input name="mix" type="float" nodename="facets" />
+  </mix>
+  <invert name="facets" type="float">
+    <input name="in" type="float" nodename="rune" />
+  </invert>
+  <gltf_pbr name="finish" type="surfaceshader">
+    <input name="base_color" type="color3" nodename="enamel" />
+    <input name="emissive" type="color3" nodename="spellfire" />
+    <input name="metallic" type="float" nodename="radial" />
+    <input name="normal" type="vector3" nodename="relief" />
+    <input name="roughness" type="float" value="0.245" />
+  </gltf_pbr>
+  <constant name="gw_spell" type="float">
+    <input name="value" type="float" value="2.5" />
+  </constant>
+  <absval name="horizontal" type="float">
+    <input name="in" type="float" nodename="weft" />
+  </absval>
+  <multiply name="intensity" type="float">
+    <input name="in1" type="float" nodename="luminous" />
+    <input name="in2" type="float" nodename="gw_spell" />
+  </multiply>
+  <max name="intersection" type="float">
+    <input name="in1" type="float" nodename="horizontal" />
+    <input name="in2" type="float" nodename="vertical" />
+  </max>
+  <extract name="latitude" type="float">
+    <input name="in" type="vector2" nodename="coordinates" />
+    <input name="index" type="integer" value="1" />
+  </extract>
+  <extract name="longitude" type="float">
+    <input name="in" type="vector2" nodename="coordinates" />
+    <input name="index" type="integer" value="0" />
+  </extract>
+  <multiply name="luminous" type="float">
+    <input name="in1" type="float" nodename="facets" />
+    <input name="in2" type="float" nodename="dusk" />
+  </multiply>
+  <mix name="metalwork" type="color3">
+    <input name="bg" type="color3" value="0.007, 0.033, 0.038" />
+    <input name="fg" type="color3" value="1.0, 0.5, 0.09" />
+    <input name="mix" type="float" nodename="radial" />
+  </mix>
+  <add name="motif" type="float">
+    <input name="in1" type="float" nodename="radial" />
+    <input name="in2" type="float" nodename="facets" />
+  </add>
+  <add name="motion" type="float">
+    <input name="in1" type="float" nodename="steps" />
+    <input name="in2" type="float" nodename="phase" />
+  </add>
+  <absval name="outlines" type="float">
+    <input name="in" type="float" nodename="unlace" />
+  </absval>
+  <multiply name="phase" type="float">
+    <input name="in1" type="float" nodename="clock" />
+    <input name="in2" type="float" value="2.094395" />
+  </multiply>
+  <invert name="radial" type="float">
+    <input name="in" type="float" nodename="stroke" />
+  </invert>
+  <bump name="relief" type="vector3">
+    <input name="height" type="float" nodename="motif" />
+    <input name="scale" type="float" value="0.0032" />
+  </bump>
+  <multiply name="ribbons" type="float">
+    <input name="in1" type="float" nodename="latitude" />
+    <input name="in2" type="float" value="53.40707505" />
+  </multiply>
+  <smoothstep name="rune" type="float">
+    <input name="high" type="float" value="0.46" />
+    <input name="in" type="float" nodename="intersection" />
+    <input name="low" type="float" value="0.27" />
+  </smoothstep>
+  <multiply name="spellfire" type="color3">
+    <input name="in1" type="color3" value="0.008, 1.0, 0.6" />
+    <input name="in2" type="float" nodename="intensity" />
+  </multiply>
+  <multiply name="steps" type="float">
+    <input name="in1" type="float" nodename="latitude" />
+    <input name="in2" type="float" value="16" />
+  </multiply>
+  <smoothstep name="stroke" type="float">
+    <input name="high" type="float" value="0.062" />
+    <input name="in" type="float" nodename="outlines" />
+    <input name="low" type="float" value="0.017" />
+  </smoothstep>
+  <add name="unlace" type="float">
+    <input name="in1" type="float" nodename="intersection" />
+    <input name="in2" type="float" value="-0.835" />
+  </add>
+  <absval name="vertical" type="float">
+    <input name="in" type="float" nodename="warp" />
+  </absval>
+  <sin name="warp" type="float">
+    <input name="in" type="float" nodename="ribbons" />
+  </sin>
+  <sin name="weft" type="float">
+    <input name="in" type="float" nodename="circuits" />
+  </sin>
+</materialx>

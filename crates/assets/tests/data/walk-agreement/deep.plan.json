@@ -1,0 +1,180 @@
+{
+  "version": 1,
+  "unit": 0.05,
+  "palette": {
+    "stone": [
+      0.3,
+      0.3,
+      0.3
+    ]
+  },
+  "terrain": {
+    "zone": "walk-agreement",
+    "travel": "walk-test",
+    "file": "deep.ground",
+    "scene": "walk.scene",
+    "materials": [
+      "stone"
+    ]
+  },
+  "steps": [
+    {
+      "op": "mark",
+      "kind": "spawn",
+      "at": [
+        10,
+        0,
+        10
+      ]
+    },
+    {
+      "op": "mark",
+      "kind": "site:Chamber",
+      "at": [
+        170,
+        50,
+        90
+      ]
+    },
+    {
+      "op": "add",
+      "min": [
+        20,
+        5,
+        0
+      ],
+      "max": [
+        60,
+        7,
+        20
+      ],
+      "paint": "stone"
+    },
+    {
+      "op": "add",
+      "min": [
+        60,
+        10,
+        0
+      ],
+      "max": [
+        80,
+        12,
+        20
+      ],
+      "paint": "stone"
+    },
+    {
+      "op": "add",
+      "min": [
+        80,
+        15,
+        0
+      ],
+      "max": [
+        100,
+        17,
+        20
+      ],
+      "paint": "stone"
+    },
+    {
+      "op": "add",
+      "min": [
+        100,
+        20,
+        0
+      ],
+      "max": [
+        120,
+        22,
+        20
+      ],
+      "paint": "stone"
+    },
+    {
+      "op": "add",
+      "min": [
+        140,
+        48,
+        60
+      ],
+      "max": [
+        200,
+        50,
+        120
+      ],
+      "paint": "stone"
+    },
+    {
+      "op": "add",
+      "min": [
+        140,
+        110,
+        60
+      ],
+      "max": [
+        200,
+        112,
+        120
+      ],
+      "paint": "stone"
+    },
+    {
+      "op": "add",
+      "min": [
+        140,
+        50,
+        60
+      ],
+      "max": [
+        160,
+        110,
+        120
+      ],
+      "paint": "stone"
+    },
+    {
+      "op": "add",
+      "min": [
+        180,
+        50,
+        60
+      ],
+      "max": [
+        200,
+        110,
+        120
+      ],
+      "paint": "stone"
+    },
+    {
+      "op": "add",
+      "min": [
+        160,
+        50,
+        60
+      ],
+      "max": [
+        180,
+        110,
+        80
+      ],
+      "paint": "stone"
+    },
+    {
+      "op": "add",
+      "min": [
+        160,
+        50,
+        100
+      ],
+      "max": [
+        180,
+        110,
+        120
+      ],
+      "paint": "stone"
+    }
+  ]
+}

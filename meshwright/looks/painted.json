@@ -1,0 +1,48 @@
+{
+  "name": "painted",
+  "labels": [
+    "painted",
+    "hand-painted",
+    "painterly",
+    "brushwork",
+    "warm",
+    "fantasy",
+    "unlit",
+    "stylized"
+  ],
+  "description": "Unlit hand-painted brushwork with warm-lit and cool-shadowed colour shifts and bright bevel edge highlights.",
+  "good_for": "Fantasy props, RPG towns, and cozy stylized worlds with baked texture lighting.",
+  "preset": "painted",
+  "dials": {
+    "detail": 0.25,
+    "light": 1.0,
+    "bands": 0.0,
+    "band_softness": 0.0,
+    "outline": 0.0,
+    "strokes": 0.5,
+    "edges": 0.6,
+    "warmth": 0.5,
+    "rim": 0.0,
+    "shadow_amount": 0.0,
+    "shadow": "#3a4a6a",
+    "saturation": 0.5,
+    "contrast": 0.5,
+    "value": 0.5,
+    "gloss": 0.0,
+    "rounding": 0.003,
+    "simplify": 0.0,
+    "light_dir": "up left front",
+    "outline_color": "#1d1b22"
+  },
+  "look_measured": {
+    "mean_saturation": 0.3371,
+    "value_contrast": 0.549,
+    "outline_width_px": 0.0,
+    "crevice_darkness": 0.5616,
+    "gloss": 0.2752
+  },
+  "pictures": {
+    "probe": "pictures/painted_probe.png",
+    "chest": "pictures/painted_chest.png"
+  }
+}

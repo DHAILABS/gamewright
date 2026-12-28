@@ -1,0 +1,23 @@
+[workspace]
+exclude = [".gw/engine"]
+[package]
+name = "gw-__NAME__"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+gw-play = { path = __PLAY__, features = ["cinema"] }
+
+[profile.dev]
+debug = 0
+[profile.dev.package.gw-play]
+opt-level = 2
+[profile.dev.package.gw-scene]
+opt-level = 2
+[profile.dev.package.png]
+opt-level = 3
+[profile.dev.package.world-viewer]
+opt-level = 2
+[profile.dev.package.gw-spatial]
+opt-level = 2

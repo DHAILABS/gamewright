@@ -1,0 +1,12 @@
+[package]
+name = "meshwright-py"
+version.workspace = true
+edition.workspace = true
+
+[lib]
+name = "_core"
+crate-type = ["cdylib"]
+
+[dependencies]
+meshwright-core = { path = "../meshwright-core" }
+pyo3 = { version = "0.24", features = ["abi3-py312"] }

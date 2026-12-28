@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gamewright • Runtime reference</title>
+<style>
+:root{color-scheme:dark;--mint:#8ee2c6;--dim:#a8b8c0;--line:#263f49}
+body{font:16px/1.55 system-ui,sans-serif;color:#e5eff0;background:#0a151d;margin:0}
+main{margin:auto;max-width:990px;padding:30px clamp(18px,5vw,64px)}
+header{position:sticky;top:0;background:#0a151df5;padding:12px 0 18px;border-bottom:1px solid var(--line)}
+strong{color:var(--mint);letter-spacing:.18em;font-size:12px}
+h1{font-weight:550;letter-spacing:-.025em;margin:6px 0 10px;font-size:clamp(24px,5vw,36px)}
+input,button{font:inherit;background:#10232e;border:1px solid #42606b;border-radius:6px;color:inherit}
+input{display:block;box-sizing:border-box;width:100%;padding:12px 15px}
+button{padding:4px 11px;margin:12px 4px 0 0;cursor:pointer;font-size:14px}
+button:hover,input:focus,button:focus{outline:2px solid var(--mint)}
+article{padding:16px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+h2{color:var(--mint);font:600 16px/1.42 ui-monospace,monospace;margin:4px 0 8px}
+code{white-space:pre-wrap;color:#e5c7a7;font-size:14px}
+p,small{color:var(--dim);margin:7px 0 0}
+small{display:block}
+</style>
+<main>
+<strong>GAMEWRIGHT &nbsp; / &nbsp; SDK</strong>
+<h1>Runtime reference</h1>
+<header>
+<input type="search" id="query" autofocus aria-label="Search API" placeholder="Search names, signatures and summaries">
+<nav aria-label="Examples">
+<button>foot_contacts</button><button>Vfx</button><button>Director</button>
+<button>Optics</button><button>auto_lod</button><button>session::Client</button>
+</nav>
+<small role="status" id="status"></small>
+</header>
+<section id="results"></section>
+<button id="more">Show more</button>
+</main>
+<script type="application/json" id="index">__ITEMS__</script>
+<script>
+const data=JSON.parse(document.querySelector('#index').textContent)
+const query=document.querySelector('#query'),results=document.querySelector('#results'),more=document.querySelector('#more')
+const text=data.map(item=>[item.path,item.signature,item.summary].join(' ').toLowerCase())
+let matches=[],shown=0
+function append(){
+  const end=Math.min(shown+60,matches.length)
+  for(const i of matches.slice(shown,end)){
+    const item=data[i],article=document.createElement('article')
+    for(const [tag,value] of [['small',item.kind],['h2',item.path],['code',item.signature],['p',item.summary]]){
+      if(!value)continue
+      const el=document.createElement(tag)
+      el.textContent=value
+      article.append(el)
+    }
+    results.append(article)
+  }
+  shown=end
+  more.hidden=shown>=matches.length
+  document.querySelector('#status').textContent=matches.length
+    ? 'Showing '+shown+' of '+matches.length+' matches'
+    : 'No matches. Try a shorter name or remove a term.'
+}
+function search(){
+  const terms=query.value.toLowerCase().trim().split(/\s+/)
+  matches=text.map((_,i)=>i).filter(i=>terms.every(term=>text[i].includes(term)))
+  shown=0
+  results.replaceChildren()
+  append()
+  window.scrollTo(0,0)
+}
+query.oninput=search
+for(const button of document.querySelectorAll('nav button')){
+  button.onclick=()=>{query.value=button.textContent;search();query.focus()}
+}
+more.onclick=append
+search()
+</script>
+</html>

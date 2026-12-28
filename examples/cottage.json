@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "initial": { "stock": 30, "required": 12, "carriers": 0 },
+  "commands": [
+    { "tick": 61, "command": { "set_carriers": { "count": 2 } } }
+  ],
+  "checkpoints": [0, 60, 61, 66, 120]
+}

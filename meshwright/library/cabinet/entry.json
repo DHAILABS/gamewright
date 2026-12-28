@@ -1,0 +1,50 @@
+{
+  "name": "cabinet",
+  "kind": "asset",
+  "description": "Wooden wall cabinet with a side-hinged cupboard door, brass knob, sliding lower drawer with pull, interior shelf, and a top attachment socket.",
+  "tags": [
+    "furniture",
+    "cabinet",
+    "wood",
+    "brass",
+    "hinge",
+    "slider",
+    "socket",
+    "storage"
+  ],
+  "size_m": {
+    "width": 0.56,
+    "height": 0.76,
+    "depth": 0.344
+  },
+  "triangles": 160,
+  "parts": [
+    "base",
+    "top",
+    "side_left",
+    "side_right",
+    "back",
+    "divider",
+    "shelf",
+    "door_panel",
+    "door_knob",
+    "drawer_box",
+    "drawer_front",
+    "drawer_pull"
+  ],
+  "joints": [
+    "door",
+    "drawer"
+  ],
+  "sockets": [
+    "top_mount"
+  ],
+  "palette": [
+    "#7a5434",
+    "#6b492c",
+    "#926842",
+    "#c8a246"
+  ],
+  "added": "2026-12-04",
+  "source": "examples/cabinet.py - slice 3 reference example"
+}

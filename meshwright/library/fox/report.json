@@ -1,0 +1,610 @@
+{
+  "ok": true,
+  "clean": true,
+  "asset": "fox",
+  "seed": 0,
+  "triangles": 33474,
+  "budget": 42000,
+  "size_m": {
+    "width": 0.3396,
+    "height": 0.4559,
+    "depth": 0.4368
+  },
+  "bounds_m": {
+    "min": [
+      -0.2178,
+      -0.0026,
+      -0.2255
+    ],
+    "max": [
+      0.1218,
+      0.4533,
+      0.2113
+    ]
+  },
+  "parts": [
+    {
+      "name": "body",
+      "path": "fox/body",
+      "triangles": 2600,
+      "color": {
+        "name": "under",
+        "hex": "#8a3b1b"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.1097,
+          -0.0015,
+          -0.1397
+        ],
+        "max": [
+          0.1094,
+          0.4217,
+          0.1758
+        ]
+      },
+      "uv_charts": 125,
+      "uv_stretch": 1.187
+    },
+    {
+      "name": "tail",
+      "path": "fox/tail",
+      "triangles": 900,
+      "color": {
+        "name": "under",
+        "hex": "#8a3b1b"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.1862,
+          -0.0026,
+          -0.1932
+        ],
+        "max": [
+          0.0392,
+          0.1007,
+          0.1955
+        ]
+      },
+      "uv_charts": 20,
+      "uv_stretch": 1.3471
+    },
+    {
+      "name": "ear_left",
+      "path": "fox/ear_left",
+      "triangles": 220,
+      "color": {
+        "name": "black",
+        "hex": "#2a201b"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.0011,
+          0.3811,
+          0.0336
+        ],
+        "max": [
+          0.0557,
+          0.4532,
+          0.0614
+        ]
+      },
+      "uv_charts": 20,
+      "uv_stretch": 1.0017
+    },
+    {
+      "name": "ear_right",
+      "path": "fox/ear_right",
+      "triangles": 220,
+      "color": {
+        "name": "black",
+        "hex": "#2a201b"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.0559,
+          0.3813,
+          0.0337
+        ],
+        "max": [
+          -0.0014,
+          0.4533,
+          0.0616
+        ]
+      },
+      "uv_charts": 13,
+      "uv_stretch": 1.0018
+    },
+    {
+      "name": "coat",
+      "path": "fox/coat",
+      "triangles": 22088,
+      "color": {
+        "name": "fur",
+        "hex": "#b9562a"
+      },
+      "colors": [
+        {
+          "name": "fur",
+          "hex": "#b9562a"
+        },
+        {
+          "name": "white",
+          "hex": "#ebe4d8"
+        },
+        {
+          "name": "black",
+          "hex": "#2a201b"
+        }
+      ],
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.1235,
+          0.0008,
+          -0.154
+        ],
+        "max": [
+          0.1218,
+          0.4248,
+          0.1658
+        ]
+      },
+      "uv_charts": 1,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "brush",
+      "path": "fox/brush",
+      "triangles": 6822,
+      "color": {
+        "name": "fur",
+        "hex": "#b9562a"
+      },
+      "colors": [
+        {
+          "name": "fur",
+          "hex": "#b9562a"
+        },
+        {
+          "name": "white",
+          "hex": "#ebe4d8"
+        }
+      ],
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.2178,
+          -0.0008,
+          -0.2255
+        ],
+        "max": [
+          0.0867,
+          0.1228,
+          0.2113
+        ]
+      },
+      "uv_charts": 1,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "eye_l",
+      "path": "fox/eye_l",
+      "triangles": 100,
+      "color": {
+        "name": "eye",
+        "hex": "#c98a2a"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.0197,
+          0.3717,
+          0.1077
+        ],
+        "max": [
+          0.0403,
+          0.3923,
+          0.1283
+        ]
+      },
+      "uv_charts": 10,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "pupil_l",
+      "path": "fox/pupil_l",
+      "triangles": 60,
+      "color": {
+        "name": "pupil",
+        "hex": "#16110e"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.0302,
+          0.3739,
+          0.1229
+        ],
+        "max": [
+          0.0368,
+          0.3901,
+          0.1311
+        ]
+      },
+      "uv_charts": 10,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "eye_r",
+      "path": "fox/eye_r",
+      "triangles": 100,
+      "color": {
+        "name": "eye",
+        "hex": "#c98a2a"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.0403,
+          0.3717,
+          0.1077
+        ],
+        "max": [
+          -0.0197,
+          0.3923,
+          0.1283
+        ]
+      },
+      "uv_charts": 10,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "pupil_r",
+      "path": "fox/pupil_r",
+      "triangles": 60,
+      "color": {
+        "name": "pupil",
+        "hex": "#16110e"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.0368,
+          0.3739,
+          0.1229
+        ],
+        "max": [
+          -0.0302,
+          0.3901,
+          0.1311
+        ]
+      },
+      "uv_charts": 10,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "nose",
+      "path": "fox/nose",
+      "triangles": 80,
+      "color": {
+        "name": "nose",
+        "hex": "#1c1715"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.0113,
+          0.3455,
+          0.1652
+        ],
+        "max": [
+          0.0113,
+          0.3625,
+          0.1848
+        ]
+      },
+      "uv_charts": 7,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "whiskers",
+      "path": "fox/whiskers",
+      "triangles": 224,
+      "color": {
+        "name": "whisker",
+        "hex": "#efe9df"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.0643,
+          0.3244,
+          0.1505
+        ],
+        "max": [
+          0.0643,
+          0.3479,
+          0.168
+        ]
+      },
+      "uv_charts": 30,
+      "uv_stretch": 1.0
+    }
+  ],
+  "joints": [],
+  "sockets": [],
+  "textures": [],
+  "texture_bytes": 1728573,
+  "clips": [
+    {
+      "name": "idle",
+      "seconds": 2.4,
+      "keys": 6,
+      "loop": true,
+      "below_ground_m": 0.0026,
+      "foot_slide_m": null,
+      "loop_diff_deg": 0.0,
+      "loop_diff_m": 0.0,
+      "floating_clusters": 1
+    }
+  ],
+  "library": [],
+  "errors": [],
+  "warnings": [],
+  "files": {
+    "report": "report.json",
+    "sheet": "sheet.png"
+  },
+  "timings_ms": {
+    "script": 546.246,
+    "mesh": 1133.6437,
+    "bake": 976.1234,
+    "bake_stages": {
+      "atlas": 80.8972,
+      "bvh": 0.872,
+      "edges": 146.0058,
+      "raster": 28.0171,
+      "bake_from_bvh": 6.8288,
+      "masks": 334.6028,
+      "compose": 143.1595,
+      "dilate": 152.3726,
+      "encode": 43.296
+    },
+    "render": 1571.1545,
+    "render_tiles": {
+      "view": 1247.2476,
+      "front left": 751.0868,
+      "front": 590.2434,
+      "left": 820.8232,
+      "back right": 778.564,
+      "top": 844.4609,
+      "parts": 53.8943,
+      "maps": 0.9366,
+      "pbr: front left": 117.6927,
+      "film idle": 314.2576
+    },
+    "encode": 5.4798,
+    "export": 55.0985,
+    "total": 4295.7811
+  },
+  "rig": {
+    "skeletons": [
+      {
+        "name": "fox_rig",
+        "root": "hips",
+        "bones": [
+          "hips",
+          "chest",
+          "neck",
+          "head",
+          "ear_l",
+          "ear_r",
+          "tail1",
+          "tail2",
+          "tail3",
+          "tail4",
+          "tail5"
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "part": "body",
+        "binding": "skinned",
+        "bones": {
+          "chest": 1.0,
+          "head": 1.0,
+          "hips": 1.0,
+          "neck": 0.6123
+        }
+      },
+      {
+        "part": "tail",
+        "binding": "skinned",
+        "bones": {
+          "tail1": 1.0,
+          "tail2": 0.9989,
+          "tail3": 0.8591,
+          "tail4": 0.9997,
+          "tail5": 1.0
+        }
+      },
+      {
+        "part": "ear_left",
+        "binding": "skinned",
+        "bones": {
+          "ear_l": 1.0
+        }
+      },
+      {
+        "part": "ear_right",
+        "binding": "skinned",
+        "bones": {
+          "ear_r": 1.0
+        }
+      },
+      {
+        "part": "coat",
+        "binding": "skinned",
+        "bones": {
+          "chest": 1.0,
+          "head": 1.0,
+          "hips": 1.0,
+          "neck": 0.6484
+        }
+      },
+      {
+        "part": "brush",
+        "binding": "skinned",
+        "bones": {
+          "tail1": 1.0,
+          "tail2": 0.9991,
+          "tail3": 0.9991,
+          "tail4": 0.9998,
+          "tail5": 1.0
+        }
+      },
+      {
+        "part": "eye_l",
+        "binding": "on_bone",
+        "bone": "head"
+      },
+      {
+        "part": "pupil_l",
+        "binding": "on_bone",
+        "bone": "head"
+      },
+      {
+        "part": "eye_r",
+        "binding": "on_bone",
+        "bone": "head"
+      },
+      {
+        "part": "pupil_r",
+        "binding": "on_bone",
+        "bone": "head"
+      },
+      {
+        "part": "nose",
+        "binding": "on_bone",
+        "bone": "head"
+      },
+      {
+        "part": "whiskers",
+        "binding": "on_bone",
+        "bone": "head"
+      }
+    ],
+    "clips": [
+      {
+        "clip": "idle",
+        "moving_bones": [
+          {
+            "bone": "head",
+            "max_angle_deg": 5.0
+          },
+          {
+            "bone": "ear_l",
+            "max_angle_deg": 24.0
+          },
+          {
+            "bone": "tail4",
+            "max_angle_deg": 10.0
+          },
+          {
+            "bone": "tail5",
+            "max_angle_deg": 16.0
+          }
+        ]
+      }
+    ]
+  },
+  "style": "realistic",
+  "atlas": {
+    "size": 1024,
+    "charts": 257,
+    "shared_groups": 0,
+    "packing_efficiency": 0.7762,
+    "texel_density_ppm": 857.32,
+    "gutter_px": 6,
+    "base_color_bytes": 654597,
+    "orm_bytes": 291162,
+    "normal_bytes": 782814,
+    "total_bytes": 1728573
+  },
+  "look": {
+    "preset": "realistic",
+    "broad": {},
+    "dials": {
+      "detail": 1.0,
+      "light": 0.0,
+      "bands": 0.0,
+      "band_softness": 0.0,
+      "outline": 0.0,
+      "strokes": 0.0,
+      "edges": 0.0,
+      "warmth": 0.0,
+      "rim": 0.0,
+      "shadow_amount": 0.0,
+      "shadow": "#3a4a6a",
+      "saturation": 0.5,
+      "contrast": 0.5,
+      "value": 0.5,
+      "gloss": 0.0,
+      "rounding": 0.003,
+      "simplify": 0.0,
+      "weathering": 0.0,
+      "wetness": 0.0,
+      "snow": 0.0,
+      "moss": 0.0,
+      "dust": 0.0,
+      "variation": 0.0,
+      "crevices": 0.0,
+      "top_light": 0.0,
+      "highlights": 0.0,
+      "harmony": 0.0,
+      "key": "#6c8ea8",
+      "posterize": 0.0,
+      "inner_lines": 0.0,
+      "line_color": 0.0,
+      "line_hand": 0.0,
+      "light_dir": "up left front",
+      "outline_color": "#1d1b22"
+    }
+  },
+  "look_measured": {
+    "mean_saturation": 0.5248,
+    "value_contrast": 0.6784,
+    "outline_width_px": 0.0,
+    "crevice_darkness": 0.7403,
+    "gloss": 0.5367
+  },
+  "cards": [
+    {
+      "part": "coat",
+      "kind": "fur",
+      "cards": 5522,
+      "triangles": 22088,
+      "drawn_as": "cards",
+      "alpha": "mask",
+      "mean_length": 0.029,
+      "max_length": 0.0502
+    },
+    {
+      "part": "brush",
+      "kind": "fur",
+      "cards": 1137,
+      "triangles": 6822,
+      "drawn_as": "cards",
+      "alpha": "mask",
+      "mean_length": 0.05,
+      "max_length": 0.0671
+    }
+  ],
+  "engine": "2026.12.06.10"
+}

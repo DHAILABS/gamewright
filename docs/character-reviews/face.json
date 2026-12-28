@@ -1,0 +1,14 @@
+{
+  "captures": {
+    "face-front-60.png": "eb25bc23592f833428c517c3060a7465b8c454c4ecfda20069aad6b8496055c6",
+    "face-front-90.png": "96f9192bcd594ee383b4841d4c068db30c091d4a49466d46e8ce828bae2a878b",
+    "face-reverse-120.png": "6f00b6185af49d88ed387127406e41996701e4a9c9d1c3ef194e94380b4880c3"
+  },
+  "motion_sha256": "2b57f077a344ce6d9e05fb2e48619066ce3784be53c0af105df24ea1d7818114",
+  "normal_speed": "At frames 60–100 the innkeeper speaks and settles into a listening expression. At 244 Ivar turns toward the disturbance. His beard obscures part of the lower lip.",
+  "slow_motion": "The earlier exaggerated jaw opening is reduced. Frames 60–90 retain mouth motion and independent eyelids. The other camera shows the listener holding attention across the line boundary.",
+  "failure_case": "The initial stressed-vowel check missed bilabials. Lines 30–39 produced 270 ms p95 with the earlier amplitude-only seal. The current holdout uses lines 40–49. The silence and interrupted-stop regressions guard the final sample.",
+  "reuse": "Night Crossing drives the tower rig with a separate modulated PCM signal, including gaze and blink. The tavern uses authored blend shapes.",
+  "limitations": "The 47 marks come from the synthesizer in a separate reference file. This establishes timing on synthetic English. Natural recordings, noisy speech and other languages remain unmeasured.",
+  "open_issues": []
+}

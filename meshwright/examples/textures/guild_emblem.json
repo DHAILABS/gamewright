@@ -1,0 +1,29 @@
+{
+  "name": "guild_emblem",
+  "file": "guild_emblem.jpg",
+  "use": "decal",
+  "size_m": 0.3,
+  "width": 1024,
+  "height": 1024,
+  "has_alpha": false,
+  "bytes": 150571,
+  "source": "generate_image: stylized maritime guild emblem, antique gold-ochre anchor and compass star in rope ring on solid white background",
+  "sha256": "721351ad962fbbd311bf4b49bae9bb8c8ca970bec3ebf03c15c922d93cfba184",
+  "analysis": {
+    "seam_strength": 0.0,
+    "seam_h": 0.0,
+    "seam_v": 0.0,
+    "baked_light": 0.4453,
+    "delight_removed": 0.1925,
+    "baked_light_after": 0.2528,
+    "busyness": 0.5694,
+    "average_color": "#dad5d1",
+    "main_colors": [
+      "#fffffe",
+      "#492e06",
+      "#ae822a",
+      "#bdb4a4"
+    ]
+  },
+  "warnings": []
+}

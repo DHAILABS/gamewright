@@ -1,0 +1,25 @@
+[package]
+name = "gw-audio"
+edition.workspace = true
+version.workspace = true
+publish.workspace = true
+
+[features]
+vorbis = ["dep:lewton", "dep:ogg"]
+# Record what goes to the loudspeakers. Only for test builds.
+tap = []
+
+[dependencies]
+lewton = { version = "0.10.2", default-features = false, optional = true }
+ogg = { version = "0.8", optional = true }
+
+[lints]
+workspace = true
+
+[target.'cfg(target_os = "linux")'.dependencies]
+libpulse-binding = "2"
+libpulse-simple-binding = "2"
+
+# Every other desktop uses the device's native shared-mode stream.
+[target.'cfg(not(target_os = "linux"))'.dependencies]
+cpal = "0.18"

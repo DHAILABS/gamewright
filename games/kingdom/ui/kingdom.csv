@@ -1,0 +1,85 @@
+key,en,nb
+bell.one,bell,klokke
+bell.other,bells,klokker
+money.one,crown,krone
+money.other,crowns,kroner
+rain,Cast rain,Kall regnet
+ward,Raise ward,Reis vernet
+buy,Trade,Handle
+speak,Interact,Snakk
+ice,Shatter,Knus
+light,Ring the bell,Ring med klokken
+objective.0,Visit the bell keeper in the guildhall,Besøk klokkeren i laugshallen
+objective.1,Take the rain charm from the fountain,Hent regnamuletten ved fontenen
+objective.2,Quench the burning stalls,Slukk brannen i bodene
+objective.3,Cross the broken square,Kryss det ødelagte torget
+objective.4,Buy lamp oil at the saffron stall,Kjøp lampeolje i safranboden
+objective.5,Meet Juniper at the west stables,Møt Juniper ved veststallen
+objective.6,Deliver the keeper's letter to the mill,Lever klokkerens brev til mølleren
+objective.7,Hitch Juniper at the orchard,Bind Juniper ved frukthagen
+objective.8,Carry the millstone tally to the west watch,Ta regnskapet med til vestvakten
+objective.9,Open the thorn gate,Åpne torneporten
+objective.10,Wake the Orchard Bell,Vekk klokken i frukthagen
+objective.11,Collect honey for the innkeeper,Hent honning til verten
+objective.12,Ride through the apple rows,Ri mellom epletrærne
+objective.13,Leave Juniper by the south arch,La Juniper stå ved sørporten
+objective.14,Bring the honey inside the inn,Ta med honningen inn på vertshuset
+objective.15,Cross Kingsway,Kryss Kongeveien
+objective.16,Trade with the lamp maker,Handle hos lampemakeren
+objective.17,Follow the road north,Følg veien nordover
+objective.18,Take the ferryman's message,Hent beskjeden fra fergemannen
+objective.19,Swim across and thaw the river seal,Svøm over og tin seglet i elven
+objective.20,Wake the Reed Bell,Vekk klokken i sivet
+objective.21,Meet the ridge patrol,Møt patruljen på åsen
+objective.22,Ride to the windward watch,Ri til vakttårnet i vinden
+objective.23,Buy oil from the caravan,Kjøp olje fra karavanen
+objective.24,Dismount at the high pass,Stig av ved fjellpasset
+objective.25,Dispel the stone ward,Bryt steinvernet
+objective.26,Wake the Summit Bell,Vekk klokken på toppen
+objective.27,Take the mason's blueprints,Hent tegningene fra mureren
+objective.28,Collect Juniper on the lower ridge,Hent Juniper på den nedre åsen
+objective.29,Tether Juniper by the lantern quay,Bind Juniper ved lykteskjæret
+objective.30,Find the night merchant,Finn natthandleren
+objective.31,Release the locked harbour gate,Lås opp havneporten
+objective.32,Wake the Harbour Bell,Vekk klokken i havnen
+objective.33,Ride home before the morning chime,Ri hjem før morgenklokken ringer
+objective.34,Leave the mare at the south wall,La hoppa stå ved sørmuren
+objective.35,Meet the survivors at the fountain,Møt de overlevende ved fontenen
+objective.36,Ride west to the hill villages,Ri vestover til fjellandsbyene
+objective.37,Enter the refuge at Lark Hollow,Gå inn i tilfluktsstedet i Lerkedalen
+objective.38,Find the last caravan,Finn den siste karavanen
+objective.39,Break the curse at the buried arch,Bryt forbannelsen ved den begravde buen
+objective.40,Descend below the old city,Gå ned under gamlebyen
+objective.41,Restore the star beneath the vault,Gjenreis stjernen under hvelvet
+objective.42,Follow the lanterns to daylight,Følg lyktene ut i dagslyset
+objective.43,Ride to the pass,Ri til fjellpasset
+objective.44,Speak to the elders of Flint Bay,Snakk med de eldste i Flintvika
+objective.45,Lead the villagers to the coast,Før landsbyfolket til kysten
+objective.46,Lead the flock around the flood,Led flokken rundt flommen
+objective.47,Ride the high road,Ri langs fjellveien
+objective.48,Reach the east settlement,Nå bosetningen i øst
+objective.49,Raise the last protective ward,Reis det siste vernet
+objective.50,Return by the trade road,Dra hjem langs handelsveien
+objective.51,Leave Juniper outside the walls,La Juniper stå utenfor murene
+objective.52,Name the new keeper of the valley,Gi dalens nye vokter et navn
+Vera   /   Four bells lie silent. Bring their voices home.,Vera   /   Four bells lie silent. Bring their voices home.,Vera   /   Fire klokker har stilnet. Gi dem stemmen tilbake.
+Rui   /   A flask for the lamps. Keep it dry.,Rui   /   A flask for the lamps. Keep it dry.,Rui   /   En flaske til lampene. Hold den tørr.
+Nessa   /   Juniper knows every road beyond the gate.,Nessa   /   Juniper knows every road beyond the gate.,Nessa   /   Juniper kjenner alle veiene utenfor porten.
+Juniper settles beside the hitching rail.,Juniper settles beside the hitching rail.,Juniper finner roen ved bommen.
+A voice returns to the valley.,A voice returns to the valley.,En stemme vender tilbake til dalen.
+The old seal gives way.,The old seal gives way.,Det gamle seglet brister.
+A courier's fee. Four crowns.,A courier's fee. Four crowns.,Lønn for budet. Fire kroner.
+Vera   /   Listen. All four bells are singing again.,Vera   /   Listen. All four bells are singing again.,Vera   /   Hør! Alle fire klokkene ringer igjen.
+Mira  /  Cast rain near a burning stall to save it.,Mira  /  Cast rain near a burning stall to save it.,Mira   /   Kall på regnet ved en brennende bod for å redde den.
+The rain charm holds. Reach the west quarter.,The rain charm holds. Reach the west quarter.,Regnamuletten holder. Gå til vestkvarteret.
+The survivors follow your lantern home.,The survivors follow your lantern home.,De overlevende følger lyset ditt hjem.
+"Below the arch, an ancient river of stars.","Below the arch, an ancient river of stars.",Under buen renner en eldgammel elv av stjerner.
+A protective ward blooms over the valley.,A protective ward blooms over the valley.,Et vern brer seg over dalen.
+Too late for the stalls. The rain clears a path through the ash.,Too late for the stalls. The rain clears a path through the ash.,For sent for bodene. Regnet åpner en sti gjennom asken.
+Linked light    /    Shared haste,Linked light    /    Shared haste,Forent lys    /    Felles hastverk
+Saved,Saved,Lagret
+Ready,Ready,Klar
+Solo only,Solo only,Bare for én spiller
+Connecting to the kingdom,Connecting to the kingdom,Kobler til kongeriket
+Quest rules updated,Quest rules updated,Oppdragsreglene er oppdatert
+Invalid edit / keeping previous rules,Invalid edit / keeping previous rules,Ugyldig endring. Beholder de gamle reglene.

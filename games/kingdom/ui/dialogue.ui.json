@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "root": {
+    "id": "dialogue", "type": "Control",
+    "children": [
+      {"id": "card", "type": "Panel", "modal": true, "size": [670, 364],
+       "place": {"anchor": "center", "offset": [0, 0]},
+       "style": {"surface": [0.018,0.034,0.058], "surface_alpha": 0.98, "margin": [24,22,24,22]},
+       "children": [
+         {"id": "body", "type": "VBox", "preset": "full_rect", "children": [
+           {"id": "speaker", "type": "Label", "text": "MIRA    /    RIVER MARKET", "style": {"text": [1,0.76,0.29]}},
+           {"id": "words", "type": "Label", "overflow": "wrap", "size_y": {"expand": true},
+            "text": "The crossing is dark. Take a flask of lantern oil for two coins and the ferryman will light your way.",
+            "emphasis": [{"word": "oil", "color": [1,0.76,0.29], "underline": true}]},
+           {"id": "accept", "type": "Button", "text": "Buy lantern oil for two coins", "custom_minimum": [0,52]},
+           {"id": "ask", "type": "Button", "text": "Where is the ferryman?", "custom_minimum": [0,52]},
+           {"id": "leave", "type": "Button", "text": "Leave the market", "custom_minimum": [0,52]}
+         ]}
+       ]}
+    ]
+  }
+}

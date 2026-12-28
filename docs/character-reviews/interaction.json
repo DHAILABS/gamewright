@@ -1,0 +1,14 @@
+{
+  "captures": {
+    "interaction-front-180.png": "180205726f7416d69577189bf6ece36c44e26ede44d28aad57ffaa3c6c5358c4",
+    "interaction-front-210.png": "4f29093eba11fa2c597ef4bc417f97a28f8d24858ce00536fbc751d2c69afa55",
+    "interaction-reverse-180.png": "815eaaec45592e7d514bf4c705d0f9ba86f36394be19d2596ba540cacfda349d"
+  },
+  "motion_sha256": "b5fa58a050afab50715e61611138ea2dc206c1a159e4dc3102c84b1e2d6276c0",
+  "normal_speed": "One cup remains visible between the two characters. Liv takes it and Håkon lowers his arm. Signe holds the lute with both hands in the following shot.",
+  "slow_motion": "In both views around frame 210 the wrists converge at opposite sides of the cup. The giver now draws back over 24 ticks. The handle faces the camera in the reverse view.",
+  "failure_case": "Remove the transfer-tick origin from the receiver interpolation and the held-socket comparison exposes a discontinuity. The original run measured about 187 mm. A cancelled or expired offer must reject the receiver.",
+  "reuse": "Night Crossing moves a lantern on a shared grip. Both directions exercise denial of a cancelled transfer, then a second offer and a successful transfer.",
+  "limitations": "The measurement checks wrist sockets and ownership. Fingers curl procedurally around the vessel body. There is no finger-by-finger surface constraint or automatic handle selection.",
+  "open_issues": []
+}

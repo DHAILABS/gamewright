@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Gamewright · Engine comparison · Godot 4 &amp; Unity 6.3 LTS</title>
+<link rel="icon" href="@@MARK@@">
+<style>@@STYLE@@</style>
+<!-- @@OFL@@ -->
+</head>
+<body>
+<header><div class="wrap top">
+<a href="#comparison" class="brand"><img src="@@MARK@@" width="31" height="39" alt="">gamewright</a>
+<nav aria-label="Guide">
+<a href="#comparison">Comparison</a><a href="#showcases">Showcases</a><a href="#sources">Sources</a>
+</nav>
+<button id="download"><i data-icon="download"></i>Save offline</button>
+</div></header>
+<main>
+<div class="hero"><div class="wrap stage">
+<div class="intro">
+<div class="eyebrow"><b></b>Feature audit <span>17 Dec 2026</span></div>
+<h1>Engine comparison</h1>
+<p>Explore Gamewright, Godot 4 and Unity 6.3 LTS side by side across <strong>76 features</strong> in <strong>13 areas</strong>.</p>
+</div>
+<button class="watch" data-reel="last-ward" aria-label="Watch The Last Ward, 28 seconds"><i data-icon="play"></i>The Last Ward <span>0:28</span></button>
+</div></div>
+<div class="wrap">
+<section data-view="comparison" aria-label="Feature comparison">
+<div class="toolbar">
+<label class="search"><i data-icon="search"></i><input type="search" id="query" placeholder="Search features…" aria-label="Search features and presets" autocomplete="off"><kbd>/</kbd></label>
+<div id="filters" role="group" aria-label="Filter by Gamewright status"></div>
+<button class="plain" id="explain" aria-label="How to read the statuses" title="How to read the statuses"><i data-icon="info"></i></button>
+</div>
+<div class="layout">
+<aside>
+<h2 class="small">Feature areas</h2>
+<div id="areas"></div>
+<label class="dropdown"><select id="area" aria-label="Feature area"></select><i data-icon="down"></i></label>
+</aside>
+<div class="results">
+<div id="selection" hidden><span id="summary" role="status"></span><button class="text" id="clear">Reset filters</button></div>
+<table>
+<caption class="sr">Features by area with Gamewright coverage, Godot 4 and Unity 6.3 LTS. Expand a feature for notes and sources.</caption>
+<colgroup><col class="names"><col><col><col></colgroup>
+<thead><tr>
+<th scope="col">Feature</th>
+<th scope="col" class="gw"><span><img src="@@MARK@@" alt="">Gamewright</span></th>
+<th scope="col"><span><img src="@@GODOT@@" alt="">Godot 4</span></th>
+<th scope="col"><span><img src="@@UNITY@@" class="unity" alt="">Unity 6.3 LTS</span></th>
+</tr></thead>
+<tbody></tbody>
+</table>
+<div id="empty" hidden><h2>No matching features</h2>Try a broader term or reset the filters.</div>
+</div>
+</div>
+</section>
+<section data-view="showcases" class="more" hidden>
+<h2>Built with Gamewright</h2>
+<p>Four projects put different parts of the runtime to work. Select a reel to watch the capture. These clips contain flashes of light.</p>
+<div class="films">
+<article>
+<button data-reel="second-moon-small" class="cover" aria-label="Play The Second Moon"><i data-icon="play"></i><time>0:28</time></button>
+<h3>The Second Moon</h3>
+<p>A wizard follows a diagram, traces a luminous seal and unrolls a manuscript. Watch his fingertips, the moving vellum and the changes in the candlelit room.</p>
+<a data-file="TOWER.md">Character and film</a> <a data-file="PRODUCTION.md">Runtime checks</a>
+</article>
+<article>
+<button data-reel="last-ward" class="cover" aria-label="Play The Last Ward"><i data-icon="play"></i><time>0:28</time></button>
+<h3>The Last Ward</h3>
+<p>32 spellcasters fight on uneven ground. Watch foot placement, shields and spell trails as 94 attacks play out over 28 seconds. The low particle budget kept every reserved cue and dropped 33,373 decorative emissions.</p>
+<a data-file="LAST-WARD.md">Combat checks</a>
+</article>
+<article>
+<button data-reel="shattered-kingdom" class="cover" aria-label="Play The Shattered Kingdom"><i data-icon="play"></i><time>0:30</time></button>
+<h3>The Shattered Kingdom</h3>
+<p>Travel from a burning market to a mountain vault. A guided player completed 53 objectives in 30 simulated minutes. A separate local test ran 100 scripted clients through late joins, packet loss and reconnects.</p>
+<a data-file="SHATTERED.md">World and multiplayer checks</a>
+</article>
+<article>
+<button data-reel="tide-vault" class="cover" aria-label="Play The Tide Vault"><i data-icon="play"></i><time>0:18</time></button>
+<h3>The Tide Vault</h3>
+<p>Follow a short adventure across the portable runtime. Chrome and an Android 13 emulator matched all 18 desktop checkpoints. Firefox finished the route. Tests on physical Android devices are still pending.</p>
+<a data-file="WEB.md">Browser checks</a> <a data-file="ANDROID.md">Android checks</a>
+</article>
+</div>
+</section>
+<section data-view="sources" class="more" hidden>
+<h2>Reading the comparison</h2>
+<p>Gamewright focuses on building games in Rust with data files and command-line tools. The comparison follows the runtime audit of 15 December 2026. Rows have been brought up to date where the engine has changed since.</p>
+<div class="sources">
+<section>
+<h3>Gamewright coverage</h3>
+<div id="definitions"></div>
+<p>Of 70 directly comparable features, 50 have demonstrated workloads, 18 have limits and two are missing. Rows vary in scope. The counts measure coverage of this checklist and cannot establish a percentage of engine parity.</p>
+</section>
+<section>
+<h3>Evidence and references</h3>
+<p>Expand any feature to see the supporting Gamewright check or source file and relevant engine documentation.</p>
+<p><a data-file="godot-parity.csv">Feature ledger</a> <a data-file="ENGINE-CHECKS.md">Verification guide</a></p>
+<p><a href="https://docs.godotengine.org/en/stable/about/list_of_features.html">Godot 4 stable documentation</a> covers the built-in tools and renderers. The Terrain3D entry links to a community add-on.</p>
+<p><a href="https://docs.unity.com/en-us/engine/6000.3/manual">Unity 6.3 LTS documentation</a> covers the editor and player. Individual entries also identify packages and differences between the <a href="https://docs.unity.com/en-us/engine/6000.3/manual/render-pipelines/choose-a-render-pipeline/feature-comparison">render pipelines</a>. URP means Universal Render Pipeline. HDRP means High Definition Render Pipeline.</p>
+<p>The Godot and Unity columns summarize published capabilities. Performance, licensing costs and visual quality are outside this comparison.</p>
+</section>
+</div>
+<p class="credits">Gamewright captures and mark from the project. <a href="https://github.com/godotengine/godot/blob/master/misc/logo/LICENSE.txt">Godot logo</a> by Andrea Calabró under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Unity mark via <a href="https://simpleicons.org/?q=unity">Simple Icons</a>. <a href="https://rsms.me/inter/">Inter</a> is included under the SIL Open Font License.</p>
+</section>
+</div></main>
+<footer class="wrap"><span>Gamewright &nbsp; / &nbsp; December 2026</span><button class="text" id="up">Back to top</button></footer>
+<dialog id="modal" aria-labelledby="title"><div class="dlghead"><h2 id="title"></h2><button class="plain" id="close" aria-label="Close"><i data-icon="close"></i></button></div><div id="body"></div></dialog>
+<script>@@SCRIPT@@</script>
+</body>
+</html>

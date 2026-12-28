@@ -1,0 +1,7 @@
+{
+  "version":1,"host":"world","name":"__NAME__","hz":60,
+  "sources":["Cargo.toml","src/main.rs","world.json","stride.json","village.json","forest.json","ridge.json","pine.glb","render.json", "surfaces.json", "guide.pcm", "traveller.actor", "keeper.actor", "motion-license.txt"],
+  "actions":{"move":"WASD, hold Shift to walk","interact":"E talk, pick up, fight or use","rotate":"Q/Z","save":"F5","load":"F9","restart":"R","exit":"Escape"},
+  "observations":{"/tick":"60 Hz tick","/hp":"Health","/at":"World x,z","/flags":"Collected items and completed tasks","/hits":"Strikes by enemy","/complete":"Finish flag reached","/room":"Current interior","/residents":"Offscreen schedules","/weather":"Rain or clear","/clip":"Motion selection","/carried":"Held prop","/traversing":"Vaulting or climbing","/message":"Current dialogue"},
+  "cases":{"light":"route.json"}
+}

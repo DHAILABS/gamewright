@@ -1,0 +1,62 @@
+* { box-sizing: border-box }
+[hidden], #touch, [aria-pressed=false] .on, [aria-pressed=true] .off { display: none !important }
+:root { color-scheme: dark; --gold: #f2d69c; --pad: clamp(18px, 3vw, 50px) }
+body { margin: 0; overflow: hidden; color: #fff8e9; background: #081420; font: 14px system-ui, sans-serif;
+  user-select: none; -webkit-user-select: none; touch-action: none; text-shadow: 0 1px 5px #000 }
+canvas, section, noscript { position: fixed; inset: 0; width: 100%; height: 100%; touch-action: none }
+canvas { cursor: grab }
+canvas:active { cursor: grabbing }
+header, footer { position: fixed; inset-inline: 0; display: flex; justify-content: space-between; pointer-events: none;
+  padding-inline: max(var(--pad), env(safe-area-inset-left)) max(var(--pad), env(safe-area-inset-right)) }
+header { top: 0; padding-top: max(25px, env(safe-area-inset-top)); padding-bottom: 80px;
+  background: linear-gradient(#040e19ef, #040e1980 45%, transparent) }
+footer { bottom: 0; padding-bottom: max(24px, env(safe-area-inset-bottom)); padding-top: 84px; align-items: center;
+  background: linear-gradient(transparent, #040e19e6) }
+.brand, nav, #keys, #keys span, button, #choices { display: flex; gap: 10px; align-items: center }
+.brand { align-self: flex-start; gap: 14px }
+svg { width: 20px; height: 20px; stroke: currentColor; fill: none; stroke-width: 1.5; stroke-linejoin: round }
+.brand svg { width: 46px; height: 46px; color: var(--gold); stroke-width: 1 }
+small { display: block; color: var(--gold); text-transform: uppercase; font: 600 10px system-ui; letter-spacing: .28em }
+#title { font: 24px/1.4 Georgia, serif; max-width: 24vw; overflow: hidden; white-space: nowrap; text-overflow: ellipsis }
+#quest { position: absolute; left: 50%; transform: translateX(-50%); text-align: center; font: 19px Georgia, serif }
+#gems { display: flex; justify-content: center; align-items: center; gap: 14px; margin: 5px 0 12px }
+#gems:not(:empty)::after, #gems:not(:empty)::before { content: ""; width: 42px; height: 1px; background: linear-gradient(90deg, transparent, #edd3a0cc) }
+#gems::after { transform: rotate(180deg) }
+#gems i { width: 11px; height: 11px; background: #10202c; border: 1px solid var(--gold); transform: rotate(45deg); transition: .4s }
+#gems .lit { background: #9afff5; border-color: white; box-shadow: 0 0 15px #57fff1 }
+nav { align-self: flex-start }
+button { pointer-events: auto; cursor: pointer; border: 1px solid #eac89170; color: var(--gold); background: #091622ad;
+  border-radius: 50%; padding: 0; height: 42px; width: 42px; justify-content: center }
+button:hover, button:focus-visible, #resume { background: var(--gold); color: #131c26; outline: none }
+.cta { font: 600 13px system-ui; letter-spacing: .03em; padding: 0 20px; width: auto; border-radius: 6px; white-space: nowrap }
+.cta svg { width: 14px }
+#keys, #touch { gap: 24px; font-size: 13px }
+kbd { font: 600 12px system-ui; border: 1px solid #e5dccf73; border-radius: 4px; padding: 3px 7px; background: #07132080 }
+section { display: grid; justify-items: center; align-content: center; background: #04121de0; text-align: center }
+h1 { font: 400 clamp(30px, 6vw, 76px)/1.1 Georgia, serif; margin: 20px; overflow-wrap: anywhere; max-width: 88vw }
+#choices { justify-content: center; flex-wrap: wrap; margin: 13px }
+#stick { position: fixed; border-radius: 50%; pointer-events: none; border: 1px solid var(--gold);
+  display: none; width: 96px; height: 96px; margin: -48px; background: #0b182759 }
+#stick i { display: block; width: 36px; height: 36px; margin: 29px; background: #ffe9b799; border-radius: 50% }
+noscript { background: #081420 }
+@media (pointer: coarse), (max-width: 820px) {
+  #keys { display: none }
+  #touch:not([hidden]) { display: block !important; max-width: 48% }
+}
+@media (max-width: 720px) {
+  header { padding-top: max(14px, env(safe-area-inset-top)); padding-bottom: 110px }
+  #quest { top: calc(max(14px, env(safe-area-inset-top)) + 52px); width: 95%; font-size: 17px }
+  #title { font-size: 18px; max-width: 48vw }
+  .brand svg { display: none }
+  nav { gap: 6px }
+  button { width: 38px; height: 38px }
+  .cta { padding-inline: 14px }
+}
+@media (max-height: 475px) {
+  header { padding-top: 10px }
+  footer { padding-bottom: 10px }
+  #quest { top: 10px; width: 36%; font-size: 15px }
+  .brand svg, small { display: none }
+  #title { font-size: 16px; max-width: 25vw }
+  #gems { margin-bottom: 7px }
+}

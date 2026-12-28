@@ -1,0 +1,21 @@
+{
+  "nodes": {
+    "gw_depth": {"op":"constant","type":"float","value":0.006},
+    "uv": {"op":"gw_parallax","type":"vector2","file":"emission.png","scale":"@gw_depth"},
+    "rock": {"op":"image","type":"color3","file":"base-color.png","texcoord":"@uv"},
+    "heat": {"op":"image","type":"color3","file":"emission.png","texcoord":"@uv"},
+    "relief": {"op":"image","type":"vector3","file":"normal.png","texcoord":"@uv"},
+    "orm": {"op":"image","type":"vector3","file":"orm.png","texcoord":"@uv"},
+    "shade": {"op":"extract","type":"float","in":"@orm","index":0},
+    "rough": {"op":"extract","type":"float","in":"@orm","index":1},
+    "metal": {"op":"extract","type":"float","in":"@orm","index":2},
+    "normal": {"op":"normalmap","type":"vector3","in":"@relief","scale":0.55},
+    "gw_energy": {"op":"constant","type":"float","value":0.6},
+    "fire": {"op":"multiply","type":"color3","in1":"@heat","in2":"@gw_energy"},
+    "lacquer": {
+      "op":"gltf_pbr","type":"surfaceshader","base_color":"@rock",
+      "occlusion":"@shade","roughness":"@rough","metallic":"@metal","normal":"@normal",
+      "emissive":"@fire","emissive_strength":1.0,"clearcoat":0.7,"clearcoat_roughness":0.19
+    }
+  }
+}

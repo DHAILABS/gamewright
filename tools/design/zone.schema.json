@@ -1,0 +1,108 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Gamewright zone v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["version", "title", "spawn", "finish", "objects"],
+  "properties": {
+    "version": {"const": 1},
+    "title": {"type": "string"},
+    "spawn": {"$ref": "#/$defs/point"},
+    "finish": {"type": "string", "minLength": 1},
+    "catalog": {"$ref": "#/$defs/catalog"},
+    "objects": {
+      "type": "object",
+      "minProperties": 1,
+      "propertyNames": {"minLength": 1, "not": {"enum": ["player", "@spawn"]}},
+      "additionalProperties": {"$ref": "#/$defs/object"}
+    }
+  },
+  "$defs": {
+    "catalog": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["definitions", "bindings"],
+      "properties": {
+        "definitions": {
+          "type": "object",
+          "propertyNames": {"minLength": 1, "not": {"const": "@spawn"}},
+          "additionalProperties": {
+            "oneOf": [{"$ref": "#/$defs/item"}, {"$ref": "#/$defs/enemy"}]
+          }
+        },
+        "bindings": {
+          "type": "object",
+          "description": "Maps each placed object ID to its matching item or enemy definition ID.",
+          "additionalProperties": {"type": "string", "minLength": 1}
+        }
+      }
+    },
+    "item": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind", "name", "description", "category", "rarity", "value", "pickup", "tint"],
+      "properties": {
+        "kind": {"const": "item"},
+        "name": {"type": "string", "pattern": "\\S"},
+        "description": {"type": "string"},
+        "category": {"enum": ["Material", "Quest", "Consumable", "Weapon", "Armour", "Treasure"]},
+        "rarity": {"enum": ["Common", "Uncommon", "Rare", "Epic", "Legendary"]},
+        "value": {"type": "integer", "minimum": 0, "maximum": 1000000000},
+        "pickup": {"type": "string"},
+        "tint": {"$ref": "#/$defs/object/properties/color"}
+      }
+    },
+    "enemy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind", "name", "description", "health", "damage", "drop", "defeat", "tint"],
+      "properties": {
+        "kind": {"const": "enemy"},
+        "name": {"type": "string", "pattern": "\\S"},
+        "description": {"type": "string"},
+        "health": {"type": "integer", "minimum": 1, "maximum": 65535},
+        "damage": {"type": "integer", "minimum": 0, "maximum": 65535},
+        "drop": {"type": "string", "description": "Item definition ID or the empty string for no drop."},
+        "defeat": {"type": "string"},
+        "tint": {"$ref": "#/$defs/object/properties/color"}
+      }
+    },
+    "point": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 2,
+      "items": {"type": "number", "minimum": -1000000000, "maximum": 1000000000}
+    },
+    "object": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind", "at", "size", "color"],
+      "properties": {
+        "kind": {"enum": ["wall", "guide", "item", "gate", "foe", "beacon", "hurdle", "crate", "room"]},
+        "at": {"$ref": "#/$defs/point"},
+        "size": {
+          "type": "array", "minItems": 3, "maxItems": 3,
+          "items": {"type": "number", "exclusiveMinimum": 0, "exclusiveMaximum": 10000}
+        },
+        "color": {
+          "type": "array", "minItems": 3, "maxItems": 3,
+          "items": {"type": "integer", "minimum": 0, "maximum": 255}
+        },
+        "line": {"type": "string"},
+        "needs": {"type": "array", "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
+        "patrol": {"type": "number"},
+        "hp": {"type": "integer", "minimum": 0, "maximum": 65535}
+      },
+      "allOf": [
+        {
+          "if": {"properties": {"kind": {"const": "foe"}}},
+          "then": {"required": ["hp"], "properties": {"hp": {"minimum": 1}}}
+        },
+        {
+          "if": {"properties": {"kind": {"enum": ["room", "wall", "hurdle", "crate"]}}},
+          "then": {"properties": {"needs": {"maxItems": 0}}}
+        }
+      ]
+    }
+  }
+}

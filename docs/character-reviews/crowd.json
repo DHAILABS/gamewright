@@ -1,0 +1,15 @@
+{
+  "captures": {
+    "frame-0000.png": "fde032f80cd63c98138e54a3726ecd67f7eaa60cc4804497cd00b42523c3faac",
+    "frame-1831.png": "b07cb83203ae07a7982e13e9a47e340b3febc75e10545c197c8e97dd9834daa2",
+    "rig-ids-0000.png": "af76e17e50ea6133bfefe6b8a0bb215837811378de27df284c9199bf89e8b42d",
+    "rig-ids-1831.png": "28cabae7b9ec41ba6a30aa93e7d131b24e9500c651c55edc99534b5b614b9291"
+  },
+  "motion_sha256": "ba50969fbb4e0a312680aed6bbdd02aeba3020759157b3d3b5196a86e0ea684a",
+  "normal_speed": "The first and last wide views have two groups of tables on either side of a moving pair. Both colour-ID images resolve separate silhouettes around the central aisle. The independent player take approaches a staff member face on and steps around them.",
+  "slow_motion": "The staff pass and turn at 450–540 with different strides and swinging hems in the reverse take. I checked coverage over the entire separate wide sweep. The least exposed rig contributed 39 pixels.",
+  "failure_case": "The original wide path projected all 32 centres yet lost a rig in 89 frames. Compare the old lateral amplitude 0.84 m at frames 754–841 with the current 0.41 m path. test_a_projected_but_hidden_rig_does_not_count removes a label while keeping all centres.",
+  "reuse": "The tower ensemble exercises multiple palettes without live animation. The inn uses 32 live performers. The player camera separately exercises near and far detail transitions.",
+  "limitations": "The wide lens holds every character in frame. The walk among the characters is a separate take. A visible patch can be small. This is a single native Linux GPU and one Economy workload. Background expression detail and pose updates are reduced at distance.",
+  "open_issues": []
+}

@@ -1,0 +1,409 @@
+{
+  "ok": true,
+  "asset": "shrine_roof",
+  "seed": 0,
+  "triangles": 184,
+  "budget": null,
+  "size_m": {
+    "width": 0.98,
+    "height": 0.4168,
+    "depth": 0.8
+  },
+  "bounds_m": {
+    "min": [
+      -0.49,
+      0.0,
+      -0.4
+    ],
+    "max": [
+      0.49,
+      0.4168,
+      0.4
+    ]
+  },
+  "parts": [
+    {
+      "name": "shrine_roof_plate",
+      "path": "shrine_roof/shrine_roof/shrine_roof_plate",
+      "triangles": 12,
+      "color": {
+        "name": null,
+        "hex": "#5b4129"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.39,
+          0.031,
+          -0.31
+        ],
+        "max": [
+          0.39,
+          0.081,
+          0.31
+        ]
+      }
+    },
+    {
+      "name": "shrine_roof_slope_front_1",
+      "path": "shrine_roof/shrine_roof/shrine_roof_slope/shrine_roof_slope_front/shrine_roof_slope_front_1",
+      "triangles": 12,
+      "color": {
+        "name": null,
+        "hex": "#7b5638"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.48,
+          0.0,
+          0.3333
+        ],
+        "max": [
+          0.48,
+          0.0842,
+          0.4
+        ]
+      }
+    },
+    {
+      "name": "shrine_roof_slope_front_2",
+      "path": "shrine_roof/shrine_roof/shrine_roof_slope/shrine_roof_slope_front/shrine_roof_slope_front_2",
+      "triangles": 12,
+      "color": {
+        "name": null,
+        "hex": "#6f4c33"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.48,
+          0.06,
+          0.2667
+        ],
+        "max": [
+          0.48,
+          0.1443,
+          0.3333
+        ]
+      }
+    },
+    {
+      "name": "shrine_roof_slope_front_3",
+      "path": "shrine_roof/shrine_roof/shrine_roof_slope/shrine_roof_slope_front/shrine_roof_slope_front_3",
+      "triangles": 12,
+      "color": {
+        "name": null,
+        "hex": "#7b5638"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.48,
+          0.1201,
+          0.2
+        ],
+        "max": [
+          0.48,
+          0.2043,
+          0.2667
+        ]
+      }
+    },
+    {
+      "name": "shrine_roof_slope_front_4",
+      "path": "shrine_roof/shrine_roof/shrine_roof_slope/shrine_roof_slope_front/shrine_roof_slope_front_4",
+      "triangles": 12,
+      "color": {
+        "name": null,
+        "hex": "#82603f"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.48,
+          0.1801,
+          0.1333
+        ],
+        "max": [
+          0.48,
+          0.2643,
+          0.2
+        ]
+      }
+    },
+    {
+      "name": "shrine_roof_slope_front_5",
+      "path": "shrine_roof/shrine_roof/shrine_roof_slope/shrine_roof_slope_front/shrine_roof_slope_front_5",
+      "triangles": 12,
+      "color": {
+        "name": null,
+        "hex": "#6f4c33"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.48,
+          0.2401,
+          0.0667
+        ],
+        "max": [
+          0.48,
+          0.3244,
+          0.1333
+        ]
+      }
+    },
+    {
+      "name": "shrine_roof_slope_front_6",
+      "path": "shrine_roof/shrine_roof/shrine_roof_slope/shrine_roof_slope_front/shrine_roof_slope_front_6",
+      "triangles": 12,
+      "color": {
+        "name": null,
+        "hex": "#64442e"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.48,
+          0.3001,
+          0.0
+        ],
+        "max": [
+          0.48,
+          0.3938,
+          0.0667
+        ]
+      }
+    },
+    {
+      "name": "shrine_roof_slope_back_1",
+      "path": "shrine_roof/shrine_roof/shrine_roof_slope/shrine_roof_slope_back/shrine_roof_slope_back_1",
+      "triangles": 12,
+      "color": {
+        "name": null,
+        "hex": "#6f4c33"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.48,
+          0.0,
+          -0.4
+        ],
+        "max": [
+          0.48,
+          0.0842,
+          -0.3333
+        ]
+      }
+    },
+    {
+      "name": "shrine_roof_slope_back_2",
+      "path": "shrine_roof/shrine_roof/shrine_roof_slope/shrine_roof_slope_back/shrine_roof_slope_back_2",
+      "triangles": 12,
+      "color": {
+        "name": null,
+        "hex": "#64442e"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.48,
+          0.06,
+          -0.3333
+        ],
+        "max": [
+          0.48,
+          0.1443,
+          -0.2667
+        ]
+      }
+    },
+    {
+      "name": "shrine_roof_slope_back_3",
+      "path": "shrine_roof/shrine_roof/shrine_roof_slope/shrine_roof_slope_back/shrine_roof_slope_back_3",
+      "triangles": 12,
+      "color": {
+        "name": null,
+        "hex": "#82603f"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.48,
+          0.1201,
+          -0.2667
+        ],
+        "max": [
+          0.48,
+          0.2043,
+          -0.2
+        ]
+      }
+    },
+    {
+      "name": "shrine_roof_slope_back_4",
+      "path": "shrine_roof/shrine_roof/shrine_roof_slope/shrine_roof_slope_back/shrine_roof_slope_back_4",
+      "triangles": 12,
+      "color": {
+        "name": null,
+        "hex": "#6f4c33"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.48,
+          0.1801,
+          -0.2
+        ],
+        "max": [
+          0.48,
+          0.2643,
+          -0.1333
+        ]
+      }
+    },
+    {
+      "name": "shrine_roof_slope_back_5",
+      "path": "shrine_roof/shrine_roof/shrine_roof_slope/shrine_roof_slope_back/shrine_roof_slope_back_5",
+      "triangles": 12,
+      "color": {
+        "name": null,
+        "hex": "#7b5638"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.48,
+          0.2401,
+          -0.1333
+        ],
+        "max": [
+          0.48,
+          0.3244,
+          -0.0667
+        ]
+      }
+    },
+    {
+      "name": "shrine_roof_slope_back_6",
+      "path": "shrine_roof/shrine_roof/shrine_roof_slope/shrine_roof_slope_back/shrine_roof_slope_back_6",
+      "triangles": 12,
+      "color": {
+        "name": null,
+        "hex": "#6f4c33"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.48,
+          0.3001,
+          -0.0667
+        ],
+        "max": [
+          0.48,
+          0.3938,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "shrine_roof_slope_gable_left",
+      "path": "shrine_roof/shrine_roof/shrine_roof_slope/shrine_roof_slope_gable_left",
+      "triangles": 8,
+      "color": {
+        "name": null,
+        "hex": "#5b4129"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.3276,
+          0.081,
+          -0.31
+        ],
+        "max": [
+          0.39,
+          0.3602,
+          0.31
+        ]
+      }
+    },
+    {
+      "name": "shrine_roof_slope_gable_right",
+      "path": "shrine_roof/shrine_roof/shrine_roof_slope/shrine_roof_slope_gable_right",
+      "triangles": 8,
+      "color": {
+        "name": null,
+        "hex": "#5b4129"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.39,
+          0.081,
+          -0.31
+        ],
+        "max": [
+          -0.3276,
+          0.3602,
+          0.31
+        ]
+      }
+    },
+    {
+      "name": "shrine_roof_ridge",
+      "path": "shrine_roof/shrine_roof/shrine_roof_ridge",
+      "triangles": 12,
+      "color": {
+        "name": null,
+        "hex": "#4e3824"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.49,
+          0.3818,
+          -0.025
+        ],
+        "max": [
+          0.49,
+          0.4168,
+          0.025
+        ]
+      }
+    }
+  ],
+  "joints": [],
+  "sockets": [],
+  "textures": [],
+  "texture_bytes": 0,
+  "clips": [],
+  "library": [],
+  "errors": [],
+  "warnings": [],
+  "files": {
+    "report": "report.json",
+    "sheet": "sheet.png"
+  },
+  "timings_ms": {
+    "script": 1.7553,
+    "mesh": 0.2366,
+    "bake": 0.0,
+    "render": 175.6247,
+    "render_tiles": {
+      "view": 162.2132,
+      "front left": 114.337,
+      "front": 53.6881,
+      "left": 64.3728,
+      "back right": 120.6578,
+      "top": 68.2606,
+      "parts": 55.7229
+    },
+    "encode": 4.1598,
+    "export": 0.4624,
+    "total": 179.8287
+  },
+  "engine": "2026.12.05.6"
+}

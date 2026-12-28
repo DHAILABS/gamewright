@@ -1,0 +1,73 @@
+<?xml version="1.0"?>
+<materialx version="1.39">
+  <smoothstep name="border" type="float">
+    <input name="high" type="float" value="0.58" />
+    <input name="in" type="float" nodename="cells" />
+    <input name="low" type="float" value="0.48" />
+  </smoothstep>
+  <mix name="bronze" type="color3">
+    <input name="bg" type="color3" value="0.12, 0.015, 0.008" />
+    <input name="fg" type="color3" value="0.65, 0.22, 0.013" />
+    <input name="mix" type="float" nodename="erosion" />
+  </mix>
+  <worleynoise3d name="cells" type="float">
+    <input name="jitter" type="float" value="0.85" />
+    <input name="position" type="vector3" nodename="domain" />
+  </worleynoise3d>
+  <multiply name="domain" type="vector3">
+    <input name="in1" type="vector3" nodename="point" />
+    <input name="in2" type="vector3" value="5, 6.5, 6" />
+  </multiply>
+  <invert name="dome" type="float">
+    <input name="in" type="float" nodename="border" />
+  </invert>
+  <multiply name="edge" type="color3">
+    <input name="in1" type="color3" value="0.006, 0.11, 0.084" />
+    <input name="in2" type="float" nodename="border" />
+  </multiply>
+  <add name="elevation" type="float">
+    <input name="in1" type="float" nodename="dome" />
+    <input name="in2" type="float" nodename="scaleform" />
+  </add>
+  <smoothstep name="erosion" type="float">
+    <input name="high" type="float" value="0.6" />
+    <input name="in" type="float" nodename="patches" />
+    <input name="low" type="float" value="-0.7" />
+  </smoothstep>
+  <gltf_pbr name="finish" type="surfaceshader">
+    <input name="base_color" type="color3" nodename="gilt" />
+    <input name="emissive" type="color3" nodename="edge" />
+    <input name="metallic" type="float" value="0.85" />
+    <input name="normal" type="vector3" nodename="relief" />
+    <input name="roughness" type="float" value="0.34" />
+  </gltf_pbr>
+  <mix name="gilt" type="color3">
+    <input name="bg" type="color3" nodename="bronze" />
+    <input name="fg" type="color3" value="0.006, 0.022, 0.029" />
+    <input name="mix" type="float" nodename="border" />
+  </mix>
+  <fractal3d name="patches" type="float">
+    <input name="diminish" type="float" value="0.49" />
+    <input name="lacunarity" type="float" value="2.035" />
+    <input name="octaves" type="integer" value="3" />
+    <input name="position" type="vector3" nodename="zones" />
+  </fractal3d>
+  <position name="point" type="vector3">
+    <input name="space" type="string" value="object" />
+  </position>
+  <bump name="relief" type="vector3">
+    <input name="height" type="float" nodename="elevation" />
+    <input name="scale" type="float" value="0.013" />
+  </bump>
+  <multiply name="scaleform" type="float">
+    <input name="in1" type="float" nodename="cells" />
+    <input name="in2" type="float" value="-1.6" />
+  </multiply>
+  <surfacematerial name="wyrm" type="material">
+    <input name="surfaceshader" type="surfaceshader" nodename="finish" />
+  </surfacematerial>
+  <multiply name="zones" type="vector3">
+    <input name="in1" type="vector3" nodename="domain" />
+    <input name="in2" type="float" value="0.25" />
+  </multiply>
+</materialx>

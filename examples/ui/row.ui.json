@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "root": {
+    "id": "row", "type": "HBox", "custom_minimum": [0, 60],
+    "style": {"separation": 16},
+    "children": [
+      {"id":"icon", "type":"Icon", "image":"amber", "size":[50,50], "mouse_filter":"ignore"},
+      {"id":"name", "type":"Label", "text":"Amber", "vertical":"centre", "size_x":{"expand":true}},
+      {"id":"amount", "type":"Label", "text":"× 2", "vertical":"centre", "custom_minimum":[50,0], "variation":"muted"},
+      {"id":"action", "type":"Button", "text":"Inspect", "horizontal":"centre", "custom_minimum":[106,42], "size_y":{"fill":false,"shrink":"centre"}}
+    ]
+  }
+}

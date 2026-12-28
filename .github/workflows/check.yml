@@ -1,0 +1,41 @@
+# What a new maker does, on each system: install, build a model, start a game and play it.
+name: Check
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  first-game:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 60
+    defaults:
+      run:
+        shell: bash
+    env:
+      CARGO_PROFILE_DEV_DEBUG: "0"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - if: runner.os == 'Linux'
+        run: sudo apt-get update && sudo apt-get install -y build-essential pkg-config libpulse-dev
+      - name: Install
+        run: cargo run --locked -p gw -- install
+      - name: Build a model
+        run: gw model build meshwright/examples/barrel.py --out "$RUNNER_TEMP/barrel"
+      - name: Start a game and play its route
+        run: |
+          cd "$RUNNER_TEMP"
+          gw new --tower-defense pass
+          cd pass
+          gw check
+      - name: Test the parts without graphics
+        run: cargo test --locked --workspace

@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+# ./shot SCRIPT.json OUT.png [LEVEL.json]: replay a script and save a picture of the result at 2 pixels per unit.
+exec "$(dirname "${BASH_SOURCE[0]}")/lantern-run.sh" shot "$@"

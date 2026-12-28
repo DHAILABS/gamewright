@@ -1,0 +1,152 @@
+{
+  "ok": true,
+  "asset": "signpost",
+  "seed": 0,
+  "triangles": 60,
+  "budget": 120,
+  "size_m": {
+    "width": 1.4076,
+    "height": 2.19,
+    "depth": 0.3893
+  },
+  "bounds_m": {
+    "min": [
+      -0.6576,
+      0.0,
+      -0.2293
+    ],
+    "max": [
+      0.75,
+      2.19,
+      0.16
+    ]
+  },
+  "parts": [
+    {
+      "name": "plinth",
+      "path": "signpost/structure/plinth",
+      "triangles": 12,
+      "color": {
+        "name": null,
+        "hex": "#7a7e82"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.16,
+          0.0,
+          -0.16
+        ],
+        "max": [
+          0.16,
+          0.14,
+          0.16
+        ]
+      }
+    },
+    {
+      "name": "post",
+      "path": "signpost/structure/post",
+      "triangles": 12,
+      "color": {
+        "name": null,
+        "hex": "#6e4b2c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.06,
+          0.14,
+          -0.06
+        ],
+        "max": [
+          0.06,
+          2.14,
+          0.06
+        ]
+      }
+    },
+    {
+      "name": "cap",
+      "path": "signpost/structure/cap",
+      "triangles": 12,
+      "color": {
+        "name": null,
+        "hex": "#4d331d"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.08,
+          2.14,
+          -0.08
+        ],
+        "max": [
+          0.08,
+          2.19,
+          0.08
+        ]
+      }
+    },
+    {
+      "name": "arm_upper",
+      "path": "signpost/arms/arm_upper",
+      "triangles": 12,
+      "color": {
+        "name": null,
+        "hex": "#c79b5c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.0,
+          1.84,
+          0.06
+        ],
+        "max": [
+          0.75,
+          2.0,
+          0.095
+        ]
+      }
+    },
+    {
+      "name": "arm_lower",
+      "path": "signpost/arms/arm_lower",
+      "triangles": 12,
+      "color": {
+        "name": null,
+        "hex": "#b58344"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.6576,
+          1.58,
+          -0.2293
+        ],
+        "max": [
+          -0.025,
+          1.74,
+          0.0863
+        ]
+      }
+    }
+  ],
+  "joints": [],
+  "sockets": [],
+  "library": [],
+  "errors": [],
+  "warnings": [],
+  "files": {
+    "report": "report.json",
+    "sheet": "sheet.png"
+  },
+  "timings_ms": {
+    "script": 0.5179,
+    "mesh": 0.0181,
+    "render": 284.8593,
+    "export": 0.0618,
+    "total": 286.318
+  }
+}

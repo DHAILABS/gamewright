@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "name": "Lantern Run",
+  "host": "arcade",
+  "hz": 60,
+  "sources": [
+    "Cargo.toml",
+    "src/main.rs",
+    "src/rules.rs",
+    "src/script.rs",
+    "src/art.rs",
+    "level.json"
+  ],
+  "actions": {
+    "move": "Arrow keys or WASD, opposite keys cancel",
+    "dash": "Space: ten ticks at triple speed, ready again 45 ticks after it starts",
+    "restart": "R",
+    "exit": "Escape"
+  },
+  "observations": {
+    "/tick": "Ticks simulated, equal to /time",
+    "/player": "Player centre in arena units, X right and Y down",
+    "/wardens": "Centre of each warden, in the level's order",
+    "/lanterns": "True for each lit lantern, in the level's order",
+    "/lit": "Number of lit lanterns",
+    "/lives": "Lives left",
+    "/state": "playing, won or lost",
+    "/time": "Ticks simulated while playing, frozen once won or lost",
+    "/dash_ready": "True when the dash cooldown is 0"
+  },
+  "cases": {
+    "idle_patrol": "route.json"
+  }
+}

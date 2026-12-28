@@ -1,0 +1,8 @@
+{"version":1,"frames":[
+  {"ticks":60,"stick":[1,0],"accept":true},
+  {"ticks":60,"stick":[1,0],"accept":true},
+  {"ticks":60,"stick":[1,0]},
+  {"ticks":1,"accept":true,"expect":{"/flags":["amber","door","keeper"]}},
+  {"ticks":79,"stick":[1,0]},
+  {"ticks":15,"accept":true,"expect":{"/complete":true,"/hits":{}}}
+]}

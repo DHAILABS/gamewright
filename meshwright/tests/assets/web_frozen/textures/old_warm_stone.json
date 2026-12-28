@@ -1,0 +1,29 @@
+{
+  "name": "old_warm_stone",
+  "file": "old_warm_stone.jpg",
+  "use": "tile",
+  "size_m": 1.0,
+  "width": 1024,
+  "height": 1024,
+  "has_alpha": false,
+  "bytes": 430526,
+  "source": "Generated with an OpenAI image model, 5 December 2026",
+  "sha256": "2b2c31093b753c15cf215cd318953c83441ebb38fa8abafdf3667557e8bde3c4",
+  "analysis": {
+    "seam_strength": 0.0184,
+    "seam_h": 0.0096,
+    "seam_v": 0.0184,
+    "baked_light": 0.0398,
+    "delight_removed": 0.0186,
+    "baked_light_after": 0.0213,
+    "busyness": 0.5176,
+    "average_color": "#bfaa8c",
+    "main_colors": [
+      "#c0ab8c",
+      "#d2bea3",
+      "#ae9878",
+      "#978160"
+    ]
+  },
+  "warnings": []
+}

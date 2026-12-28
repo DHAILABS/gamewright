@@ -1,0 +1,15 @@
+{
+  "name": "chest_common",
+  "colors": {
+    "chest_wood_s0": "#744d29",
+    "chest_wood_s1": "#7a532f",
+    "chest_wood_s2": "#805935",
+    "chest_band_s0": "#46494d",
+    "chest_band_s1": "#4c4f53",
+    "chest_trim_s1": "#5e4127",
+    "chest_trim_s2": "#64472d",
+    "chest_lock_s1": "#282625",
+    "chest_stone_s1": "#6a6a6a",
+    "chest_stone_s2": "#707070"
+  }
+}

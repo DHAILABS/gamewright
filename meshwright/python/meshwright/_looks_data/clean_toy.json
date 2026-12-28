@@ -1,0 +1,38 @@
+{
+  "name": "clean_toy",
+  "labels": [
+    "clean",
+    "toy",
+    "plastic",
+    "glossy",
+    "vinyl",
+    "cute",
+    "simple",
+    "smooth",
+    "casual",
+    "mobile"
+  ],
+  "description": "Low-detail smooth colours with a glossy plastic sheen, rounded edges, bright values and no outline.",
+  "good_for": "Casual and mobile games, toy-like worlds, kids' games and clean product-like props.",
+  "preset": "flat",
+  "dials": {
+    "detail": 0.08,
+    "gloss": 0.75,
+    "saturation": 0.66,
+    "value": 0.58,
+    "rounding": 0.006,
+    "top_light": 0.2,
+    "highlights": 0.45
+  },
+  "look_measured": {
+    "mean_saturation": 0.2651,
+    "value_contrast": 0.513,
+    "outline_width_px": 0.0,
+    "crevice_darkness": 0.5308,
+    "gloss": 0.6955
+  },
+  "pictures": {
+    "probe": "pictures/clean_toy_probe.png",
+    "chest": "pictures/clean_toy_chest.png"
+  }
+}

@@ -1,0 +1,4 @@
+{
+  "version":1, "extends":"row.ui.json",
+  "overrides":{"name":{"variation":"gold"},"action":{"style":{"button":[0.16,0.09,0.03]}}}
+}

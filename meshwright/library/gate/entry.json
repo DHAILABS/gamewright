@@ -1,0 +1,52 @@
+{
+  "name": "gate",
+  "kind": "asset",
+  "description": "Stone-pillared arched garden gate using an extruded concave arch, a hinged wooden picket gate leaf with iron latch, and an overhead lantern socket.",
+  "tags": [
+    "outdoor",
+    "gate",
+    "arch",
+    "stone",
+    "wood",
+    "iron",
+    "hinge",
+    "socket",
+    "extrude"
+  ],
+  "size_m": {
+    "width": 1.32,
+    "height": 1.98,
+    "depth": 0.26
+  },
+  "triangles": 212,
+  "parts": [
+    "plinth_left",
+    "plinth_right",
+    "pier_left",
+    "pier_right",
+    "arch",
+    "rail_low",
+    "rail_high",
+    "picket_1",
+    "picket_2",
+    "picket_3",
+    "picket_4",
+    "picket_5",
+    "latch"
+  ],
+  "joints": [
+    "gate_leaf"
+  ],
+  "sockets": [
+    "lantern"
+  ],
+  "palette": [
+    "#6c7074",
+    "#868a8e",
+    "#6e4b2c",
+    "#845c38",
+    "#2e3136"
+  ],
+  "added": "2026-12-04",
+  "source": "examples/gate.py - slice 3 reference example"
+}

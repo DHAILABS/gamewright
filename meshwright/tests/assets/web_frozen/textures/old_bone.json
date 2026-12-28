@@ -1,0 +1,31 @@
+{
+  "name": "old_bone",
+  "file": "old_bone.jpg",
+  "use": "tile",
+  "size_m": 0.3,
+  "width": 1024,
+  "height": 1024,
+  "has_alpha": false,
+  "bytes": 438680,
+  "source": "Generated with an OpenAI image model, 5 December 2026",
+  "sha256": "fe5d3e153a24a84d2b71cf09b33a1ba8a21caea44f474bd58b4f606a57627e14",
+  "analysis": {
+    "seam_strength": 0.0103,
+    "seam_h": 0.0103,
+    "seam_v": 0.0,
+    "baked_light": 0.02,
+    "delight_removed": 0.0018,
+    "baked_light_after": 0.0182,
+    "busyness": 0.589,
+    "average_color": "#d7c3a7",
+    "main_colors": [
+      "#e2cfb5",
+      "#cdb799",
+      "#ac9575",
+      "#725b3d"
+    ]
+  },
+  "warnings": [
+    "high visual busyness (0.59); toon style will fall back to average colour"
+  ]
+}

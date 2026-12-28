@@ -1,0 +1,33 @@
+[package]
+name = "gw-play"
+edition.workspace = true
+version.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+anyhow = "1"
+base64 = "0.22"
+font8x8 = "0.3"
+glam = { version = "0.30", features = ["serde"] }
+gw-scene = { path = "../scene" }
+gw-assets = { path = "../assets" }
+gw-cases = { path = "../cases" }
+png = "0.18"
+serde.workspace = true
+serde_json = {workspace = true, features = ["float_roundtrip"]}
+sha2 = "0.10"
+softbuffer = { version = "0.4", default-features = false, features = ["x11", "x11-dlopen"] }
+winit = { version = "0.30", default-features = false, features = ["x11", "rwh_06"] }
+flate2 = "1"
+tempfile = "3"
+gw-audio = {path = "../audio", optional = true}
+world-viewer = { path = "../../tools/world-viewer", optional = true }
+pollster = { version = "0.4", optional = true }
+image = { version = "0.25", default-features = false, optional = true }
+wgpu = { version = "24", optional = true }
+
+[features]
+cinema = ["dep:gw-audio", "dep:world-viewer", "dep:pollster", "dep:image", "dep:wgpu"]

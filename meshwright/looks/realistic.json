@@ -1,0 +1,48 @@
+{
+  "name": "realistic",
+  "labels": [
+    "realistic",
+    "pbr",
+    "photoreal",
+    "detailed",
+    "physical",
+    "grain",
+    "natural",
+    "grounded"
+  ],
+  "description": "Full physically based surface detail with wood grain, metal wear, relief normals, and dynamic lighting.",
+  "good_for": "Grounded realistic games, detailed close-up props, and scenes lit dynamically by the game engine.",
+  "preset": "realistic",
+  "dials": {
+    "detail": 1.0,
+    "light": 0.0,
+    "bands": 0.0,
+    "band_softness": 0.0,
+    "outline": 0.0,
+    "strokes": 0.0,
+    "edges": 0.0,
+    "warmth": 0.0,
+    "rim": 0.0,
+    "shadow_amount": 0.0,
+    "shadow": "#3a4a6a",
+    "saturation": 0.5,
+    "contrast": 0.5,
+    "value": 0.5,
+    "gloss": 0.0,
+    "rounding": 0.003,
+    "simplify": 0.0,
+    "light_dir": "up left front",
+    "outline_color": "#1d1b22"
+  },
+  "look_measured": {
+    "mean_saturation": 0.3006,
+    "value_contrast": 0.7039,
+    "outline_width_px": 0.0,
+    "crevice_darkness": 0.5093,
+    "gloss": 0.2609
+  },
+  "pictures": {
+    "probe": "pictures/realistic_probe.png",
+    "chest": "pictures/realistic_chest.png"
+  }
+}

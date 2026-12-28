@@ -1,0 +1,28 @@
+{
+  "gust": ["vertex", {"nodes": {
+    "wind": {"op":"image","type":"vector3","file":"grain.png"}
+  }}],
+  "billboard": ["surface", {"nodes": {
+    "paint": {"op":"image","type":"color3","file":"signs.png","uaddressmode":"clamp","vaddressmode":"clamp"},
+    "gw_power": {"op":"constant","type":"float","value":1.0},
+    "lit": {"op":"multiply","type":"color3","in1":"@paint","in2":"@gw_power"}
+  }}],
+  "oxidation": ["surface", {"nodes": {
+    "map":{"op":"image","type":"vector3","file":"grain.png"},
+    "oxide":{"op":"extract","type":"float","in":"@map","index":0},
+    "steel":{"op":"mix","type":"color3","bg":[0.058,0.011,0.004],"fg":[0.68,0.195,0.028],"mix":"@oxide"},
+    "patina":{"op":"gltf_pbr","type":"surfaceshader","base_color":"@steel","metallic":0.17,"roughness":0.74}
+  }}],
+  "plume": ["volume",{"nodes":{
+    "density":{"op":"image","type":"float","file":"grain.png"}
+  }}],
+  "droplet": ["particle",{"nodes":{
+    "gw_heat":{"op":"constant","type":"float","value":0.5},
+    "light":{"op":"mix","type":"color3","bg":[0.2,0.58,0.98],"fg":[1.0,0.26,0.12],"mix":"@gw_heat"}
+  }}],
+  "stock": ["post",{"nodes":{
+    "energy":{"op":"position","type":"vector3","space":"world"},
+    "light":{"op":"convert","type":"color3","in":"@energy"},
+    "tone":{"op":"saturate","type":"color3","in":"@light","amount":1.14}
+  }}]
+}

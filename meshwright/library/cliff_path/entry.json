@@ -1,0 +1,44 @@
+{
+  "name": "cliff_path",
+  "kind": "asset",
+  "description": "Eight metre hillside terrain tile with a dirt path climbing along a sculpted granite cliff face: eroded grass slopes, strata and ledges, scree and fallen rocks at the foot, a weathered wood waymarker",
+  "tags": [
+    "terrain",
+    "ground",
+    "tile",
+    "hillside",
+    "cliff",
+    "path",
+    "trail",
+    "rock",
+    "scree",
+    "grass",
+    "landscape",
+    "nature",
+    "exterior",
+    "erosion"
+  ],
+  "size_m": {
+    "width": 8.0,
+    "height": 4.1322,
+    "depth": 8.0
+  },
+  "triangles": 16819,
+  "parts": [
+    "ground",
+    "cliff",
+    "cliff_rocks",
+    "marker"
+  ],
+  "joints": [],
+  "sockets": [],
+  "palette": [
+    "#2f4019",
+    "#58544d",
+    "#5b4634",
+    "#5c5852",
+    "#867e72"
+  ],
+  "added": "2026-12-06",
+  "source": "slice 26 example"
+}

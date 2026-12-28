@@ -1,0 +1,31 @@
+{
+  "name": "mossy_ground",
+  "file": "mossy_ground.jpg",
+  "use": "tile",
+  "size_m": 2.0,
+  "width": 1024,
+  "height": 1024,
+  "has_alpha": false,
+  "bytes": 537330,
+  "source": "Generated with an OpenAI image model, 5 December 2026",
+  "sha256": "ac1fc157c91ff469051ffb90e3d1d4d38ab2b483f71da38bb4745d3c622ee581",
+  "analysis": {
+    "seam_strength": 0.0045,
+    "seam_h": 0.0045,
+    "seam_v": 0.0,
+    "baked_light": 0.0125,
+    "delight_removed": 0.0004,
+    "baked_light_after": 0.0122,
+    "busyness": 0.8272,
+    "average_color": "#584d35",
+    "main_colors": [
+      "#50442c",
+      "#362b17",
+      "#695d41",
+      "#8b7e5e"
+    ]
+  },
+  "warnings": [
+    "high visual busyness (0.83); toon style will fall back to average colour"
+  ]
+}

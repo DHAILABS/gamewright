@@ -1,0 +1,393 @@
+{
+  "graphs": {
+    "stone": {
+      "nodes": {
+        "p": {
+          "op": "position",
+          "type": "vector3",
+          "space": "world"
+        },
+        "grain": {
+          "op": "multiply",
+          "type": "vector3",
+          "in1": "@p",
+          "in2": [
+            3.1,
+            2.2,
+            3.1
+          ]
+        },
+        "noise": {
+          "op": "fractal3d",
+          "type": "float",
+          "octaves": 3,
+          "position": "@grain",
+          "diminish": 0.54
+        },
+        "fleck": {
+          "op": "smoothstep",
+          "type": "float",
+          "in": "@noise",
+          "low": -0.27,
+          "high": 0.45
+        },
+        "tone": {
+          "op": "mix",
+          "type": "color3",
+          "bg": [
+            0.62,
+            0.65,
+            0.68
+          ],
+          "fg": [
+            0.92,
+            0.94,
+            0.92
+          ],
+          "mix": "@fleck"
+        },
+        "bump": {
+          "op": "bump",
+          "type": "vector3",
+          "height": "@fleck",
+          "scale": 0.003
+        },
+        "finish": {
+          "op": "gltf_pbr",
+          "type": "surfaceshader",
+          "base_color": "@tone",
+          "normal": "@bump",
+          "roughness": 0.82
+        }
+      }
+    },
+    "oak": {
+      "nodes": {
+        "p": {
+          "op": "position",
+          "type": "vector3",
+          "space": "world"
+        },
+        "grain": {
+          "op": "multiply",
+          "type": "vector3",
+          "in1": "@p",
+          "in2": [
+            1.2,
+            17,
+            17
+          ]
+        },
+        "noise": {
+          "op": "fractal3d",
+          "type": "float",
+          "octaves": 3,
+          "position": "@grain",
+          "diminish": 0.54
+        },
+        "fleck": {
+          "op": "smoothstep",
+          "type": "float",
+          "in": "@noise",
+          "low": -0.27,
+          "high": 0.45
+        },
+        "tone": {
+          "op": "mix",
+          "type": "color3",
+          "bg": [
+            0.44,
+            0.35,
+            0.32
+          ],
+          "fg": [
+            0.92,
+            0.94,
+            0.92
+          ],
+          "mix": "@fleck"
+        },
+        "bump": {
+          "op": "bump",
+          "type": "vector3",
+          "height": "@fleck",
+          "scale": 0.001
+        },
+        "finish": {
+          "op": "gltf_pbr",
+          "type": "surfaceshader",
+          "base_color": "@tone",
+          "normal": "@bump",
+          "roughness": 0.82
+        }
+      }
+    },
+    "metal": {
+      "nodes": {
+        "s": {
+          "op": "gltf_pbr",
+          "type": "surfaceshader",
+          "roughness": 0.29,
+          "metallic": 0.8,
+          "base_color": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    "twill": {
+      "nodes": {
+        "s": {
+          "op": "gltf_pbr",
+          "type": "surfaceshader",
+          "roughness": 0.74,
+          "metallic": 0,
+          "base_color": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    "skin": {
+      "nodes": {
+        "s": {
+          "op": "gltf_pbr",
+          "type": "surfaceshader",
+          "roughness": 0.56,
+          "metallic": 0,
+          "base_color": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    "eye": {
+      "nodes": {
+        "s": {
+          "op": "gltf_pbr",
+          "type": "surfaceshader",
+          "roughness": 0.17,
+          "metallic": 0,
+          "base_color": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    "hair": {
+      "nodes": {
+        "s": {
+          "op": "gltf_pbr",
+          "type": "surfaceshader",
+          "roughness": 0.53,
+          "metallic": 0,
+          "base_color": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    "flame": {
+      "nodes": {
+        "s": {
+          "op": "gltf_pbr",
+          "type": "surfaceshader",
+          "roughness": 0.7,
+          "metallic": 0,
+          "base_color": [
+            1,
+            1,
+            1
+          ],
+          "emissive": [
+            0.54,
+            0.196,
+            0.024
+          ]
+        }
+      }
+    },
+    "moon": {
+      "nodes": {
+        "s": {
+          "op": "gltf_pbr",
+          "type": "surfaceshader",
+          "roughness": 0.7,
+          "metallic": 0,
+          "base_color": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    "soil": {
+      "nodes": {
+        "p": {
+          "op": "position",
+          "type": "vector3",
+          "space": "world"
+        },
+        "grain": {
+          "op": "multiply",
+          "type": "vector3",
+          "in1": "@p",
+          "in2": [
+            1.3,
+            1,
+            1.3
+          ]
+        },
+        "noise": {
+          "op": "fractal3d",
+          "type": "float",
+          "octaves": 3,
+          "position": "@grain",
+          "diminish": 0.54
+        },
+        "fleck": {
+          "op": "smoothstep",
+          "type": "float",
+          "in": "@noise",
+          "low": -0.27,
+          "high": 0.45
+        },
+        "tone": {
+          "op": "mix",
+          "type": "color3",
+          "bg": [
+            0.32,
+            0.37,
+            0.28
+          ],
+          "fg": [
+            0.92,
+            0.94,
+            0.92
+          ],
+          "mix": "@fleck"
+        },
+        "bump": {
+          "op": "bump",
+          "type": "vector3",
+          "height": "@fleck",
+          "scale": 0.003
+        },
+        "finish": {
+          "op": "gltf_pbr",
+          "type": "surfaceshader",
+          "base_color": "@tone",
+          "normal": "@bump",
+          "roughness": 0.82
+        }
+      }
+    },
+    "leaf": {
+      "nodes": {
+        "s": {
+          "op": "gltf_pbr",
+          "type": "surfaceshader",
+          "roughness": 0.77,
+          "base_color": [
+            0.023,
+            0.135,
+            0.097
+          ]
+        }
+      }
+    }
+  },
+  "materials": {
+    "stone": {
+      "model": "standard",
+      "base": {
+        "graph": "stone"
+      }
+    },
+    "oak": {
+      "model": "standard",
+      "base": {
+        "graph": "oak"
+      }
+    },
+    "metal": {
+      "model": "standard",
+      "base": {
+        "graph": "metal"
+      }
+    },
+    "twill": {
+      "model": "cloth",
+      "base": {
+        "graph": "twill"
+      }
+    },
+    "skin": {
+      "model": "skin",
+      "base": {
+        "graph": "skin"
+      }
+    },
+    "eye": {
+      "model": "eye",
+      "base": {
+        "graph": "eye"
+      }
+    },
+    "hair": {
+      "model": "hair",
+      "base": {
+        "graph": "hair"
+      }
+    },
+    "flame": {
+      "model": "standard",
+      "base": {
+        "graph": "flame"
+      }
+    },
+    "moon": {
+      "model": "standard",
+      "base": {
+        "graph": "moon"
+      }
+    },
+    "soil": {
+      "model": "ground",
+      "base": {
+        "graph": "soil"
+      }
+    },
+    "leaf": {
+      "model": "foliage",
+      "base": {
+        "graph": "leaf"
+      }
+    }
+  },
+  "slots": [
+    "stone",
+    "oak",
+    "metal",
+    "twill",
+    "skin",
+    "eye",
+    "hair",
+    "flame",
+    "moon",
+    "soil",
+    "leaf"
+  ],
+  "particles": 950
+}

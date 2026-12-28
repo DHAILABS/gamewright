@@ -1,0 +1,55 @@
+{
+  "layers": [
+    {
+      "shape": "spark",
+      "anchor": "source",
+      "burst": 1,
+      "life": 0.7,
+      "velocity": [0, -0.5, 0],
+      "gravity": -9.8,
+      "stretch": 0.045,
+      "size": [0.022, 0.028, 0.018],
+      "color": [
+        [0.9, 1.15, 1.45, 0.95],
+        [1.2, 1.45, 1.75, 0.92],
+        [0.85, 1.1, 1.35, 0.6]
+      ],
+      "on_death": 1
+    },
+    {
+      "shape": "spark",
+      "anchor": "contact",
+      "burst": 5,
+      "life": 0.28,
+      "jitter": 0.25,
+      "velocity": [0, 0.65, 0],
+      "radial": 0.55,
+      "scatter": 0.2,
+      "gravity": -7.5,
+      "stretch": 0.025,
+      "size": [0.014, 0.018, 0.0],
+      "color": [
+        [0.95, 1.2, 1.5, 0.9],
+        [0.8, 1.05, 1.35, 0.6],
+        [0.6, 0.85, 1.1, 0.0]
+      ]
+    }
+  ],
+  "advanced": {
+    "decals": [
+      {
+        "pattern": "ripple",
+        "delay": 0.7,
+        "life": 1.6,
+        "fade": 0.7,
+        "radius": 0.42,
+        "depth": 0.28,
+        "color": [0.65, 1.35, 1.65, 0.85],
+        "material": {
+          "emission": [0.08, 0.14, 0.18],
+          "relief": 0.014
+        }
+      }
+    ]
+  }
+}

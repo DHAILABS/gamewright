@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Compass rose · Gamewright textures</title>
+<style>
+:root {color-scheme:dark;--brass:#efc67d;--cool:#86dfda;--line:#353939;--soft:#acb8b6;--split:50%}
+*{box-sizing:border-box}
+body{margin:0;background:#101313;color:#f0ede6;font:15px/1.48 system-ui,sans-serif}
+main{width:min(1150px,94%);margin:auto;padding:25px 0 42px}
+header,nav,.stats,.controls{display:flex;align-items:center;justify-content:space-between;gap:15px}
+header{border-bottom:1px solid var(--line);padding-bottom:16px;color:var(--soft);font:12px ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase}
+header strong{font-weight:650;color:var(--brass)}
+header strong:before{content:'✧';font-size:22px;margin-right:12px;vertical-align:middle}
+h1{font:normal clamp(28px,4vw,45px)/1.1 Georgia,serif;margin:0}
+nav{margin:22px 0 16px;flex-wrap:wrap}
+.group{display:flex;gap:8px;flex-wrap:wrap}
+button{font:inherit;color:#f3f1ec;background:#212626;border:1px solid #495050;border-radius:6px;cursor:pointer;padding:8px 15px}
+button:hover,button[aria-pressed=true]{background:#35322a;border-color:var(--brass);color:var(--brass)}
+:focus-visible{outline:3px solid var(--cool);outline-offset:3px}
+#stage{position:relative;overflow:hidden;width:100%;aspect-ratio:16/9;isolation:isolate;border-radius:10px;background:#090c0c;cursor:ew-resize;touch-action:pan-y;user-select:none}
+#stage img{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#stage.zoom img{transform:scale(2)}
+#layer{position:absolute;inset:0;clip-path:inset(0 0 0 var(--split))}
+.tag{position:absolute;top:14px;padding:5px 11px;background:#101313d9;color:white;border-radius:5px;font-weight:500;font-size:13px;pointer-events:none}
+.left{left:14px}
+.right{right:14px}
+#rule{position:absolute;top:0;bottom:0;left:var(--split);width:2px;background:var(--brass);pointer-events:none;box-shadow:0 0 5px #0009;transform:translateX(-50%)}
+#rule:before{content:'‹  ›';display:grid;place-content:center;white-space:pre;position:absolute;top:15%;left:50%;transform:translate(-50%,-50%);font:bold 22px Georgia,serif;color:#121717;background:var(--brass);border-radius:50%;width:38px;height:38px}
+#stage.delta{cursor:default}
+.delta #rule,.delta .tag{display:none}
+#stage.delta #layer{clip-path:none;mix-blend-mode:difference}
+#stage.delta{filter:brightness(6)}
+.controls{margin:9px 0 18px;font-size:13px;color:var(--soft)}
+input[type=range]{display:block;margin:0;min-width:50px;flex:1;accent-color:var(--brass);height:30px;cursor:ew-resize}
+.controls button{padding:3px 10px;font-size:13px}
+.stats{border-block:1px solid var(--line);padding:20px 0;align-items:baseline;display:grid;grid-template-columns:repeat(4,1fr)}
+.stats span{display:block;font-size:13px;color:var(--soft)}
+.stats b{display:block;font:500 clamp(21px,3vw,32px)/1.4 system-ui;font-variant-numeric:tabular-nums}
+.stats div:nth-child(3) b{color:var(--cool)}
+p{max-width:92ch;color:var(--soft);margin:14px 0}
+@media (max-width:650px){.stats{grid-template-columns:1fr 1fr}header{font-size:10px}header span{letter-spacing:0}#rule:before{width:27px;height:27px;font-size:17px}.tag{top:7px;padding:3px 7px}.left{left:7px}.right{right:7px}.controls{gap:8px}button{font-size:13px;padding:7px 10px}}
+</style>
+</head>
+<body>
+<main>
+<header><strong>Gamewright</strong><span>Texture comparison</span></header>
+<nav aria-label="Comparison tools">
+<h1>The compass rose</h1>
+<div class="group">
+<button id="zoom" aria-pressed="false">Zoom 2×</button>
+<button id="delta" aria-pressed="false">Difference ×6</button>
+<button id="reset">Reset</button>
+</div>
+</nav>
+<div id="stage" aria-label="Render comparison">
+<img alt="Brass compass and glowing stones rendered from PNG textures" src="data:image/png;base64,@PNG@">
+<div id="layer"><img alt="The same scene with DDS textures" src="data:image/png;base64,@DDS@"></div>
+<span class="tag left">PNG</span><span class="tag right">DDS</span><div id="rule"></div>
+</div>
+<div class="controls"><button id="original">Show PNG</button>
+<input id="slider" type="range" min="0" max="100" step="0.5" value="50" aria-label="Share of original PNG visible">
+<button id="cooked">Show DDS</button></div>
+<section class="stats" aria-label="Texture payloads">
+<div><span>RGBA mip chains</span><b>@RAW@ MiB</b></div>
+<div><span>BC1, BC3 and BC5</span><b>@BC@ MiB</b></div>
+<div><span>Smaller payload</span><b>@SAVING@%</b></div>
+<div><span>Levels per map</span><b>@LEVELS@</b></div>
+</section>
+<p>Drag across the compass or use the slider’s arrow keys. Zoom in to inspect the gold ticks, gemstone edges and enamel. Difference view brightens pixel changes sixfold. Identical pixels appear black.</p>
+<p>The two renders use the same light and camera. Block sizes describe the four model textures with mipmaps on supported GPUs. Projected decals expand the maps into shared arrays, so their runtime allocation stays the same.</p>
+</main>
+<script>
+const el = id => document.getElementById(id);
+const stage=el('stage'), range=el('slider');
+function mode(id,value){
+  el(id).setAttribute('aria-pressed',String(value));
+  stage.classList.toggle(id,value);
+  if(id==='delta')range.disabled=value;
+}
+function split(n) {
+  mode('delta',false);
+  range.value=n;
+  stage.style.setProperty('--split',range.value+'%');
+  range.setAttribute('aria-valuetext',range.value+'% PNG, '+(100-range.value)+'% DDS');
+  el('rule').hidden=range.value==0||range.value==100;
+  document.querySelector('.left').hidden=range.value<15;
+  document.querySelector('.right').hidden=range.value>85;
+}
+function drag(e) {
+  if(stage.classList.contains('delta'))return;
+  const box=stage.getBoundingClientRect();
+  split(100*(e.clientX-box.left)/box.width);
+}
+stage.onpointerdown=e=>{stage.setPointerCapture(e.pointerId);drag(e)};
+stage.onpointermove=e=>{if(stage.hasPointerCapture(e.pointerId))drag(e)};
+range.oninput=()=>split(range.value);
+el('original').onclick=()=>split(100);
+el('cooked').onclick=()=>split(0);
+for(const id of ['zoom','delta'])el(id).onclick=()=>mode(id,!stage.classList.contains(id));
+el('reset').onclick=()=>{mode('zoom',false);split(50)};
+split(50);
+</script>
+</body>
+</html>

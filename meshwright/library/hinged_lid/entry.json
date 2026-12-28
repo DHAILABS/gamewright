@@ -1,0 +1,35 @@
+{
+  "name": "hinged_lid",
+  "kind": "part",
+  "description": "Reusable flat or barrel-vaulted rounded lid with iron hinge plates, hinged along back, front, left, or right edge to swing upward open.",
+  "tags": [
+    "part",
+    "lid",
+    "hinge",
+    "wood",
+    "iron",
+    "extrude",
+    "container"
+  ],
+  "size_m": {
+    "width": 0.72,
+    "height": 0.05,
+    "depth": 0.452
+  },
+  "triangles": 36,
+  "parts": [
+    "lid",
+    "hinge_1",
+    "hinge_2"
+  ],
+  "joints": [
+    "hinged_lid"
+  ],
+  "sockets": [],
+  "palette": [
+    "#7a5434",
+    "#303338"
+  ],
+  "added": "2026-12-04",
+  "source": "meshwright seed part library"
+}

@@ -1,0 +1,192 @@
+{
+  "ok": true,
+  "asset": "barrel",
+  "seed": 0,
+  "triangles": 344,
+  "budget": 500,
+  "size_m": {
+    "width": 0.6343,
+    "height": 0.883,
+    "depth": 0.6343
+  },
+  "bounds_m": {
+    "min": [
+      -0.3172,
+      0.0,
+      -0.3172
+    ],
+    "max": [
+      0.3172,
+      0.883,
+      0.3172
+    ]
+  },
+  "parts": [
+    {
+      "name": "body",
+      "path": "barrel/body",
+      "triangles": 116,
+      "color": {
+        "name": "oak_mid",
+        "hex": "#7b5431"
+      },
+      "colors": [
+        {
+          "name": "oak_mid",
+          "hex": "#7b5431"
+        },
+        {
+          "name": "oak_dark",
+          "hex": "#654224"
+        },
+        {
+          "name": "oak_light",
+          "hex": "#91663c"
+        },
+        {
+          "name": "oak_lid",
+          "hex": "#855d37"
+        }
+      ],
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.3052,
+          0.0,
+          -0.3052
+        ],
+        "max": [
+          0.3052,
+          0.84,
+          0.3052
+        ]
+      }
+    },
+    {
+      "name": "hoop_bottom",
+      "path": "barrel/hoops/hoop_bottom",
+      "triangles": 44,
+      "color": {
+        "name": "iron",
+        "hex": "#303338"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.2761,
+          0.06,
+          -0.2761
+        ],
+        "max": [
+          0.2761,
+          0.11,
+          0.2761
+        ]
+      }
+    },
+    {
+      "name": "hoop_mid",
+      "path": "barrel/hoops/hoop_mid",
+      "triangles": 68,
+      "color": {
+        "name": "iron",
+        "hex": "#303338"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.3172,
+          0.39,
+          -0.3172
+        ],
+        "max": [
+          0.3172,
+          0.45,
+          0.3172
+        ]
+      }
+    },
+    {
+      "name": "hoop_top",
+      "path": "barrel/hoops/hoop_top",
+      "triangles": 44,
+      "color": {
+        "name": "iron",
+        "hex": "#303338"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.2761,
+          0.73,
+          -0.2761
+        ],
+        "max": [
+          0.2761,
+          0.78,
+          0.2761
+        ]
+      }
+    },
+    {
+      "name": "lid",
+      "path": "barrel/top/lid",
+      "triangles": 44,
+      "color": {
+        "name": "oak_lid",
+        "hex": "#855d37"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.225,
+          0.84,
+          -0.225
+        ],
+        "max": [
+          0.225,
+          0.865,
+          0.225
+        ]
+      }
+    },
+    {
+      "name": "bung",
+      "path": "barrel/top/bung",
+      "triangles": 28,
+      "color": {
+        "name": "oak_dark",
+        "hex": "#654224"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.028,
+          0.865,
+          0.062
+        ],
+        "max": [
+          0.028,
+          0.883,
+          0.118
+        ]
+      }
+    }
+  ],
+  "joints": [],
+  "sockets": [],
+  "library": [],
+  "errors": [],
+  "warnings": [],
+  "files": {
+    "report": "report.json",
+    "sheet": "sheet.png"
+  },
+  "timings_ms": {
+    "script": 0.6258,
+    "mesh": 0.0786,
+    "render": 282.3784,
+    "export": 0.0982,
+    "total": 283.8382
+  }
+}

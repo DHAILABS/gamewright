@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+# ./play [LEVEL.json]
+# Opens Lantern Run in a window. Arrow keys or WASD move, Space dashes, R restarts,
+# Escape quits. The level is level.json unless another level file is named.
+set -eu
+[ $# -le 1 ] || { echo "usage: ./play [LEVEL.json]" >&2; exit 2; }
+here="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+. "$here/tools/godot.sh"
+if [ $# -eq 1 ]; then
+	exec "$GODOT" --path "$here" -- "$(absolute "$1")"
+fi
+exec "$GODOT" --path "$here"

@@ -1,0 +1,29 @@
+{
+  "name": "tea_label",
+  "file": "tea_label.jpg",
+  "use": "decal",
+  "size_m": 0.28,
+  "width": 1376,
+  "height": 768,
+  "has_alpha": false,
+  "bytes": 187316,
+  "source": "generate_image: flat front-view vintage botanical tea canister wrap label, deep forest green and gold border, cream parchment with camellia tea sprig",
+  "sha256": "9c6b37ea500ee40272bea7f5f97b845612b643600f22050eb1b588f0b2108928",
+  "analysis": {
+    "seam_strength": 0.0013,
+    "seam_h": 0.0,
+    "seam_v": 0.0013,
+    "baked_light": 0.494,
+    "delight_removed": 0.2176,
+    "baked_light_after": 0.2764,
+    "busyness": 0.4753,
+    "average_color": "#c8bfa2",
+    "main_colors": [
+      "#f7ebcc",
+      "#2b3f1e",
+      "#81814b",
+      "#c1b27f"
+    ]
+  },
+  "warnings": []
+}

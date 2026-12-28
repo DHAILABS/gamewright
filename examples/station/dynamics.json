@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "map":"station.txt",
+  "gravity":[0,0],
+  "bodies":[
+    {"id":"cargo","mode":"dynamic","shape":{"type":"disk","radius":0.25},"position":[2.5,5.5],"velocity":[6,0],"continuous":true},
+    {"id":"scanner","shape":{"type":"box","size":[0.2,0.9]},"position":[3.5,5.5],"sensor":true},
+    {"id":"lift","mode":"platform","position":[7.5,8.5],"shape":{"type":"box","size":[1.2,0.25]}},
+    {"id":"crate","mode":"dynamic","position":[7.5,8],"shape":{"type":"box","size":[0.5,0.5]},"lock_rotation":true}
+  ],
+  "inputs":[
+    {"tick":3,"action":{"op":"move_platform","id":"lift","to":[7.5,8.35],"angle_deg":0}},
+    {"tick":4,"action":{"op":"move_platform","id":"lift","to":[7.5,8.30],"angle_deg":0}},
+    {"tick":40,"action":{"op":"impulse","id":"cargo","impulse":[-1.2,0]}}
+  ],
+  "probes":[{"start":[4.0,5.5],"delta":[4,0],"radius":0.25}],
+  "checkpoints":[0,10,25,39,60,105]
+}

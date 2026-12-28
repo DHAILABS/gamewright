@@ -1,0 +1,8 @@
+{
+  "layers": [
+    {"shape":"sigil","offset":[0,0.06,0],"life":2.5,"size":[0.3,1.2,0],"color":[[6,0.47,0.06,1],[6,0.47,0.06,0.76],[6,0.47,0.06,0]],"spin":1.15},
+    {"shape":"plasma","offset":[0,1.05,0],"life":2,"size":[0.115,0.46,0],"color":[[5,2,0.19,1],[5,2,0.19,0.76],[5,2,0.19,0]],"spin":-1.15,"light":1.5},
+    {"shape":"star","offset":[0,0.2,0],"life":1.39,"size":[0.018,0.072,0],"color":[[6,0.47,0.06,1],[5,2,0.19,0.76],[5,2,0.19,0]],"burst":25,"velocity":[0,3.25,0],"spread":0.66,"jitter":0.25,"rate":54,"duration":1.53,"ring":true,"vortex":5,"attraction":8.0,"drag":1.25,"gravity":-1.15}
+  ],
+  "advanced": {"decals":[{"pattern":"scorch","color":[5,2,0.19,0.85],"radius":1.5,"life":3,"depth":0.24,"rotation":0,"delay":0,"fade":0.7}]}
+}

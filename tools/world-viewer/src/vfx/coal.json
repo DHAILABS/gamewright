@@ -1,0 +1,7 @@
+{
+  "layers": [
+    {"shape":"spark","offset":[0,0.1,0],"life":0.81,"size":[0.0107,0.043,0],"color":[[6,0.47,0.06,1],[6,0.47,0.06,0.76],[6,0.47,0.06,0]],"burst":58,"velocity":[0,2.664,0],"spread":0.15,"jitter":0.25,"scatter":1.6500000000000001,"gravity":-7,"drag":1.4},
+    {"shape":"glow","offset":[0,0.45,0],"life":0.55,"size":[0.1275,0.51,0],"color":[[6,0.47,0.06,1],[6,0.47,0.06,0.76],[6,0.47,0.06,0]],"light":0.77}
+  ],
+  "advanced": {"debris":{"count":73,"speed":2.2,"lift":3.7,"bounce":0.16,"radius":0.13,"color":[0.18,0.065,0.025],"life":2.6},"decals":[{"pattern":"scorch","color":[0.18,0.065,0.025,0.85],"radius":1.25,"life":3,"depth":0.24,"rotation":0,"delay":0,"fade":0.7}],"volumes":[{"life":1.57,"offset":[0,0.22,0],"radius":[0.31,0.22,0.31],"end_radius":[1.62,0.84,1.62],"drift":[0,0.43,0],"density":1.65,"color":[6,0.47,0.06],"heat":0,"swirl":1,"refraction":0.003}]}
+}

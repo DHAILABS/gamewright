@@ -1,0 +1,23 @@
+[package]
+name = "gw-physics"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[features]
+planar = ["dep:rapier2d"]
+snapshot = ["rapier3d/serde-serialize", "dep:bincode", "dep:base64", "dep:sha2"]
+
+[dependencies]
+rapier3d = { version = "=0.36.1", features = ["enhanced-determinism"] }
+rapier2d = { optional = true, version = "=0.36.1", features = ["enhanced-determinism"] }
+serde.workspace = true
+
+gw-scene = { path = "../scene" }
+glam = "0.30"
+bincode = { version = "1.3", optional = true }
+base64 = { version = "0.22", optional = true }
+sha2 = { version = "0.10", optional = true }

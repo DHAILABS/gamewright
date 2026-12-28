@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Night Crossing · Gamewright</title>
+<style>
+:root{color-scheme:dark;font-family:system-ui,sans-serif;background:#0b141d;color:#edf6f3;--lit:#ffc274}
+body{max-width:1000px;margin:0 auto;padding:clamp(16px,4vw,46px)}
+h1{font:clamp(32px,6vw,58px) Georgia,serif;letter-spacing:-.04em;margin:.2em 0}
+small,output,dt{font:12px monospace;letter-spacing:.09em;text-transform:uppercase;color:#91b5c8}
+p{color:#b1c8d5;line-height:1.55;font-size:15px;max-width:68ch}
+main{position:relative;border:1px solid #354550;border-radius:16px;overflow:hidden;background:#101f2d}
+canvas{display:block;width:100%;height:auto;touch-action:none;cursor:grab}
+canvas:active{cursor:grabbing}
+nav,dl{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding:16px;margin:0}
+button{font:inherit;font-size:14px;background:#1d3343;color:inherit;border:1px solid #3c5264;border-radius:7px;padding:9px 13px;cursor:pointer}
+button[aria-pressed=true],#play{background:var(--lit);color:#0b141d;border-color:transparent}
+input{accent-color:var(--lit);min-width:100px;flex:1}
+dd{font-size:18px;font-variant-numeric:tabular-nums;margin:4px 0 0}dl{justify-content:space-between;gap:16px;border-top:1px solid #324759}
+output{width:65px;text-align:center}footer{margin:18px 0;font-size:13px;color:#91b5c8}
+</style></head><body>
+<small>Gamewright &nbsp; / &nbsp; Motion inspector</small>
+<h1>Night Crossing</h1>
+<p>Two deckhands share a lantern on a turning ferry. Drag the view to orbit the recorded skeletons. Each exchange starts with an offer that gets interrupted, then succeeds on the second attempt.</p>
+<main>
+<canvas id="scope" width="1600" height="820" aria-label="Animated pose trace with pinned feet and hanging lantern"></canvas>
+<nav><button id="play">Pause</button><button id="speed" aria-pressed="false">¼ speed</button><button id="fixed" aria-pressed="false">Follow deck</button>
+<input id="scrub" type="range" min="0" max="359" value="0" aria-label="Frame"><output id="counter"></output></nav>
+<dl><div><dt>Owner</dt><dd id="owner"></dd></div><div><dt>Action</dt><dd id="action"></dd></div><div><dt>Station</dt><dd id="station"></dd></div>
+<div><dt>Worst slide</dt><dd id="slide"></dd></div><div><dt>Worst grip error</dt><dd id="grip"></dd></div></dl>
+</main>
+<footer>12 seconds &nbsp; / &nbsp; 60 simulation ticks per second &nbsp; / &nbsp; 30 recorded poses per second</footer>
+<script>
+const trace=__TRACE__, report=__REPORT__;
+const $=id=>document.getElementById(id), c=$('scope'), ctx=c.getContext('2d');
+$('grip').textContent=report.max_grip_mm.toFixed(3)+' mm';
+$('slide').textContent=report.max_slide_mm.toFixed(3)+' mm';
+let active=!matchMedia('(prefers-reduced-motion: reduce)').matches, follow=false, speed=1, frame=0, orbit=.48, drag, last=performance.now();
+function label(){ $('play').textContent=active?'Pause':'Play' }
+label();
+$('play').onclick=()=>{active=!active;label()};
+$('speed').onclick=()=>{speed=speed===1?.25:1;$('speed').setAttribute('aria-pressed',speed===.25)};
+$('fixed').onclick=()=>{follow=!follow;$('fixed').setAttribute('aria-pressed',follow)};
+$('scrub').oninput=e=>{active=false;frame=+e.target.value;label()};
+c.onpointerdown=e=>{drag=e.clientX;c.setPointerCapture(e.pointerId)};
+c.onpointermove=e=>{if(drag!==undefined){orbit+=(e.clientX-drag)*.012;drag=e.clientX}};
+c.onlostpointercapture=()=>drag=undefined;
+const sky=ctx.createLinearGradient(0,0,0,820);
+sky.addColorStop(0,'#061225');sky.addColorStop(.65,'#193e4b');sky.addColorStop(1,'#142332');
+const colors=['#89ddd8','#c2b2ff'], names=['Unclaimed','Port','Starboard'];
+function paint(t){
+ if(active)frame=(frame+Math.min(.12,(t-last)/1000)*30*speed)%360;
+ last=t;
+ const i=Math.floor(frame),tick=(i%180)*2;
+ const [origin,yaw,people,rope,owner,station,speaker]=trace.frames[i];
+ const a=orbit-(follow?yaw:0), co=Math.cos(a),si=Math.sin(a);
+ const project=([x,y,z])=>{
+   x-=origin[0];z-=origin[2];y-=origin[1];
+   const f=2080/(11.5+co*x-si*z);
+   return [800+f*(si*x+co*z),653-f*(y+.19*(co*x-si*z))];
+ };
+ const deck=(x,z)=>[origin[0]+Math.cos(yaw)*x-Math.sin(yaw)*z,origin[1],origin[2]+Math.sin(yaw)*x+Math.cos(yaw)*z];
+ function line(p,q,color,w=2){
+   ctx.strokeStyle=color;ctx.lineWidth=w;ctx.beginPath();ctx.moveTo(...project(p));ctx.lineTo(...project(q));ctx.stroke();
+ }
+ function dot(p,r,color){
+   ctx.beginPath();ctx.arc(...project(p),r,0,Math.PI*2);ctx.fillStyle=color;ctx.fill();
+ }
+ ctx.fillStyle=sky;ctx.fillRect(0,0,c.width,c.height);ctx.lineCap='round';
+ for(let j=0;j<90;j++){
+   ctx.fillStyle='rgba(135,198,216,.21)';
+   const y=(j*41.39+origin[2]*25)%363;
+   ctx.fillRect((j*377.73+origin[0]*17+1600)%1600,470+y,15+j%41,1.7);
+ }
+ const hull=[deck(-1,-2.1),deck(1,-2.1),deck(1,2.1),deck(-1,2.1)];
+ ctx.fillStyle='#10202e';ctx.beginPath();hull.forEach((p,j)=>ctx[j?'lineTo':'moveTo'](...project(p)));ctx.fill();
+ for(let j=-5;j<=5;j++)line(deck(j/5,-2.1),deck(j/5,2.1),'#335263');
+ for(let j=0;j<4;j++)line(hull[j],hull[(j+1)%4],'#678898',4);
+ people.forEach(([p,jaw,blink],who)=>{
+   const col=colors[who];
+   for(let n=2;n<56;n++){
+     let tiny=(n>10&&n<26)||(n>33&&n<49)||n>=53;
+     line(p[trace.parents[n]],p[n],col,tiny?3:11);
+     dot(p[n],tiny?3:8,'#f5faf9');
+   }
+   dot(p[6],25,col);dot(p[55],5+jaw*11,'#101a2a');
+   for(let n of [53,54])dot(p[n],6*(1-blink),'#ebfafb');
+   if(speaker===who)dot([p[6][0],p[6][1]+.32,p[6][2]],8,'#ffcf82');
+ });
+ for(let k=1;k<rope.length;k++)line(rope[k-1],rope[k],'#e6bb80',4);
+ dot(rope[0],13,colors[owner-1]);
+ const end=rope.at(-1),[x,y]=project(end),light=ctx.createRadialGradient(x,y,1,x,y,104);
+ light.addColorStop(0,'rgba(255,182,66,.82)');light.addColorStop(1,'rgba(252,145,41,0)');
+ dot(end,104,light);dot(end,17,'#ffdc8d');
+ $('counter').textContent=(i/30).toFixed(2)+' s';$('scrub').value=i;
+ $('owner').textContent=names[owner];$('owner').style.color=colors[owner-1];
+ $('action').textContent=tick<126?'On watch':tick<150?'Alert':tick<183?'Offered':tick<218?'Cancelled':tick<244?'Offered again':'Transferred';
+ $('station').textContent=names[station??0];
+ requestAnimationFrame(paint);
+}
+requestAnimationFrame(paint);
+</script></body></html>

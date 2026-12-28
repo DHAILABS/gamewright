@@ -1,0 +1,947 @@
+{
+  "ok": true,
+  "asset": "loot_chest",
+  "seed": 0,
+  "triangles": 672,
+  "budget": 800,
+  "size_m": {
+    "width": 1.004,
+    "height": 0.64,
+    "depth": 0.6659
+  },
+  "bounds_m": {
+    "min": [
+      -0.502,
+      0.0,
+      -0.3339
+    ],
+    "max": [
+      0.502,
+      0.64,
+      0.332
+    ]
+  },
+  "parts": [
+    {
+      "name": "post_front_left",
+      "path": "loot_chest/body/frame/post_front_left",
+      "triangles": 12,
+      "color": {
+        "name": "chest_trim_s1",
+        "hex": "#5e4127"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.43,
+          0.0,
+          0.248
+        ],
+        "max": [
+          0.5,
+          0.4,
+          0.318
+        ]
+      }
+    },
+    {
+      "name": "post_back_left",
+      "path": "loot_chest/body/frame/post_back_left",
+      "triangles": 12,
+      "color": {
+        "name": "chest_trim_s1",
+        "hex": "#5e4127"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.43,
+          0.0,
+          -0.318
+        ],
+        "max": [
+          0.5,
+          0.4,
+          -0.248
+        ]
+      }
+    },
+    {
+      "name": "post_front_right",
+      "path": "loot_chest/body/frame/post_front_right",
+      "triangles": 12,
+      "color": {
+        "name": "chest_trim_s1",
+        "hex": "#5e4127"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.5,
+          0.0,
+          0.248
+        ],
+        "max": [
+          -0.43,
+          0.4,
+          0.318
+        ]
+      }
+    },
+    {
+      "name": "post_back_right",
+      "path": "loot_chest/body/frame/post_back_right",
+      "triangles": 12,
+      "color": {
+        "name": "chest_trim_s1",
+        "hex": "#5e4127"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.5,
+          0.0,
+          -0.318
+        ],
+        "max": [
+          -0.43,
+          0.4,
+          -0.248
+        ]
+      }
+    },
+    {
+      "name": "floor",
+      "path": "loot_chest/body/frame/floor",
+      "triangles": 12,
+      "color": {
+        "name": "chest_wood_s2",
+        "hex": "#805935"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.453,
+          0.025,
+          -0.271
+        ],
+        "max": [
+          0.453,
+          0.055,
+          0.271
+        ]
+      }
+    },
+    {
+      "name": "board_front_0",
+      "path": "loot_chest/body/boards/board_front_0",
+      "triangles": 12,
+      "color": {
+        "name": "chest_wood_s1",
+        "hex": "#7a532f"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.43,
+          0.025,
+          0.271
+        ],
+        "max": [
+          0.43,
+          0.15,
+          0.306
+        ]
+      }
+    },
+    {
+      "name": "board_back_0",
+      "path": "loot_chest/body/boards/board_back_0",
+      "triangles": 12,
+      "color": {
+        "name": "chest_wood_s1",
+        "hex": "#7a532f"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.43,
+          0.025,
+          -0.306
+        ],
+        "max": [
+          0.43,
+          0.15,
+          -0.271
+        ]
+      }
+    },
+    {
+      "name": "board_left_0",
+      "path": "loot_chest/body/boards/board_left_0",
+      "triangles": 12,
+      "color": {
+        "name": "chest_wood_s2",
+        "hex": "#805935"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.453,
+          0.025,
+          -0.248
+        ],
+        "max": [
+          0.488,
+          0.15,
+          0.248
+        ]
+      }
+    },
+    {
+      "name": "board_right_0",
+      "path": "loot_chest/body/boards/board_right_0",
+      "triangles": 12,
+      "color": {
+        "name": "chest_wood_s2",
+        "hex": "#805935"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.488,
+          0.025,
+          -0.248
+        ],
+        "max": [
+          -0.453,
+          0.15,
+          0.248
+        ]
+      }
+    },
+    {
+      "name": "board_front_1",
+      "path": "loot_chest/body/boards/board_front_1",
+      "triangles": 12,
+      "color": {
+        "name": "chest_wood_s2",
+        "hex": "#805935"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.43,
+          0.15,
+          0.271
+        ],
+        "max": [
+          0.43,
+          0.275,
+          0.306
+        ]
+      }
+    },
+    {
+      "name": "board_back_1",
+      "path": "loot_chest/body/boards/board_back_1",
+      "triangles": 12,
+      "color": {
+        "name": "chest_wood_s2",
+        "hex": "#805935"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.43,
+          0.15,
+          -0.306
+        ],
+        "max": [
+          0.43,
+          0.275,
+          -0.271
+        ]
+      }
+    },
+    {
+      "name": "board_left_1",
+      "path": "loot_chest/body/boards/board_left_1",
+      "triangles": 12,
+      "color": {
+        "name": "chest_wood_s0",
+        "hex": "#744d29"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.453,
+          0.15,
+          -0.248
+        ],
+        "max": [
+          0.488,
+          0.275,
+          0.248
+        ]
+      }
+    },
+    {
+      "name": "board_right_1",
+      "path": "loot_chest/body/boards/board_right_1",
+      "triangles": 12,
+      "color": {
+        "name": "chest_wood_s0",
+        "hex": "#744d29"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.488,
+          0.15,
+          -0.248
+        ],
+        "max": [
+          -0.453,
+          0.275,
+          0.248
+        ]
+      }
+    },
+    {
+      "name": "board_front_2",
+      "path": "loot_chest/body/boards/board_front_2",
+      "triangles": 12,
+      "color": {
+        "name": "chest_wood_s0",
+        "hex": "#744d29"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.43,
+          0.275,
+          0.271
+        ],
+        "max": [
+          0.43,
+          0.4,
+          0.306
+        ]
+      }
+    },
+    {
+      "name": "board_back_2",
+      "path": "loot_chest/body/boards/board_back_2",
+      "triangles": 12,
+      "color": {
+        "name": "chest_wood_s0",
+        "hex": "#744d29"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.43,
+          0.275,
+          -0.306
+        ],
+        "max": [
+          0.43,
+          0.4,
+          -0.271
+        ]
+      }
+    },
+    {
+      "name": "board_left_2",
+      "path": "loot_chest/body/boards/board_left_2",
+      "triangles": 12,
+      "color": {
+        "name": "chest_wood_s1",
+        "hex": "#7a532f"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.453,
+          0.275,
+          -0.248
+        ],
+        "max": [
+          0.488,
+          0.4,
+          0.248
+        ]
+      }
+    },
+    {
+      "name": "board_right_2",
+      "path": "loot_chest/body/boards/board_right_2",
+      "triangles": 12,
+      "color": {
+        "name": "chest_wood_s1",
+        "hex": "#7a532f"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.488,
+          0.275,
+          -0.248
+        ],
+        "max": [
+          -0.453,
+          0.4,
+          0.248
+        ]
+      }
+    },
+    {
+      "name": "strap_front_0",
+      "path": "loot_chest/body/ironwork/strap_front_0",
+      "triangles": 12,
+      "color": {
+        "name": "chest_band_s1",
+        "hex": "#4c4f53"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.28,
+          0.025,
+          0.306
+        ],
+        "max": [
+          -0.22,
+          0.4,
+          0.32
+        ]
+      }
+    },
+    {
+      "name": "strap_back_0",
+      "path": "loot_chest/body/ironwork/strap_back_0",
+      "triangles": 12,
+      "color": {
+        "name": "chest_band_s1",
+        "hex": "#4c4f53"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.28,
+          0.025,
+          -0.32
+        ],
+        "max": [
+          -0.22,
+          0.4,
+          -0.306
+        ]
+      }
+    },
+    {
+      "name": "strap_front_1",
+      "path": "loot_chest/body/ironwork/strap_front_1",
+      "triangles": 12,
+      "color": {
+        "name": "chest_band_s1",
+        "hex": "#4c4f53"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.22,
+          0.025,
+          0.306
+        ],
+        "max": [
+          0.28,
+          0.4,
+          0.32
+        ]
+      }
+    },
+    {
+      "name": "strap_back_1",
+      "path": "loot_chest/body/ironwork/strap_back_1",
+      "triangles": 12,
+      "color": {
+        "name": "chest_band_s1",
+        "hex": "#4c4f53"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.22,
+          0.025,
+          -0.32
+        ],
+        "max": [
+          0.28,
+          0.4,
+          -0.306
+        ]
+      }
+    },
+    {
+      "name": "strap_left",
+      "path": "loot_chest/body/ironwork/strap_left",
+      "triangles": 12,
+      "color": {
+        "name": "chest_band_s1",
+        "hex": "#4c4f53"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.488,
+          0.025,
+          -0.03
+        ],
+        "max": [
+          0.502,
+          0.4,
+          0.03
+        ]
+      }
+    },
+    {
+      "name": "strap_right",
+      "path": "loot_chest/body/ironwork/strap_right",
+      "triangles": 12,
+      "color": {
+        "name": "chest_band_s1",
+        "hex": "#4c4f53"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.502,
+          0.025,
+          -0.03
+        ],
+        "max": [
+          -0.488,
+          0.4,
+          0.03
+        ]
+      }
+    },
+    {
+      "name": "lock_plate",
+      "path": "loot_chest/body/ironwork/lock_plate",
+      "triangles": 12,
+      "color": {
+        "name": "chest_lock_s1",
+        "hex": "#282625"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.08,
+          0.235,
+          0.306
+        ],
+        "max": [
+          0.08,
+          0.395,
+          0.326
+        ]
+      }
+    },
+    {
+      "name": "hinge_knuckle_0",
+      "path": "loot_chest/body/ironwork/hinge_knuckle_0",
+      "triangles": 20,
+      "color": {
+        "name": "chest_band_s0",
+        "hex": "#46494d"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.295,
+          0.388,
+          -0.3339
+        ],
+        "max": [
+          -0.205,
+          0.412,
+          -0.3061
+        ]
+      }
+    },
+    {
+      "name": "hinge_knuckle_1",
+      "path": "loot_chest/body/ironwork/hinge_knuckle_1",
+      "triangles": 20,
+      "color": {
+        "name": "chest_band_s0",
+        "hex": "#46494d"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.205,
+          0.388,
+          -0.3339
+        ],
+        "max": [
+          0.295,
+          0.412,
+          -0.3061
+        ]
+      }
+    },
+    {
+      "name": "lid_cap_left",
+      "path": "loot_chest/lid/lid_cap_left",
+      "triangles": 36,
+      "color": {
+        "name": "chest_trim_s2",
+        "hex": "#64472d"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.448,
+          0.4,
+          -0.306
+        ],
+        "max": [
+          0.488,
+          0.6263,
+          0.306
+        ]
+      }
+    },
+    {
+      "name": "lid_cap_right",
+      "path": "loot_chest/lid/lid_cap_right",
+      "triangles": 36,
+      "color": {
+        "name": "chest_trim_s2",
+        "hex": "#64472d"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.488,
+          0.4,
+          -0.306
+        ],
+        "max": [
+          -0.448,
+          0.6263,
+          0.306
+        ]
+      }
+    },
+    {
+      "name": "lid_skirt_front",
+      "path": "loot_chest/lid/lid_skirt_front",
+      "triangles": 12,
+      "color": {
+        "name": "chest_wood_s1",
+        "hex": "#7a532f"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.448,
+          0.4,
+          0.276
+        ],
+        "max": [
+          0.448,
+          0.46,
+          0.306
+        ]
+      }
+    },
+    {
+      "name": "lid_skirt_back",
+      "path": "loot_chest/lid/lid_skirt_back",
+      "triangles": 12,
+      "color": {
+        "name": "chest_wood_s1",
+        "hex": "#7a532f"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.448,
+          0.4,
+          -0.306
+        ],
+        "max": [
+          0.448,
+          0.46,
+          -0.276
+        ]
+      }
+    },
+    {
+      "name": "lid_board_0",
+      "path": "loot_chest/lid/lid_board_0",
+      "triangles": 12,
+      "color": {
+        "name": "chest_wood_s0",
+        "hex": "#744d29"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.448,
+          0.46,
+          0.2487
+        ],
+        "max": [
+          0.448,
+          0.534,
+          0.306
+        ]
+      }
+    },
+    {
+      "name": "lid_board_1",
+      "path": "loot_chest/lid/lid_board_1",
+      "triangles": 12,
+      "color": {
+        "name": "chest_wood_s1",
+        "hex": "#7a532f"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.448,
+          0.521,
+          0.1721
+        ],
+        "max": [
+          0.448,
+          0.5934,
+          0.2757
+        ]
+      }
+    },
+    {
+      "name": "lid_board_2",
+      "path": "loot_chest/lid/lid_board_2",
+      "triangles": 12,
+      "color": {
+        "name": "chest_wood_s2",
+        "hex": "#805935"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.448,
+          0.5699,
+          0.0614
+        ],
+        "max": [
+          0.448,
+          0.6263,
+          0.1908
+        ]
+      }
+    },
+    {
+      "name": "lid_board_3",
+      "path": "loot_chest/lid/lid_board_3",
+      "triangles": 12,
+      "color": {
+        "name": "chest_wood_s0",
+        "hex": "#744d29"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.448,
+          0.5971,
+          -0.0681
+        ],
+        "max": [
+          0.448,
+          0.6263,
+          0.0681
+        ]
+      }
+    },
+    {
+      "name": "lid_board_4",
+      "path": "loot_chest/lid/lid_board_4",
+      "triangles": 12,
+      "color": {
+        "name": "chest_wood_s1",
+        "hex": "#7a532f"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.448,
+          0.5699,
+          -0.1908
+        ],
+        "max": [
+          0.448,
+          0.6263,
+          -0.0614
+        ]
+      }
+    },
+    {
+      "name": "lid_board_5",
+      "path": "loot_chest/lid/lid_board_5",
+      "triangles": 12,
+      "color": {
+        "name": "chest_wood_s2",
+        "hex": "#805935"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.448,
+          0.521,
+          -0.2757
+        ],
+        "max": [
+          0.448,
+          0.5934,
+          -0.1721
+        ]
+      }
+    },
+    {
+      "name": "lid_board_6",
+      "path": "loot_chest/lid/lid_board_6",
+      "triangles": 12,
+      "color": {
+        "name": "chest_wood_s0",
+        "hex": "#744d29"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.448,
+          0.46,
+          -0.306
+        ],
+        "max": [
+          0.448,
+          0.534,
+          -0.2487
+        ]
+      }
+    },
+    {
+      "name": "lid_strap_0",
+      "path": "loot_chest/lid/lid_strap_0",
+      "triangles": 76,
+      "color": {
+        "name": "chest_band_s1",
+        "hex": "#4c4f53"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.28,
+          0.4,
+          -0.32
+        ],
+        "max": [
+          -0.22,
+          0.64,
+          0.32
+        ]
+      }
+    },
+    {
+      "name": "lid_strap_1",
+      "path": "loot_chest/lid/lid_strap_1",
+      "triangles": 76,
+      "color": {
+        "name": "chest_band_s1",
+        "hex": "#4c4f53"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.22,
+          0.4,
+          -0.32
+        ],
+        "max": [
+          0.28,
+          0.64,
+          0.32
+        ]
+      }
+    },
+    {
+      "name": "hasp",
+      "path": "loot_chest/lid/hasp",
+      "triangles": 12,
+      "color": {
+        "name": "chest_band_s0",
+        "hex": "#46494d"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.03,
+          0.33,
+          0.306
+        ],
+        "max": [
+          0.03,
+          0.45,
+          0.332
+        ]
+      }
+    }
+  ],
+  "joints": [
+    {
+      "node": "lid",
+      "type": "hinge",
+      "pivot_m": [
+        0.0,
+        0.4,
+        -0.32
+      ],
+      "axis": "right",
+      "min": 0.0,
+      "max": 110.0,
+      "unit": "deg"
+    }
+  ],
+  "sockets": [
+    {
+      "name": "loot",
+      "path": "loot_chest/loot",
+      "position_m": [
+        0.0,
+        0.055,
+        0.0
+      ],
+      "facing": "up"
+    }
+  ],
+  "library": [],
+  "errors": [],
+  "warnings": [],
+  "files": {
+    "report": "report.json",
+    "sheet": "sheet.png"
+  },
+  "timings_ms": {
+    "script": 2.0398,
+    "mesh": 0.4898,
+    "render": 401.2455,
+    "export": 0.2561,
+    "total": 405.1264
+  }
+}

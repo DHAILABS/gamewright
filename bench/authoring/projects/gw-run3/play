@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+# ./play [LEVEL.json]: open the game in a window. Arrows or WASD move, Space dashes, R restarts, Escape quits.
+exec "$(dirname "${BASH_SOURCE[0]}")/lantern-run.sh" play "$@"

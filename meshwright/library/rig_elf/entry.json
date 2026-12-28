@@ -1,0 +1,50 @@
+{
+  "name": "rig_elf",
+  "kind": "asset",
+  "description": "Slender elf archer, 1.75 m, on the standard humanoid rig: a body with trousers and boots painted on, a bound tunic, hair and eyes rigid on the head, a recurve bow with its string in the left hand, and the ten ready-made clips tuned light and eager.",
+  "tags": [
+    "elf",
+    "archer",
+    "humanoid",
+    "person",
+    "character",
+    "rig",
+    "standard-rig",
+    "skinned",
+    "auto-skin",
+    "clips",
+    "walk",
+    "run",
+    "attack",
+    "die",
+    "bow",
+    "realistic"
+  ],
+  "size_m": {
+    "width": 1.8064,
+    "height": 1.7504,
+    "depth": 1.1633
+  },
+  "triangles": 13340,
+  "parts": [
+    "body",
+    "tunic",
+    "hair",
+    "eye_l",
+    "eye_r",
+    "bow",
+    "bowstring"
+  ],
+  "joints": [],
+  "sockets": [],
+  "palette": [
+    "#e8c4a0",
+    "#3f6b3a",
+    "#e6d48c",
+    "#3a6a8a",
+    "#7a5230",
+    "#e8e2d0"
+  ],
+  "added": "2026-12-07",
+  "source": "Slice 33 example (standard rigs)"
+}

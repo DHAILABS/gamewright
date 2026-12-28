@@ -1,0 +1,30 @@
+{
+  "name": "boulder",
+  "kind": "asset",
+  "description": "Granite field boulder sunk into earth with ragged olive lichen colonies, damp soil stain, and automatic far form",
+  "tags": [
+    "rock",
+    "stone",
+    "boulder",
+    "granite",
+    "nature",
+    "lichen",
+    "exterior"
+  ],
+  "size_m": {
+    "width": 1.7117,
+    "height": 0.9561,
+    "depth": 1.0453
+  },
+  "triangles": 800,
+  "parts": [
+    "boulder"
+  ],
+  "joints": [],
+  "sockets": [],
+  "palette": [
+    "#62666b"
+  ],
+  "added": "2026-12-05",
+  "source": ""
+}

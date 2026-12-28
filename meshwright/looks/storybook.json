@@ -1,0 +1,41 @@
+{
+  "name": "storybook",
+  "labels": [
+    "storybook",
+    "hand-painted",
+    "painterly",
+    "warm",
+    "soft",
+    "cozy",
+    "fantasy",
+    "illustrated",
+    "picture-book",
+    "whimsical"
+  ],
+  "description": "Warm hand-painted look with soft baked light, golden lit sides, cool shade, thin coloured ink lines and gentle brushwork.",
+  "good_for": "Cozy fantasy villages, fairy-tale props, children's adventures and RPG towns.",
+  "preset": "painted",
+  "dials": {
+    "detail": 0.35,
+    "warmth": 0.75,
+    "saturation": 0.55,
+    "value": 0.56,
+    "edges": 0.55,
+    "strokes": 0.45,
+    "top_light": 0.35,
+    "outline": 0.15,
+    "line_color": 0.85,
+    "crevices": 0.25
+  },
+  "look_measured": {
+    "mean_saturation": 0.3734,
+    "value_contrast": 0.58,
+    "outline_width_px": 0.8651,
+    "crevice_darkness": 0.6823,
+    "gloss": 0.2733
+  },
+  "pictures": {
+    "probe": "pictures/storybook_probe.png",
+    "chest": "pictures/storybook_chest.png"
+  }
+}

@@ -1,0 +1,105 @@
+[workspace]
+
+[package]
+name = "world-viewer"
+default-run = "world-viewer"
+version = "0.3.0"
+edition = "2024"
+rust-version = "1.95"
+publish = false
+
+[features]
+import-cache = ["gw-assets/import-cache"]
+film = ["dep:re_rav1d", "dep:ogg", "dep:oxideav-theora", "gw-audio/vorbis"]
+drive = ["gw-audio/tap"]
+gameplay = ["dep:gw-physics"]
+egui = ["dep:egui"]
+
+[dependencies]
+# AV1, a port of dav1d. Its assembler comes at the end of this file. The film has 10 bits, so both depths stay.
+re_rav1d = { version = "=0.1.3", optional = true, default-features = false, features = ["bitdepth_8", "bitdepth_16"] }
+# Theora, for the film before it: it plays where the new one can't be decoded.
+ogg = { version = "0.8", optional = true }
+oxideav-theora = { version = "=0.0.12", optional = true }
+egui = { version = "0.31.1", optional = true, default-features = false }
+gw-physics = { path = "../../crates/physics", optional=true, features = ["snapshot"] }
+gw-spatial = { path = "../../crates/spatial" }
+gw-cases = { path = "../../crates/cases" }
+gamewright = { path = "../../crates/gamewright" }
+gw-audio = { path = "../../crates/audio" }
+anyhow = "1"
+# The timestamp readbacks use arrays larger than 64 on every target.
+bytemuck = { version = "1", features = ["derive", "min_const_generics"] }
+clap = { version = "4", features = ["derive"] }
+glam = {version="0.30", features=["serde"]}
+gw-room = { path = "../../games/room" }
+gw-scene = { path = "../../crates/scene" }
+gw-tiles = { path = "../../crates/tiles" }
+ab_glyph = "0.2"
+unicode-segmentation = "1.14"
+rustybuzz = "0.20"
+unicode-bidi = "0.3"
+image = { version = "0.25", default-features = false, features = ["png","jpeg","bmp","tga"] }
+pollster = "0.4"
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["float_roundtrip"] }
+wgpu = "24"
+winit = {version="0.30", features=["serde"]}
+gw-assets = { path = "../../crates/assets" }
+roxmltree = "0.21"
+naga = { version = "24", features = ["wgsl-in"] }
+
+[dev-dependencies]
+gw-physics = { path = "../../crates/physics", features = ["snapshot"] }
+tempfile = "3"
+
+[profile.dev]
+debug = 0
+
+[target.'cfg(target_os = "linux")'.dependencies]
+libc = "0.2"
+
+# How much room there is on the card. The same version as wgpu's.
+[target.'cfg(windows)'.dependencies]
+windows = { version = "0.58", features = ["Win32_Foundation", "Win32_Graphics_Dxgi", "Win32_Graphics_Dxgi_Common"] }
+
+# Keep automated screenshots fast without changing image quality.
+[profile.dev.package.png]
+opt-level = 3
+
+[profile.dev.package.flate2]
+opt-level = 3
+
+[profile.dev.package.miniz_oxide]
+opt-level = 3
+
+[profile.dev.package.fdeflate]
+opt-level = 3
+
+[profile.dev.package.sha2]
+opt-level = 3
+
+[profile.dev.package.gw-spatial]
+opt-level = 3
+
+# Keep the fixed-step crowd solve affordable in the development player.
+[profile.dev.package.gw-scene]
+opt-level = 2
+
+[profile.dev.package.gw-audio]
+opt-level = 2
+
+# Decode a film in real time on development builds too.
+[profile.dev.package.re_rav1d]
+opt-level = 3
+debug-assertions = false
+overflow-checks = false
+
+# Lets the Mac draw while another thread compiles shaders. See its GAMEWRIGHT.md.
+[patch.crates-io]
+wgpu-hal = { path = "../../third_party/wgpu-hal" }
+
+# The decoder in assembler, several times as fast. On x86 the build needs nasm 2.14 or newer (on the PATH, or named by
+# NASM). A Mac with an Intel processor has none, and decodes in plain code. On Apple's own the compiler brings the assembler.
+[target.'cfg(any(all(target_arch = "x86_64", any(windows, target_os = "linux")), all(target_arch = "aarch64", target_vendor = "apple")))'.dependencies]
+re_rav1d = { version = "=0.1.3", optional = true, default-features = false, features = ["asm"] }

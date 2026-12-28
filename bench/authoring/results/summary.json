@@ -1,0 +1,165 @@
+{
+ "date": "2026-12-14",
+ "model": "claude-fable-5-2",
+ "note": "One run per stack, all three at once on one laptop. Seconds and tool calls are the harness's figures per phase; output tokens are summed from each session's transcript. Lines are the builder's own count and include its tests. The gw-run2 entry is a second gamewright session run alone later the same day, after `gw new` began writing ENGINE.md into every project; its builds ran at low priority beside other work, so its seconds do not compare. The gw-run3 entry is a third gamewright session, also alone and at low priority, with the stack paragraph under 'gamewright, from the third run on' in stacks.md.",
+ "stacks": {
+  "rust": {
+   "stack": "Plain Rust (winit, softbuffer, png, serde_json)",
+   "phase1": {
+    "seconds": 542,
+    "tool_calls": 25,
+    "output_tokens": 50957,
+    "lines_total": 1127,
+    "scripts_passed": 5,
+    "scripts": 5,
+    "observations_matched": 174,
+    "observations": 174,
+    "shots_passed": 2,
+    "shots": 2
+   },
+   "phase2": {
+    "seconds": 297,
+    "tool_calls": 11,
+    "output_tokens": 31806,
+    "lines_total": 1573,
+    "scripts_passed": 8,
+    "scripts": 8,
+    "observations_matched": 779,
+    "observations": 779,
+    "shots_passed": 3,
+    "shots": 3
+   }
+  },
+  "godot": {
+   "stack": "Godot 4.8 rc1, GDScript",
+   "phase1": {
+    "seconds": 549,
+    "tool_calls": 30,
+    "output_tokens": 39668,
+    "lines_total": 1000,
+    "scripts_passed": 5,
+    "scripts": 5,
+    "observations_matched": 174,
+    "observations": 174,
+    "shots_passed": 2,
+    "shots": 2
+   },
+   "phase2": {
+    "seconds": 436,
+    "tool_calls": 25,
+    "output_tokens": 42726,
+    "lines_total": 1366,
+    "scripts_passed": 8,
+    "scripts": 8,
+    "observations_matched": 779,
+    "observations": 779,
+    "shots_passed": 3,
+    "shots": 3
+   }
+  },
+  "gw": {
+   "stack": "gamewright via gw new",
+   "phase1": {
+    "seconds": 926,
+    "tool_calls": 52,
+    "output_tokens": 79386,
+    "lines_total": 1153,
+    "scripts_passed": 5,
+    "scripts": 5,
+    "observations_matched": 174,
+    "observations": 174,
+    "shots_passed": 2,
+    "shots": 2
+   },
+   "phase2": {
+    "seconds": 595,
+    "tool_calls": 19,
+    "output_tokens": 55877,
+    "lines_total": 1646,
+    "scripts_passed": 8,
+    "scripts": 8,
+    "observations_matched": 779,
+    "observations": 779,
+    "shots_passed": 3,
+    "shots": 3
+   }
+  },
+  "gw-run2": {
+   "stack": "gamewright via gw new, with ENGINE.md in the project",
+   "phase1": {
+    "seconds": 1484,
+    "tool_calls": 68,
+    "output_tokens": 96718,
+    "model_turns": 56,
+    "lines_total": 677,
+    "scripts_passed": 5,
+    "scripts": 5,
+    "observations_matched": 174,
+    "observations": 174,
+    "shots_passed": 2,
+    "shots": 2
+   },
+   "phase2": {
+    "seconds": 768,
+    "tool_calls": 19,
+    "output_tokens": 49607,
+    "model_turns": 17,
+    "lines_total": 954,
+    "scripts_passed": 8,
+    "scripts": 8,
+    "observations_matched": 779,
+    "observations": 779,
+    "shots_passed": 3,
+    "shots": 3
+   },
+   "round1_tool_calls_by_purpose": {
+    "first_run": {
+     "reading_engine_source": 9,
+     "reproducing_last_digits_of_the_worked_example": 11,
+     "everything_else": 32
+    },
+    "second_run": {
+     "reading_engine_source": 7,
+     "reproducing_last_digits_of_the_worked_example": 18,
+     "everything_else": 43
+    }
+   },
+   "lines_outside_project": 491
+  },
+  "gw-run3": {
+   "stack": "gamewright via gw new, with the later stack paragraph and ENGINE.md's sections on numbers and on which starter files a game may delete",
+   "phase1": {
+    "seconds": 833,
+    "tool_calls": 31,
+    "output_tokens": 55524,
+    "model_turns": 23,
+    "lines_total": 865,
+    "scripts_passed": 5,
+    "scripts": 5,
+    "observations_matched": 174,
+    "observations": 174,
+    "shots_passed": 2,
+    "shots": 2
+   },
+   "phase2": {
+    "seconds": 426,
+    "tool_calls": 16,
+    "output_tokens": 42973,
+    "model_turns": 13,
+    "lines_total": 1209,
+    "scripts_passed": 8,
+    "scripts": 8,
+    "observations_matched": 779,
+    "observations": 779,
+    "shots_passed": 3,
+    "shots": 3
+   },
+   "round1_tool_calls_by_purpose": {
+    "reading_engine_source": 4,
+    "reproducing_last_digits_of_the_worked_example": 1,
+    "everything_else": 26
+   },
+   "lines_outside_project": 555
+  }
+ }
+}

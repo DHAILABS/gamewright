@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lowline II · Second Sight — Gamewright</title>
+<!-- SITE_META -->
+<style>
+*{box-sizing:border-box}
+body{background:#050a0c;color:#dceae9;font:15px system-ui,sans-serif;margin:0;color-scheme:dark;--ice:#76e7e9;--amber:#ff9b56;--border:#22353b}
+main{max-width:1440px;margin:auto;padding:0 3vw 32px}
+header,footer,nav,.controls,aside section,aside label{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{height:86px}
+header a{color:var(--ice);text-decoration:none;font:13px monospace;white-space:nowrap}
+header a:hover{text-decoration:underline}
+h1{font-size:clamp(18px,2vw,29px);letter-spacing:.21em;margin:0;font-weight:730}
+h1 span{color:var(--amber);font:14px monospace;letter-spacing:.24em;margin-left:12px}
+small,footer,#status,time{font:12px/1.5 monospace;letter-spacing:.08em;text-transform:uppercase;color:#91afb4}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) 252px;gap:22px}
+#stage{position:relative;background:black;aspect-ratio:16/9}
+video,canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+#stage:fullscreen{height:100vh;width:100vw;display:grid;place-items:center}
+#stage:fullscreen canvas{inset:auto;width:min(100vw,177.778vh);height:auto}
+canvas.orbit{cursor:grab;touch-action:none}canvas.orbit:active{cursor:grabbing}
+button,select{font:inherit;color:inherit;background:#101d21;border:1px solid var(--border);padding:10px 14px;cursor:pointer;border-radius:3px}
+button:hover,button[aria-pressed=true],select:hover{color:var(--ice);border-color:var(--ice)}
+button:disabled,fieldset:disabled{opacity:.48;cursor:default}
+#play{color:#04171a;background:var(--ice);min-width:72px;font-weight:650}
+#start{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:#041317de;color:#faffff;border:1px solid var(--ice);padding:16px 28px;border-radius:40px}
+.controls{padding:12px 0}
+input{accent-color:var(--ice);cursor:pointer;margin:0;min-width:0}
+#seek{flex:1}
+time{color:#d0e8e6;white-space:nowrap;letter-spacing:0}
+aside{border-top:2px solid var(--ice);padding:18px 0 0}
+aside section{gap:4px;margin-bottom:12px}
+aside section>*{flex:1}
+fieldset{border:0;min-width:0;padding:0;margin:16px 0}
+fieldset label{font-size:14px;margin:16px 0 6px}
+fieldset input,fieldset button,select{width:100%}
+output{color:var(--amber);font-family:monospace}
+p{line-height:1.55;color:#a9bec1;font-size:14px;margin:14px 0}
+#status{color:var(--ice);letter-spacing:.03em}
+#cuts{display:grid;grid-template-columns:repeat(7,1fr);gap:7px;margin-top:14px}
+#cuts button{text-align:left;background:#0c1619;font-size:14px;height:100%}
+#cuts small{display:block;font-size:11px;color:var(--amber);margin-bottom:3px}
+#cuts button.current{border-color:#567d84;background:#12262c}
+footer{margin-top:26px;border-top:1px solid var(--border);padding-top:15px;font-size:11px}
+@media(max-width:980px){.grid{grid-template-columns:1fr;gap:6px}#cuts{grid-template-columns:repeat(4,1fr)}aside{display:grid;grid-template-columns:1fr 1fr;gap:16px}fieldset{margin:0}fieldset label:first-child{margin-top:0}}
+@media(max-width:600px){h1 span{display:block;margin:6px 0 0;font-size:12px}header small{display:none}aside{display:block}#cuts{grid-template-columns:repeat(2,1fr)}.controls{gap:6px}.controls button{padding:8px;font-size:14px}#play{min-width:52px}footer{flex-wrap:wrap}time{font-size:11px}}
+</style>
+<main>
+<header><h1>LOWLINE II <span>SECOND SIGHT</span></h1><!-- BRAND --></header>
+<div class="grid">
+<div>
+<div id="stage">
+<video id="film" playsinline preload="metadata" aria-label="Lowline II, Second Sight" poster="@POSTER@"></video>
+<canvas id="gpu" hidden aria-label="WebGPU scene playback"></canvas>
+<button id="start">▶ &nbsp; Watch film</button>
+</div>
+<nav class="controls" aria-label="Playback">
+<button id="play">Play</button>
+<input id="seek" type="range" aria-label="Timeline" min="0" max="54" step="any" value="0">
+<time id="clock">00.00 / 54</time>
+<button id="mute">Mute</button>
+<button id="full" title="Full screen" aria-label="Full screen">⛶</button>
+</nav>
+</div>
+<aside>
+<div>
+<section>
+<button id="movie" aria-pressed="true">Film</button>
+<button id="live" aria-pressed="false">WebGPU</button>
+</section>
+<div role="status" id="status">720p · Stereo · 30 fps</div>
+<p id="hint">A courier steps into Vesper Optics. Someone has already placed an order in her name.</p>
+<p id="tips">Switch to WebGPU to draw the recorded shots on your GPU. Pick a moment below or step one frame with the arrow keys.</p>
+</div>
+<fieldset id="tools" disabled>
+<label for="station">Camera</label>
+<select id="station"><option value="0">Film camera</option></select>
+<label for="view">Render view</label>
+<select id="view">
+<option value="0">Shaded</option><option value="7">Bloom</option><option value="2">Depth</option>
+<option value="5">Planar reflection</option><option value="1">Motion vectors</option>
+<option value="3">Reaction mask</option><option value="4">Diffusion mask</option>
+<option value="6">Linear colour</option>
+</select>
+<label for="ev">Exposure <output id="evText">0 EV</output></label>
+<input type="range" id="ev" min="-3" max="3" step=".1" value="0">
+<label for="glow">Bloom <output id="glowText">100%</output></label>
+<input type="range" id="glow" min="0" max="300" step="5" value="100">
+<button id="reset" style="margin-top:18px">Reset look</button>
+</fieldset>
+</aside>
+</div>
+<nav id="cuts" aria-label="Jump to a moment"></nav>
+<footer><span>Vesper Optics &nbsp; / &nbsp; Work order 004061</span><span>Music &amp; sound sources &nbsp; / &nbsp; Cyberwave Orchestra</span></footer>
+</main>
+<!-- MEDIA -->
+<script type="module">
+/* RUNTIME */
+const el = id => document.getElementById(id);
+const film = el('film'), canvas = el('gpu'), view = el('view');
+/* INSPECT */
+function decode(id) {
+    const s = atob(el(id).textContent), b = new Uint8Array(s.length);
+    for (let i=0; i<s.length; i++) b[i] = s.charCodeAt(i);
+    el(id).remove();
+    return b;
+}
+async function unpack(id) {
+    const response = el(id) ? new Response(decode(id)) : await fetch(id+'.bin');
+    if (!response.ok) throw Error('Could not load the workshop. The film is ready.');
+    return new Response(response.body.pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();
+}
+if (el('videoData')) film.src = URL.createObjectURL(new Blob([decode('videoData')], {type:'video/mp4'}));
+else film.src = '../media/lowline2.mp4';
+const notes = [
+    'A courier steps into Vesper Optics. Someone has already placed an order in her name.',
+    'Suspended optical assemblies sit behind cold glass. Bubbles collect in front of the lenses.',
+    'A clockwork moth flexes its wings on an artificial hand. Watch the scan line roll down the monitor.',
+    'The work order is clipped to the bench. Look at the red instructions under the name.',
+    'The cutting mat lights the frozen glass from below. Nara’s breath drifts between the bottles.',
+    'An empty face and two detached arms wait on a cradle ringed with inspection lights.',
+    'Each welding tip fires its own light. The sparks fall under gravity as the cooling jets open.',
+    'The shield plates close in pairs around a light that has just come on in the chest.',
+    'Two optical carriages lower in sequence. Follow the guides as they pull clear of the sockets.',
+    'The clamps bring in two halves of a porcelain shell made from the courier’s own face.',
+    'A blue line passes over the assembled face. Look for the etched marks below the eyes.',
+    'The irises rotate in their sockets. The room briefly goes quiet before the light holds.',
+    'The camera returns to Nara as she looks up. The warm key light catches the edge of her hood.',
+    'The head tilts towards the courier. The optics, mask and ear pieces turn together.'
+];
+const tips = [
+    'Pick a camera to explore the room. Use the arrow keys to step through a shot.',
+    'Grey marks still pixels. Colour shows how far they moved since the previous frame.',
+    'Brighter pixels are farther away. Compare the bottles and the courier at 17.4 seconds.',
+    'Bright areas reduce the influence of previous frames. Look for sparks in Arc weld.',
+    'The mask shows where light diffuses through skin. Try Recognition for a close view.',
+    'This buffer feeds the floor reflection. Try Arrival and step forward into the shop.',
+    'Scene colour before the final film grade. Values above white are clipped for display.',
+    'Isolate the halo around bright surfaces. Try the optical bank or the first flash of the irises.'
+];
+const cuts = [
+    [0, 'Arrival'], [6.4,'Optical bank'], [11.8,'Brass moth'], [14.1,'Work order'],
+    [17.4,'Nara'], [19.7,'Assembly rig'], [25,'Arc weld'], [28.9,'Rib plates'],
+    [33.4,'Lens carriage'], [37.1,'Porcelain'], [39.8,'Calibration'],
+    [41.2,'First light'], [44.8,'Recognition'], [49.7,'Second sight']
+];
+for (const [when, label] of cuts) {
+    const b = document.createElement('button');
+    b.innerHTML = '<small>' + when.toFixed(1).padStart(4,'0') + ' S</small>' + label;
+    b.onclick = () => { if (orbit) setStation(0); seek(when); };
+    el('cuts').append(b);
+}
+let pipeline, track, stride, enabled=false, busy=false, last=-1, version=0, rendered=-1;
+function sync() {
+    const t = film.currentTime;
+    el('clock').textContent = t.toFixed(2).padStart(5,'0')+' / 54';
+    el('seek').value = t;
+    const i = cuts.findLastIndex(([when]) => t >= when - 0.001);
+    for (const [k,b] of [...el('cuts').children].entries()) b.classList.toggle('current', k===i);
+    const hint = enabled && orbit ? 'Drag the image to orbit and scroll to zoom. Press Play to watch the machinery from here.' : notes[i];
+    if (el('hint').textContent !== hint) el('hint').textContent = hint;
+    if (enabled) draw();
+}
+function seek(t) {
+    el('start').hidden = true;
+    film.currentTime = Math.max(0, Math.min(t,54));
+    last = -1;
+    sync();
+}
+function toggle() {
+    if (!film.paused) film.pause();
+    else film.play().catch(err => el('status').textContent = err.message);
+}
+function advance() {
+    sync();
+    if (!film.paused) requestAnimationFrame(advance);
+}
+film.onplay = () => {
+    el('start').hidden = true;
+    el('play').textContent = 'Pause';
+    advance();
+};
+film.onpause = () => { el('play').textContent = 'Play'; sync(); };
+film.onseeked = sync;
+el('start').onclick = el('play').onclick = film.onclick = toggle;
+canvas.onclick = () => { if (!orbit) toggle(); };
+el('seek').oninput = e => seek(+e.target.value);
+el('mute').onclick = () => {
+    film.muted = !film.muted;
+    el('mute').textContent = film.muted ? 'Unmute' : 'Mute';
+};
+el('full').onclick = () => document.fullscreenElement ?
+    document.exitFullscreen() : el('stage').requestFullscreen();
+window.onkeydown = e => {
+    if (e.target.matches('select,input') || e.altKey || e.ctrlKey || e.metaKey) return;
+    if (e.code==='Space' && !e.target.matches('button')) {e.preventDefault(); toggle();}
+    if (e.key==='ArrowRight' || e.key==='ArrowLeft') {
+        e.preventDefault();
+        film.pause();
+        seek((Math.round(film.currentTime*30)+(e.key==='ArrowRight'?1:-1))/30);
+    }
+};
+const filmTips = el('tips').textContent;
+function mode(on) {
+    enabled = on;
+    if (!on && orbit) setStation(0);
+    el('tips').textContent = on ? tips[+view.value] : filmTips;
+    el('live').setAttribute('aria-pressed',on);
+    el('movie').setAttribute('aria-pressed',!on);
+    el('tools').disabled = !on;
+    el('status').textContent = on ? pipeline.tier+' · '+pipeline.width+' × '+pipeline.height : '720p · Stereo · 30 fps';
+    canvas.hidden = !on;
+    last = -1;
+    sync();
+}
+function fail(message) {
+    mode(false);
+    el('live').disabled = true;
+    el('status').textContent = message;
+}
+async function draw() {
+    if (busy) return;
+    const index = Math.floor(film.currentTime*30+0.00001);
+    canvas.hidden = index >= 1530;
+    if (canvas.hidden || (index===last && rendered===version)) return;
+    busy = true;
+    const packet = new Float32Array(track, index*stride, stride/4).slice();
+    // History flag, camera exposure, halo weight and diagnostic output.
+    if (last!==index-1 || rendered!==version) packet[3137]=0;
+    packet[3368] += +el('ev').value;
+    packet[3370] *= +el('glow').value/100;
+    packet[3373] = +view.value;
+    if (orbit) placeCamera(packet);
+    last = index;
+    rendered = version;
+    try {
+        await pipeline.render(packet);
+    } catch (e) { fail(e.message); }
+    busy = false;
+    if (enabled && (rendered!==version || last!==Math.floor(film.currentTime*30+0.00001))) draw();
+}
+el('movie').onclick = () => mode(false);
+el('live').onclick = async () => {
+    if (enabled) return;
+    film.pause();
+    el('start').hidden = true;
+    if (film.currentTime>=51) seek(49.7);
+    if (!pipeline) {
+        el('live').disabled = el('movie').disabled = true;
+        el('status').textContent='Preparing the workshop…';
+        try {
+            if (!navigator.gpu) throw Error('WebGPU unavailable. The film is ready.');
+            const [scene,poses] = await Promise.all([unpack('sceneData'),unpack('motionData')]);
+            const {files,uniformBytes} = unpackCinema(scene);
+            stride=uniformBytes;
+            track=poses;
+            if (stride!==14400 || track.byteLength!==1530*stride) throw Error('Invalid workshop data. The film is ready.');
+            const init=await cinema(canvas,files,matchMedia('(max-width:800px)').matches?'economy':'full',stride,fail);
+            pipeline=await init(new Uint8Array(track,0,stride));
+        } catch (e) { fail(e.message); return; }
+        finally { el('movie').disabled=false; }
+        el('live').disabled=false;
+    }
+    mode(true);
+};
+function edit() {
+    el('evText').textContent = el('ev').value+' EV';
+    el('glowText').textContent = el('glow').value+'%';
+    el('tips').textContent = tips[+view.value];
+    el('ev').disabled = el('glow').disabled = view.value !== '0';
+    version++;
+    sync();
+}
+el('ev').oninput = el('glow').oninput = view.onchange = edit;
+el('reset').onclick = () => {
+    el('ev').value=0;
+    el('glow').value=100;
+    view.value=0;
+    edit();
+};
+</script>
+</html>

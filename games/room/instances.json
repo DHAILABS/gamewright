@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "half_size": [3, 5],
+  "spawn": {"xz": [0, 3.65]},
+  "altar": [0, -3.7],
+  "graph": {
+    "version": 1,
+    "prefabs": {
+      "passage": [
+        {"id":"frame","children":[
+          {"id":"gate","component":{"asset":"courtyard","width":6}}
+        ]}
+      ]
+    },
+    "instances": [
+      {"id":"entrance","prefab":"passage"},
+      {"id":"east","prefab":"passage","local":{"position":[1.5,0,-2.5],"yaw_deg":90},
+       "overrides":{"frame/gate":{"component":{"asset":"courtyard","width":5}}}}
+    ]
+  }
+}

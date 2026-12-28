@@ -1,0 +1,11 @@
+[workspace]
+
+[package]
+name="gw-media"
+edition="2024"
+version="0.1.0"
+publish=false
+
+[dependencies]
+gw-audio={path="../audio"}
+symphonia={version="0.5", default-features=false, features=["mp3","flac","vorbis","ogg","pcm","wav"]}

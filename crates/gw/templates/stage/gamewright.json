@@ -1,0 +1,7 @@
+{
+  "version":1, "host":"stage", "name":"__NAME__", "hz":60,
+  "sources":["Cargo.toml","src/main.rs"],
+  "actions":{"move":"WASD","pick":"Left mouse or tap","zoom":"Wheel","orbit":"Q and E","drag":"Right mouse","exit":"Escape"},
+  "observations":{"/ticks":"60 Hz ticks","/picked":"Selected a ground point","/position":"Actor or camera target position in millimetres"},
+  "cases":{"start":"route.json"}
+}

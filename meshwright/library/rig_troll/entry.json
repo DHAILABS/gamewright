@@ -1,0 +1,48 @@
+{
+  "name": "rig_troll",
+  "kind": "asset",
+  "description": "Hulking troll, 2.4 m, on the standard humanoid rig: a blended body bound with automatic weights, a rigid belt and flaps on the hips, a stone-studded club in the right hand, and the ten ready-made clips tuned heavy and tired (idle, walk, run, jump, crouch, attack, hit, die, sit, wave).",
+  "tags": [
+    "troll",
+    "giant",
+    "humanoid",
+    "creature",
+    "monster",
+    "rig",
+    "standard-rig",
+    "skinned",
+    "auto-skin",
+    "clips",
+    "walk",
+    "run",
+    "attack",
+    "die",
+    "club",
+    "painted"
+  ],
+  "size_m": {
+    "width": 3.4678,
+    "height": 2.4256,
+    "depth": 1.0998
+  },
+  "triangles": 12060,
+  "parts": [
+    "body",
+    "belt",
+    "flaps",
+    "club",
+    "eye_l",
+    "eye_r"
+  ],
+  "joints": [],
+  "sockets": [],
+  "palette": [
+    "#7d8a63",
+    "#3b2a1c",
+    "#6b4a2e",
+    "#5e4128",
+    "#e0c040"
+  ],
+  "added": "2026-12-07",
+  "source": "Slice 33 example (standard rigs)"
+}

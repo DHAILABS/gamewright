@@ -1,0 +1,20 @@
+{
+  "advanced": {
+    "decals": [
+      {
+        "pattern": "arrow",
+        "radius": 0.84,
+        "life": 0,
+        "fade": 0.0,
+        "depth": 0.21,
+        "rotation": 0,
+        "color": [
+          4.4,
+          2.66,
+          1.29,
+          1
+        ]
+      }
+    ]
+  }
+}

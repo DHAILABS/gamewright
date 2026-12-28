@@ -1,0 +1,14 @@
+{
+  "captures": {
+    "residents-front-240.png": "6e6b3d779380fff6796cdea8906c92fffe0aec31a740dd617eeff30802ce0fce",
+    "residents-front-270.png": "09066d73ccc3f314598c3b809e637cfff274a7386bf09ff9fc314164a00ee8ae",
+    "residents-reverse-270.png": "994498709694f639012e308b3b6d525cc19d70a1d244141373274670941bc8b9"
+  },
+  "motion_sha256": "8f1229c2ad286cda00cf8ff5e260796ae1800cdc1f4475f25f9cf6f7b0744fd5",
+  "normal_speed": "Ivar turns at the glass cue and other residents turn away from their previous activity. The occupied chair changes position during the final tracking shot.",
+  "slow_motion": "Frames 240–285 show the head turn beginning before the body has settled. The table group retains different arm poses. The reverse angle keeps the two crossing staff members separate.",
+  "failure_case": "The station test makes two workers request one slot and interrupts its holder. Reassigning it while retaining the old reservation fails the holder and uniqueness checks.",
+  "reuse": "Night Crossing uses an exclusive watch post with interrupted duty, an alert and restored ownership.",
+  "limitations": "This is a small set of authored work and reaction tasks. The check measures reservation progress and fallback times rather than pathfinding through arbitrary interiors.",
+  "open_issues": []
+}

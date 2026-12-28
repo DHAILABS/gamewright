@@ -1,0 +1,218 @@
+{
+  "ok": true,
+  "asset": "bookshelf",
+  "seed": 0,
+  "triangles": 96,
+  "budget": 300,
+  "size_m": {
+    "width": 0.8,
+    "height": 1.6,
+    "depth": 0.3
+  },
+  "bounds_m": {
+    "min": [
+      -0.4,
+      0.0,
+      -0.15
+    ],
+    "max": [
+      0.4,
+      1.6,
+      0.15
+    ]
+  },
+  "parts": [
+    {
+      "name": "base",
+      "path": "bookshelf/frame/base",
+      "triangles": 12,
+      "color": {
+        "name": null,
+        "hex": "#875f3d"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.4,
+          0.0,
+          -0.15
+        ],
+        "max": [
+          0.4,
+          0.025,
+          0.15
+        ]
+      }
+    },
+    {
+      "name": "top",
+      "path": "bookshelf/frame/top",
+      "triangles": 12,
+      "color": {
+        "name": null,
+        "hex": "#875f3d"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.4,
+          1.575,
+          -0.15
+        ],
+        "max": [
+          0.4,
+          1.6,
+          0.15
+        ]
+      }
+    },
+    {
+      "name": "side_left",
+      "path": "bookshelf/frame/side_left",
+      "triangles": 12,
+      "color": {
+        "name": null,
+        "hex": "#875f3d"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.375,
+          0.025,
+          -0.15
+        ],
+        "max": [
+          0.4,
+          1.575,
+          0.15
+        ]
+      }
+    },
+    {
+      "name": "side_right",
+      "path": "bookshelf/frame/side_right",
+      "triangles": 12,
+      "color": {
+        "name": null,
+        "hex": "#875f3d"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.4,
+          0.025,
+          -0.15
+        ],
+        "max": [
+          -0.375,
+          1.575,
+          0.15
+        ]
+      }
+    },
+    {
+      "name": "back",
+      "path": "bookshelf/frame/back",
+      "triangles": 12,
+      "color": {
+        "name": null,
+        "hex": "#65472f"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.375,
+          0.025,
+          -0.15
+        ],
+        "max": [
+          0.375,
+          1.575,
+          -0.135
+        ]
+      }
+    },
+    {
+      "name": "shelf_1",
+      "path": "bookshelf/shelves/shelf_1",
+      "triangles": 12,
+      "color": {
+        "name": null,
+        "hex": "#9b6f49"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.375,
+          0.4,
+          -0.135
+        ],
+        "max": [
+          0.375,
+          0.425,
+          0.15
+        ]
+      }
+    },
+    {
+      "name": "shelf_2",
+      "path": "bookshelf/shelves/shelf_2",
+      "triangles": 12,
+      "color": {
+        "name": null,
+        "hex": "#9b6f49"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.375,
+          0.7875,
+          -0.135
+        ],
+        "max": [
+          0.375,
+          0.8125,
+          0.15
+        ]
+      }
+    },
+    {
+      "name": "shelf_3",
+      "path": "bookshelf/shelves/shelf_3",
+      "triangles": 12,
+      "color": {
+        "name": null,
+        "hex": "#9b6f49"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.375,
+          1.175,
+          -0.135
+        ],
+        "max": [
+          0.375,
+          1.2,
+          0.15
+        ]
+      }
+    }
+  ],
+  "joints": [],
+  "sockets": [],
+  "library": [],
+  "errors": [],
+  "warnings": [],
+  "files": {
+    "report": "report.json",
+    "sheet": "sheet.png"
+  },
+  "timings_ms": {
+    "script": 0.7333,
+    "mesh": 0.0348,
+    "render": 276.5729,
+    "export": 0.0754,
+    "total": 278.2337
+  }
+}

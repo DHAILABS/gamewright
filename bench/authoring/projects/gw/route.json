@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "frames": [
+    {"ticks": 0, "expect": {"/lit": 0, "/lives": 3, "/state": "playing", "/player": [20.0, 90.0], "/dash_ready": true}},
+    {"ticks": 20, "stick": [0, -1], "accept": true, "expect": {"/player": [20.0, 30.0], "/dash_ready": false}},
+    {"ticks": 24, "stick": [1, 0], "expect": {"/lit": 1, "/player": [56.0, 30.0], "/lanterns": [true, false, false, false]}},
+    {"ticks": 60, "stick": [0, 1], "expect": {"/dash_ready": true}},
+    {"ticks": 63, "stick": [1, 0]},
+    {"ticks": 17, "stick": [0, 1], "expect": {"/lit": 2}},
+    {"ticks": 11, "stick": [-1, 0]},
+    {"ticks": 67, "stick": [0, -1]},
+    {"ticks": 8, "stick": [1, 0], "expect": {"/lit": 3}},
+    {"ticks": 53, "stick": [1, 0]},
+    {"ticks": 70, "stick": [0, 1]},
+    {"ticks": 20, "stick": [1, 0], "expect": {"/lit": 4, "/state": "playing"}},
+    {"ticks": 23, "stick": [1, 0]},
+    {"ticks": 74, "stick": [0, -1]},
+    {"ticks": 4, "stick": [1, 0], "expect": {"/state": "won", "/lives": 3, "/time": 514}},
+    {"ticks": 30, "stick": [-1, 0], "expect": {"/state": "won", "/time": 514, "/player": [296.0, 39.0], "/wardens": [[250.0, 106.0]]}}
+  ]
+}

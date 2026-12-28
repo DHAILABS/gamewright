@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "unit": 0.5,
+  "palette": {
+    "floor": [0.32, 0.34, 0.38],
+    "wall": [0.55, 0.52, 0.47],
+    "stair": [0.62, 0.42, 0.22],
+    "gallery": [0.25, 0.38, 0.52],
+    "pit": [0.18, 0.2, 0.16]
+  },
+  "steps": [
+    {"op": "add", "min": [0, -1, 0], "max": [24, 0, 24], "paint": "floor"},
+    {"op": "add", "min": [0, 0, 0], "max": [24, 8, 24], "paint": "wall"},
+    {"op": "cut", "min": [1, 0, 1], "max": [23, 8, 23]},
+    {"op": "cut", "min": [10, 0, 0], "max": [14, 5, 1]},
+    {"op": "add", "min": [1, 4, 12], "max": [23, 5, 23], "paint": "gallery"},
+    {"op": "add", "min": [4, 0, 8], "max": [6, 1, 12], "paint": "stair"},
+    {"op": "add", "min": [6, 0, 8], "max": [8, 2, 12], "paint": "stair"},
+    {"op": "add", "min": [8, 0, 8], "max": [10, 3, 12], "paint": "stair"},
+    {"op": "add", "min": [10, 0, 8], "max": [12, 4, 12], "paint": "stair"},
+    {"op": "add", "min": [12, 0, 8], "max": [14, 5, 12], "paint": "stair"},
+    {"op": "cut", "min": [16, -1, 2], "max": [20, 0, 6]},
+    {"op": "add", "min": [16, -5, 2], "max": [20, -4, 6], "paint": "pit"},
+    {"op": "mark", "at": [2, 0, 10], "kind": "spawn", "turn": 3}
+  ]
+}

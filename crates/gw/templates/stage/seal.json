@@ -1,0 +1,10 @@
+{
+ "version":1,"initial":"shut",
+ "states":{
+  "shut":{"duration":1,"repeat":true,"on":{"strike":"opening"}},
+  "opening":{"duration":0.8,"next":"open","tracks":{"seal":[
+    {"at":0,"value":{},"ease":"smooth"},{"at":0.8,"value":{"position":[0,3.6,0]}}
+  ]},"events":[{"at":0.45,"event":"chime"}]},
+  "open":{"duration":1,"tracks":{"seal":[{"at":0,"value":{"position":[0,3.6,0]}}]}}
+ }
+}

@@ -1,0 +1,182 @@
+{
+ "version": 1,
+ "unit": 1,
+ "palette": {
+  "floor": [
+   0.22,
+   0.23,
+   0.25
+  ],
+  "wall": [
+   0.3,
+   0.31,
+   0.34
+  ]
+ },
+ "models": {
+  "wheel-12": {
+   "path": "wheel-12.glb",
+   "solid": false
+  },
+  "wheel-20": {
+   "path": "wheel-20.glb",
+   "solid": false
+  },
+  "wheel-30": {
+   "path": "wheel-30.glb",
+   "solid": false
+  },
+  "piston": {
+   "path": "piston.glb"
+  }
+ },
+ "effects": {
+  "puff": {
+   "effect": "steam",
+   "scale": 0.8,
+   "period": 5.0
+  }
+ },
+ "steps": [
+  {
+   "op": "add",
+   "min": [
+    0,
+    -1,
+    0
+   ],
+   "max": [
+    12,
+    0,
+    12
+   ],
+   "paint": "floor"
+  },
+  {
+   "op": "add",
+   "min": [
+    0,
+    0,
+    2
+   ],
+   "max": [
+    12,
+    7,
+    3
+   ],
+   "paint": "wall"
+  },
+  {
+   "op": "mark",
+   "id": "start",
+   "kind": "spawn",
+   "at": [
+    6,
+    0,
+    10
+   ]
+  },
+  {
+   "op": "mark",
+   "id": "small",
+   "kind": "model:wheel-12",
+   "at": [
+    3,
+    2.2,
+    3.4
+   ],
+   "motion": {
+    "turn": {
+     "axis": [
+      0,
+      0,
+      1
+     ],
+     "turns": [
+      240,
+      12
+     ],
+     "from": 0
+    }
+   }
+  },
+  {
+   "op": "mark",
+   "id": "big",
+   "kind": "model:wheel-30",
+   "at": [
+    5.1,
+    2.2,
+    3.4
+   ],
+   "motion": {
+    "turn": {
+     "axis": [
+      0,
+      0,
+      1
+     ],
+     "turns": [
+      -240,
+      30
+     ],
+     "from": 186.0
+    }
+   }
+  },
+  {
+   "op": "mark",
+   "id": "last",
+   "kind": "model:wheel-20",
+   "at": [
+    6.35,
+    4.365063509461097,
+    3.4
+   ],
+   "motion": {
+    "turn": {
+     "axis": [
+      0,
+      0,
+      1
+     ],
+     "turns": [
+      240,
+      20
+     ],
+     "from": 60.0
+    }
+   }
+  },
+  {
+   "op": "mark",
+   "id": "still",
+   "kind": "model:wheel-12",
+   "at": [
+    1.2,
+    0.75,
+    3.4
+   ]
+  },
+  {
+   "op": "mark",
+   "id": "piston",
+   "kind": "model:piston",
+   "at": [
+    9.5,
+    0,
+    4.5
+   ]
+  },
+  {
+   "op": "mark",
+   "id": "steam",
+   "kind": "effect:puff",
+   "at": [
+    9.5,
+    1.5,
+    4.5
+   ]
+  }
+ ]
+}

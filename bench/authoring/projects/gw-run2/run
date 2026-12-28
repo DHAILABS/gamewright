@@ -1,0 +1,11 @@
+#!/bin/sh
+# Builds the game if its sources changed, then runs it with the given arguments.
+# check, shot and play call this. A build prints to stderr only.
+set -eu
+root=$(dirname "$0")
+bin="$root/target/release/lantern-run"
+if [ ! -x "$bin" ] || [ -n "$(find "$root/Cargo.toml" "$root/src" -newer "$bin" -print -quit)" ]; then
+    cargo build --release --quiet --manifest-path "$root/Cargo.toml" >&2
+fi
+# The default level is the one beside this script, wherever it is run from.
+LANTERN_LEVEL="${LANTERN_LEVEL:-$root/level.json}" exec "$bin" "$@"

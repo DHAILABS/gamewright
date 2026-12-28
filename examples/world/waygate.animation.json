@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "initial": "sealed",
+  "states": {
+    "sealed": {
+      "duration": 1,
+      "repeat": true,
+      "on": {"unlock": "opening"},
+      "tracks": {
+        "magic/iris": [{"at":0, "value":{"scale":0.04}}]
+      }
+    },
+    "opening": {
+      "duration": 1.5,
+      "next": "open",
+      "events": [
+        {"at":0.25,"event":"ignite"},
+        {"at":1.5,"event":"opened","data":{"path":"magic/crossing"}}
+      ],
+      "tracks": {
+        "magic/iris": [
+          {"at":0,"ease":"smooth","value":{"scale":0.04}},
+          {"at":1.15,"ease":"smooth","value":{"scale":1.12}},
+          {"at":1.5,"value":{}}
+        ]
+      }
+    },
+    "open": {
+      "duration": 2,
+      "repeat": true,
+      "on": {"lock":"sealed"},
+      "events": [{"at":2,"event":"pulse"}],
+      "tracks": {
+        "magic/iris": [
+          {"at":0,"ease":"smooth","value":{}},
+          {"at":1,"ease":"smooth","value":{"scale":0.91,"position":[0,0.08,0]}},
+          {"at":2,"value":{}}
+        ]
+      }
+    }
+  }
+}

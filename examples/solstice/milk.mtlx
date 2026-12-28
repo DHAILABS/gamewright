@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<materialx version="1.39">
+  <open_pbr_surface name="liquid" type="surfaceshader">
+    <input name="base_color" type="color3" value="0.96, 0.9, 0.78" />
+    <input name="base_metalness" type="float" value="0" />
+    <input name="specular_ior" type="float" value="1.345" />
+    <input name="specular_roughness" type="float" value="0.25" />
+    <input name="subsurface_color" type="color3" value="1, 0.931, 0.78" />
+    <input name="subsurface_radius" type="float" value="0.07" />
+    <input name="subsurface_weight" type="float" value="0.91" />
+  </open_pbr_surface>
+  <surfacematerial name="milk" type="material">
+    <input name="surfaceshader" type="surfaceshader" nodename="liquid" />
+  </surfacematerial>
+</materialx>

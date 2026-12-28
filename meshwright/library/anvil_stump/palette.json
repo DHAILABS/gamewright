@@ -1,0 +1,12 @@
+{
+  "name": "smithy",
+  "colors": {
+    "log": "#7a5a3a",
+    "log_b": "#6b4e33",
+    "log_end": "#b08a5a",
+    "iron": "#2e2e30",
+    "hoop": "#34322f",
+    "steel": "#8b8f92",
+    "pole": "#a08c6c"
+  }
+}

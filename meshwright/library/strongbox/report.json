@@ -1,0 +1,3411 @@
+{
+  "ok": true,
+  "asset": "strongbox",
+  "seed": 0,
+  "triangles": 7536,
+  "budget": 24000,
+  "size_m": {
+    "width": 0.6084,
+    "height": 0.408,
+    "depth": 0.429
+  },
+  "bounds_m": {
+    "min": [
+      -0.3042,
+      0.0,
+      -0.224
+    ],
+    "max": [
+      0.3042,
+      0.408,
+      0.205
+    ]
+  },
+  "parts": [
+    {
+      "name": "body",
+      "path": "strongbox/body",
+      "triangles": 812,
+      "color": {
+        "name": null,
+        "hex": "#24262a"
+      },
+      "colors": [
+        {
+          "name": null,
+          "hex": "#24262a"
+        },
+        {
+          "name": null,
+          "hex": "#0c0c0d"
+        }
+      ],
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.3,
+          0.0,
+          -0.2
+        ],
+        "max": [
+          0.3,
+          0.3,
+          0.2
+        ]
+      },
+      "uv_charts": 72,
+      "uv_stretch": 1.0353
+    },
+    {
+      "name": "body_rivet_1",
+      "path": "strongbox/body_rivets/body_rivet_1",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.2732,
+          0.0215,
+          0.2
+        ],
+        "max": [
+          -0.2602,
+          0.0345,
+          0.2042
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "body_rivet_2",
+      "path": "strongbox/body_rivets/body_rivet_2",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.2065,
+          0.0215,
+          0.2
+        ],
+        "max": [
+          -0.1935,
+          0.0345,
+          0.2042
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "body_rivet_3",
+      "path": "strongbox/body_rivets/body_rivet_3",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.1398,
+          0.0215,
+          0.2
+        ],
+        "max": [
+          -0.1268,
+          0.0345,
+          0.2042
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "body_rivet_4",
+      "path": "strongbox/body_rivets/body_rivet_4",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.0732,
+          0.0215,
+          0.2
+        ],
+        "max": [
+          -0.0602,
+          0.0345,
+          0.2042
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "body_rivet_5",
+      "path": "strongbox/body_rivets/body_rivet_5",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.0065,
+          0.0215,
+          0.2
+        ],
+        "max": [
+          0.0065,
+          0.0345,
+          0.2042
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "body_rivet_6",
+      "path": "strongbox/body_rivets/body_rivet_6",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.0602,
+          0.0215,
+          0.2
+        ],
+        "max": [
+          0.0732,
+          0.0345,
+          0.2042
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "body_rivet_7",
+      "path": "strongbox/body_rivets/body_rivet_7",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.1268,
+          0.0215,
+          0.2
+        ],
+        "max": [
+          0.1398,
+          0.0345,
+          0.2042
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "body_rivet_8",
+      "path": "strongbox/body_rivets/body_rivet_8",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.1935,
+          0.0215,
+          0.2
+        ],
+        "max": [
+          0.2065,
+          0.0345,
+          0.2042
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "body_rivet_9",
+      "path": "strongbox/body_rivets/body_rivet_9",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.2602,
+          0.0215,
+          0.2
+        ],
+        "max": [
+          0.2732,
+          0.0345,
+          0.2042
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "body_rivet_10",
+      "path": "strongbox/body_rivets/body_rivet_10",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.2602,
+          0.2655,
+          0.2
+        ],
+        "max": [
+          0.2732,
+          0.2785,
+          0.2042
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "body_rivet_11",
+      "path": "strongbox/body_rivets/body_rivet_11",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.1935,
+          0.2655,
+          0.2
+        ],
+        "max": [
+          0.2065,
+          0.2785,
+          0.2042
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "body_rivet_12",
+      "path": "strongbox/body_rivets/body_rivet_12",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.1268,
+          0.2655,
+          0.2
+        ],
+        "max": [
+          0.1398,
+          0.2785,
+          0.2042
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "body_rivet_13",
+      "path": "strongbox/body_rivets/body_rivet_13",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.0602,
+          0.2655,
+          0.2
+        ],
+        "max": [
+          0.0732,
+          0.2785,
+          0.2042
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "body_rivet_14",
+      "path": "strongbox/body_rivets/body_rivet_14",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.0065,
+          0.2655,
+          0.2
+        ],
+        "max": [
+          0.0065,
+          0.2785,
+          0.2042
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "body_rivet_15",
+      "path": "strongbox/body_rivets/body_rivet_15",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.0732,
+          0.2655,
+          0.2
+        ],
+        "max": [
+          -0.0602,
+          0.2785,
+          0.2042
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "body_rivet_16",
+      "path": "strongbox/body_rivets/body_rivet_16",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.1398,
+          0.2655,
+          0.2
+        ],
+        "max": [
+          -0.1268,
+          0.2785,
+          0.2042
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "body_rivet_17",
+      "path": "strongbox/body_rivets/body_rivet_17",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.2065,
+          0.2655,
+          0.2
+        ],
+        "max": [
+          -0.1935,
+          0.2785,
+          0.2042
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "body_rivet_18",
+      "path": "strongbox/body_rivets/body_rivet_18",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.2732,
+          0.2655,
+          0.2
+        ],
+        "max": [
+          -0.2602,
+          0.2785,
+          0.2042
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "body_rivet_19",
+      "path": "strongbox/body_rivets/body_rivet_19",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.2602,
+          0.0215,
+          -0.2042
+        ],
+        "max": [
+          0.2732,
+          0.0345,
+          -0.2
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "body_rivet_20",
+      "path": "strongbox/body_rivets/body_rivet_20",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.1935,
+          0.0215,
+          -0.2042
+        ],
+        "max": [
+          0.2065,
+          0.0345,
+          -0.2
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "body_rivet_21",
+      "path": "strongbox/body_rivets/body_rivet_21",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.1268,
+          0.0215,
+          -0.2042
+        ],
+        "max": [
+          0.1398,
+          0.0345,
+          -0.2
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "body_rivet_22",
+      "path": "strongbox/body_rivets/body_rivet_22",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.0602,
+          0.0215,
+          -0.2042
+        ],
+        "max": [
+          0.0732,
+          0.0345,
+          -0.2
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "body_rivet_23",
+      "path": "strongbox/body_rivets/body_rivet_23",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.0065,
+          0.0215,
+          -0.2042
+        ],
+        "max": [
+          0.0065,
+          0.0345,
+          -0.2
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "body_rivet_24",
+      "path": "strongbox/body_rivets/body_rivet_24",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.0732,
+          0.0215,
+          -0.2042
+        ],
+        "max": [
+          -0.0602,
+          0.0345,
+          -0.2
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "body_rivet_25",
+      "path": "strongbox/body_rivets/body_rivet_25",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.1398,
+          0.0215,
+          -0.2042
+        ],
+        "max": [
+          -0.1268,
+          0.0345,
+          -0.2
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "body_rivet_26",
+      "path": "strongbox/body_rivets/body_rivet_26",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.2065,
+          0.0215,
+          -0.2042
+        ],
+        "max": [
+          -0.1935,
+          0.0345,
+          -0.2
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "body_rivet_27",
+      "path": "strongbox/body_rivets/body_rivet_27",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.2732,
+          0.0215,
+          -0.2042
+        ],
+        "max": [
+          -0.2602,
+          0.0345,
+          -0.2
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "body_rivet_28",
+      "path": "strongbox/body_rivets/body_rivet_28",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.2732,
+          0.2655,
+          -0.2042
+        ],
+        "max": [
+          -0.2602,
+          0.2785,
+          -0.2
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "body_rivet_29",
+      "path": "strongbox/body_rivets/body_rivet_29",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.2065,
+          0.2655,
+          -0.2042
+        ],
+        "max": [
+          -0.1935,
+          0.2785,
+          -0.2
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "body_rivet_30",
+      "path": "strongbox/body_rivets/body_rivet_30",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.1398,
+          0.2655,
+          -0.2042
+        ],
+        "max": [
+          -0.1268,
+          0.2785,
+          -0.2
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "body_rivet_31",
+      "path": "strongbox/body_rivets/body_rivet_31",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.0732,
+          0.2655,
+          -0.2042
+        ],
+        "max": [
+          -0.0602,
+          0.2785,
+          -0.2
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "body_rivet_32",
+      "path": "strongbox/body_rivets/body_rivet_32",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.0065,
+          0.2655,
+          -0.2042
+        ],
+        "max": [
+          0.0065,
+          0.2785,
+          -0.2
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "body_rivet_33",
+      "path": "strongbox/body_rivets/body_rivet_33",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.0602,
+          0.2655,
+          -0.2042
+        ],
+        "max": [
+          0.0732,
+          0.2785,
+          -0.2
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "body_rivet_34",
+      "path": "strongbox/body_rivets/body_rivet_34",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.1268,
+          0.2655,
+          -0.2042
+        ],
+        "max": [
+          0.1398,
+          0.2785,
+          -0.2
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "body_rivet_35",
+      "path": "strongbox/body_rivets/body_rivet_35",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.1935,
+          0.2655,
+          -0.2042
+        ],
+        "max": [
+          0.2065,
+          0.2785,
+          -0.2
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "body_rivet_36",
+      "path": "strongbox/body_rivets/body_rivet_36",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.2602,
+          0.2655,
+          -0.2042
+        ],
+        "max": [
+          0.2732,
+          0.2785,
+          -0.2
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "body_rivet_37",
+      "path": "strongbox/body_rivets/body_rivet_37",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.3042,
+          0.0215,
+          0.1602
+        ],
+        "max": [
+          -0.3,
+          0.0345,
+          0.1732
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "body_rivet_38",
+      "path": "strongbox/body_rivets/body_rivet_38",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.3042,
+          0.0215,
+          0.0935
+        ],
+        "max": [
+          -0.3,
+          0.0345,
+          0.1065
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "body_rivet_39",
+      "path": "strongbox/body_rivets/body_rivet_39",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.3042,
+          0.0215,
+          0.0268
+        ],
+        "max": [
+          -0.3,
+          0.0345,
+          0.0398
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "body_rivet_40",
+      "path": "strongbox/body_rivets/body_rivet_40",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.3042,
+          0.0215,
+          -0.0398
+        ],
+        "max": [
+          -0.3,
+          0.0345,
+          -0.0268
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "body_rivet_41",
+      "path": "strongbox/body_rivets/body_rivet_41",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.3042,
+          0.0215,
+          -0.1065
+        ],
+        "max": [
+          -0.3,
+          0.0345,
+          -0.0935
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "body_rivet_42",
+      "path": "strongbox/body_rivets/body_rivet_42",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.3042,
+          0.0215,
+          -0.1732
+        ],
+        "max": [
+          -0.3,
+          0.0345,
+          -0.1602
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "body_rivet_43",
+      "path": "strongbox/body_rivets/body_rivet_43",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.3,
+          0.0215,
+          0.1602
+        ],
+        "max": [
+          0.3042,
+          0.0345,
+          0.1732
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "body_rivet_44",
+      "path": "strongbox/body_rivets/body_rivet_44",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.3,
+          0.0215,
+          0.0935
+        ],
+        "max": [
+          0.3042,
+          0.0345,
+          0.1065
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "body_rivet_45",
+      "path": "strongbox/body_rivets/body_rivet_45",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.3,
+          0.0215,
+          0.0268
+        ],
+        "max": [
+          0.3042,
+          0.0345,
+          0.0398
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "body_rivet_46",
+      "path": "strongbox/body_rivets/body_rivet_46",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.3,
+          0.0215,
+          -0.0398
+        ],
+        "max": [
+          0.3042,
+          0.0345,
+          -0.0268
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "body_rivet_47",
+      "path": "strongbox/body_rivets/body_rivet_47",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.3,
+          0.0215,
+          -0.1065
+        ],
+        "max": [
+          0.3042,
+          0.0345,
+          -0.0935
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "body_rivet_48",
+      "path": "strongbox/body_rivets/body_rivet_48",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.3,
+          0.0215,
+          -0.1732
+        ],
+        "max": [
+          0.3042,
+          0.0345,
+          -0.1602
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "body_rivet_49",
+      "path": "strongbox/body_rivets/body_rivet_49",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.3,
+          0.2655,
+          0.1602
+        ],
+        "max": [
+          0.3042,
+          0.2785,
+          0.1732
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "body_rivet_50",
+      "path": "strongbox/body_rivets/body_rivet_50",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.3,
+          0.2655,
+          0.0935
+        ],
+        "max": [
+          0.3042,
+          0.2785,
+          0.1065
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "body_rivet_51",
+      "path": "strongbox/body_rivets/body_rivet_51",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.3,
+          0.2655,
+          0.0268
+        ],
+        "max": [
+          0.3042,
+          0.2785,
+          0.0398
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "body_rivet_52",
+      "path": "strongbox/body_rivets/body_rivet_52",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.3,
+          0.2655,
+          -0.0398
+        ],
+        "max": [
+          0.3042,
+          0.2785,
+          -0.0268
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "body_rivet_53",
+      "path": "strongbox/body_rivets/body_rivet_53",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.3,
+          0.2655,
+          -0.1065
+        ],
+        "max": [
+          0.3042,
+          0.2785,
+          -0.0935
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "body_rivet_54",
+      "path": "strongbox/body_rivets/body_rivet_54",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.3,
+          0.2655,
+          -0.1732
+        ],
+        "max": [
+          0.3042,
+          0.2785,
+          -0.1602
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "body_rivet_55",
+      "path": "strongbox/body_rivets/body_rivet_55",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.3042,
+          0.2655,
+          0.1602
+        ],
+        "max": [
+          -0.3,
+          0.2785,
+          0.1732
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "body_rivet_56",
+      "path": "strongbox/body_rivets/body_rivet_56",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.3042,
+          0.2655,
+          0.0935
+        ],
+        "max": [
+          -0.3,
+          0.2785,
+          0.1065
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "body_rivet_57",
+      "path": "strongbox/body_rivets/body_rivet_57",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.3042,
+          0.2655,
+          0.0268
+        ],
+        "max": [
+          -0.3,
+          0.2785,
+          0.0398
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "body_rivet_58",
+      "path": "strongbox/body_rivets/body_rivet_58",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.3042,
+          0.2655,
+          -0.0398
+        ],
+        "max": [
+          -0.3,
+          0.2785,
+          -0.0268
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "body_rivet_59",
+      "path": "strongbox/body_rivets/body_rivet_59",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.3042,
+          0.2655,
+          -0.1065
+        ],
+        "max": [
+          -0.3,
+          0.2785,
+          -0.0935
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "body_rivet_60",
+      "path": "strongbox/body_rivets/body_rivet_60",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.3042,
+          0.2655,
+          -0.1732
+        ],
+        "max": [
+          -0.3,
+          0.2785,
+          -0.1602
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "body_rivet_61",
+      "path": "strongbox/body_rivets/body_rivet_61",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.3042,
+          0.0835,
+          0.1655
+        ],
+        "max": [
+          -0.3,
+          0.0965,
+          0.1785
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "body_rivet_62",
+      "path": "strongbox/body_rivets/body_rivet_62",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.2785,
+          0.0835,
+          0.2
+        ],
+        "max": [
+          -0.2655,
+          0.0965,
+          0.2042
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "body_rivet_63",
+      "path": "strongbox/body_rivets/body_rivet_63",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.3042,
+          0.1435,
+          0.1655
+        ],
+        "max": [
+          -0.3,
+          0.1565,
+          0.1785
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "body_rivet_64",
+      "path": "strongbox/body_rivets/body_rivet_64",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.2785,
+          0.1435,
+          0.2
+        ],
+        "max": [
+          -0.2655,
+          0.1565,
+          0.2042
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "body_rivet_65",
+      "path": "strongbox/body_rivets/body_rivet_65",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.3042,
+          0.2035,
+          0.1655
+        ],
+        "max": [
+          -0.3,
+          0.2165,
+          0.1785
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "body_rivet_66",
+      "path": "strongbox/body_rivets/body_rivet_66",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.2785,
+          0.2035,
+          0.2
+        ],
+        "max": [
+          -0.2655,
+          0.2165,
+          0.2042
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "body_rivet_67",
+      "path": "strongbox/body_rivets/body_rivet_67",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.2655,
+          0.0835,
+          0.2
+        ],
+        "max": [
+          0.2785,
+          0.0965,
+          0.2042
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "body_rivet_68",
+      "path": "strongbox/body_rivets/body_rivet_68",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.3,
+          0.0835,
+          0.1655
+        ],
+        "max": [
+          0.3042,
+          0.0965,
+          0.1785
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "body_rivet_69",
+      "path": "strongbox/body_rivets/body_rivet_69",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.2655,
+          0.1435,
+          0.2
+        ],
+        "max": [
+          0.2785,
+          0.1565,
+          0.2042
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "body_rivet_70",
+      "path": "strongbox/body_rivets/body_rivet_70",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.3,
+          0.1435,
+          0.1655
+        ],
+        "max": [
+          0.3042,
+          0.1565,
+          0.1785
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "body_rivet_71",
+      "path": "strongbox/body_rivets/body_rivet_71",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.2655,
+          0.2035,
+          0.2
+        ],
+        "max": [
+          0.2785,
+          0.2165,
+          0.2042
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "body_rivet_72",
+      "path": "strongbox/body_rivets/body_rivet_72",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.3,
+          0.2035,
+          0.1655
+        ],
+        "max": [
+          0.3042,
+          0.2165,
+          0.1785
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "body_rivet_73",
+      "path": "strongbox/body_rivets/body_rivet_73",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.3,
+          0.0835,
+          -0.1785
+        ],
+        "max": [
+          0.3042,
+          0.0965,
+          -0.1655
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "body_rivet_74",
+      "path": "strongbox/body_rivets/body_rivet_74",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.2655,
+          0.0835,
+          -0.2042
+        ],
+        "max": [
+          0.2785,
+          0.0965,
+          -0.2
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "body_rivet_75",
+      "path": "strongbox/body_rivets/body_rivet_75",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.3,
+          0.1435,
+          -0.1785
+        ],
+        "max": [
+          0.3042,
+          0.1565,
+          -0.1655
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "body_rivet_76",
+      "path": "strongbox/body_rivets/body_rivet_76",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.2655,
+          0.1435,
+          -0.2042
+        ],
+        "max": [
+          0.2785,
+          0.1565,
+          -0.2
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "body_rivet_77",
+      "path": "strongbox/body_rivets/body_rivet_77",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.3,
+          0.2035,
+          -0.1785
+        ],
+        "max": [
+          0.3042,
+          0.2165,
+          -0.1655
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "body_rivet_78",
+      "path": "strongbox/body_rivets/body_rivet_78",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.2655,
+          0.2035,
+          -0.2042
+        ],
+        "max": [
+          0.2785,
+          0.2165,
+          -0.2
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "body_rivet_79",
+      "path": "strongbox/body_rivets/body_rivet_79",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.2785,
+          0.0835,
+          -0.2042
+        ],
+        "max": [
+          -0.2655,
+          0.0965,
+          -0.2
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "body_rivet_80",
+      "path": "strongbox/body_rivets/body_rivet_80",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.3042,
+          0.0835,
+          -0.1785
+        ],
+        "max": [
+          -0.3,
+          0.0965,
+          -0.1655
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "body_rivet_81",
+      "path": "strongbox/body_rivets/body_rivet_81",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.2785,
+          0.1435,
+          -0.2042
+        ],
+        "max": [
+          -0.2655,
+          0.1565,
+          -0.2
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "body_rivet_82",
+      "path": "strongbox/body_rivets/body_rivet_82",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.3042,
+          0.1435,
+          -0.1785
+        ],
+        "max": [
+          -0.3,
+          0.1565,
+          -0.1655
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "body_rivet_83",
+      "path": "strongbox/body_rivets/body_rivet_83",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.2785,
+          0.2035,
+          -0.2042
+        ],
+        "max": [
+          -0.2655,
+          0.2165,
+          -0.2
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "body_rivet_84",
+      "path": "strongbox/body_rivets/body_rivet_84",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.3042,
+          0.2035,
+          -0.1785
+        ],
+        "max": [
+          -0.3,
+          0.2165,
+          -0.1655
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "keyhole_plate",
+      "path": "strongbox/keyhole_plate",
+      "triangles": 96,
+      "color": {
+        "name": null,
+        "hex": "#3b3d40"
+      },
+      "colors": [
+        {
+          "name": null,
+          "hex": "#3b3d40"
+        },
+        {
+          "name": null,
+          "hex": "#0c0c0d"
+        }
+      ],
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.05,
+          0.175,
+          0.194
+        ],
+        "max": [
+          0.05,
+          0.285,
+          0.202
+        ]
+      },
+      "uv_charts": 18,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "plate_rivet_1",
+      "path": "strongbox/plate_rivets/plate_rivet_1",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.031,
+          0.278,
+          0.202
+        ],
+        "max": [
+          0.039,
+          0.286,
+          0.205
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "plate_rivet_2",
+      "path": "strongbox/plate_rivets/plate_rivet_2",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.0213,
+          0.2258,
+          0.202
+        ],
+        "max": [
+          -0.0128,
+          0.2342,
+          0.205
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "pin_0",
+      "path": "strongbox/hinges/pin_0",
+      "triangles": 44,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.246,
+          0.324,
+          -0.218
+        ],
+        "max": [
+          -0.094,
+          0.336,
+          -0.206
+        ]
+      },
+      "uv_charts": 3,
+      "uv_stretch": 1.0235
+    },
+    {
+      "name": "hinge_leaf_0_0",
+      "path": "strongbox/hinges/hinge_leaf_0_0",
+      "triangles": 108,
+      "color": {
+        "name": null,
+        "hex": "#3b3d40"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.244,
+          0.225,
+          -0.223
+        ],
+        "max": [
+          -0.218,
+          0.341,
+          -0.2
+        ]
+      },
+      "uv_charts": 55,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "hinge_leaf_0_1",
+      "path": "strongbox/hinges/hinge_leaf_0_1",
+      "triangles": 108,
+      "color": {
+        "name": null,
+        "hex": "#3b3d40"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.122,
+          0.225,
+          -0.223
+        ],
+        "max": [
+          -0.096,
+          0.341,
+          -0.2
+        ]
+      },
+      "uv_charts": 55,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "pin_1",
+      "path": "strongbox/hinges/pin_1",
+      "triangles": 44,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.094,
+          0.324,
+          -0.218
+        ],
+        "max": [
+          0.246,
+          0.336,
+          -0.206
+        ]
+      },
+      "uv_charts": 3,
+      "uv_stretch": 1.0235
+    },
+    {
+      "name": "hinge_leaf_1_0",
+      "path": "strongbox/hinges/hinge_leaf_1_0",
+      "triangles": 108,
+      "color": {
+        "name": null,
+        "hex": "#3b3d40"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.096,
+          0.225,
+          -0.223
+        ],
+        "max": [
+          0.122,
+          0.341,
+          -0.2
+        ]
+      },
+      "uv_charts": 55,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "hinge_leaf_1_1",
+      "path": "strongbox/hinges/hinge_leaf_1_1",
+      "triangles": 108,
+      "color": {
+        "name": null,
+        "hex": "#3b3d40"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.218,
+          0.225,
+          -0.223
+        ],
+        "max": [
+          0.244,
+          0.341,
+          -0.2
+        ]
+      },
+      "uv_charts": 55,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "lid",
+      "path": "strongbox/lid_assembly/lid",
+      "triangles": 220,
+      "color": {
+        "name": null,
+        "hex": "#24262a"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.3,
+          0.3,
+          -0.224
+        ],
+        "max": [
+          0.3,
+          0.408,
+          0.2
+        ]
+      },
+      "uv_charts": 24,
+      "uv_stretch": 1.0355
+    },
+    {
+      "name": "lid_rivet_1",
+      "path": "strongbox/lid_assembly/lid_rivets/lid_rivet_1",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.2732,
+          0.3215,
+          0.2
+        ],
+        "max": [
+          -0.2602,
+          0.3345,
+          0.2042
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "lid_rivet_2",
+      "path": "strongbox/lid_assembly/lid_rivets/lid_rivet_2",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.2065,
+          0.3215,
+          0.2
+        ],
+        "max": [
+          -0.1935,
+          0.3345,
+          0.2042
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "lid_rivet_3",
+      "path": "strongbox/lid_assembly/lid_rivets/lid_rivet_3",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.1398,
+          0.3215,
+          0.2
+        ],
+        "max": [
+          -0.1268,
+          0.3345,
+          0.2042
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "lid_rivet_4",
+      "path": "strongbox/lid_assembly/lid_rivets/lid_rivet_4",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.0732,
+          0.3215,
+          0.2
+        ],
+        "max": [
+          -0.0602,
+          0.3345,
+          0.2042
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "lid_rivet_5",
+      "path": "strongbox/lid_assembly/lid_rivets/lid_rivet_5",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.0065,
+          0.3215,
+          0.2
+        ],
+        "max": [
+          0.0065,
+          0.3345,
+          0.2042
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "lid_rivet_6",
+      "path": "strongbox/lid_assembly/lid_rivets/lid_rivet_6",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.0602,
+          0.3215,
+          0.2
+        ],
+        "max": [
+          0.0732,
+          0.3345,
+          0.2042
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "lid_rivet_7",
+      "path": "strongbox/lid_assembly/lid_rivets/lid_rivet_7",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.1268,
+          0.3215,
+          0.2
+        ],
+        "max": [
+          0.1398,
+          0.3345,
+          0.2042
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "lid_rivet_8",
+      "path": "strongbox/lid_assembly/lid_rivets/lid_rivet_8",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.1935,
+          0.3215,
+          0.2
+        ],
+        "max": [
+          0.2065,
+          0.3345,
+          0.2042
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "lid_rivet_9",
+      "path": "strongbox/lid_assembly/lid_rivets/lid_rivet_9",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.2602,
+          0.3215,
+          0.2
+        ],
+        "max": [
+          0.2732,
+          0.3345,
+          0.2042
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "lid_rivet_10",
+      "path": "strongbox/lid_assembly/lid_rivets/lid_rivet_10",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.2602,
+          0.3655,
+          0.2
+        ],
+        "max": [
+          0.2732,
+          0.3785,
+          0.2042
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "lid_rivet_11",
+      "path": "strongbox/lid_assembly/lid_rivets/lid_rivet_11",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.1935,
+          0.3655,
+          0.2
+        ],
+        "max": [
+          0.2065,
+          0.3785,
+          0.2042
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "lid_rivet_12",
+      "path": "strongbox/lid_assembly/lid_rivets/lid_rivet_12",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.1268,
+          0.3655,
+          0.2
+        ],
+        "max": [
+          0.1398,
+          0.3785,
+          0.2042
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "lid_rivet_13",
+      "path": "strongbox/lid_assembly/lid_rivets/lid_rivet_13",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.0602,
+          0.3655,
+          0.2
+        ],
+        "max": [
+          0.0732,
+          0.3785,
+          0.2042
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "lid_rivet_14",
+      "path": "strongbox/lid_assembly/lid_rivets/lid_rivet_14",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.0065,
+          0.3655,
+          0.2
+        ],
+        "max": [
+          0.0065,
+          0.3785,
+          0.2042
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "lid_rivet_15",
+      "path": "strongbox/lid_assembly/lid_rivets/lid_rivet_15",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.0732,
+          0.3655,
+          0.2
+        ],
+        "max": [
+          -0.0602,
+          0.3785,
+          0.2042
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "lid_rivet_16",
+      "path": "strongbox/lid_assembly/lid_rivets/lid_rivet_16",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.1398,
+          0.3655,
+          0.2
+        ],
+        "max": [
+          -0.1268,
+          0.3785,
+          0.2042
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "lid_rivet_17",
+      "path": "strongbox/lid_assembly/lid_rivets/lid_rivet_17",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.2065,
+          0.3655,
+          0.2
+        ],
+        "max": [
+          -0.1935,
+          0.3785,
+          0.2042
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "lid_rivet_18",
+      "path": "strongbox/lid_assembly/lid_rivets/lid_rivet_18",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.2732,
+          0.3655,
+          0.2
+        ],
+        "max": [
+          -0.2602,
+          0.3785,
+          0.2042
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "lid_rivet_19",
+      "path": "strongbox/lid_assembly/lid_rivets/lid_rivet_19",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.3042,
+          0.3215,
+          0.1602
+        ],
+        "max": [
+          -0.3,
+          0.3345,
+          0.1732
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "lid_rivet_20",
+      "path": "strongbox/lid_assembly/lid_rivets/lid_rivet_20",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.3042,
+          0.3215,
+          0.0935
+        ],
+        "max": [
+          -0.3,
+          0.3345,
+          0.1065
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "lid_rivet_21",
+      "path": "strongbox/lid_assembly/lid_rivets/lid_rivet_21",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.3042,
+          0.3215,
+          0.0268
+        ],
+        "max": [
+          -0.3,
+          0.3345,
+          0.0398
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "lid_rivet_22",
+      "path": "strongbox/lid_assembly/lid_rivets/lid_rivet_22",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.3042,
+          0.3215,
+          -0.0398
+        ],
+        "max": [
+          -0.3,
+          0.3345,
+          -0.0268
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "lid_rivet_23",
+      "path": "strongbox/lid_assembly/lid_rivets/lid_rivet_23",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.3042,
+          0.3215,
+          -0.1065
+        ],
+        "max": [
+          -0.3,
+          0.3345,
+          -0.0935
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "lid_rivet_24",
+      "path": "strongbox/lid_assembly/lid_rivets/lid_rivet_24",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.3042,
+          0.3215,
+          -0.1732
+        ],
+        "max": [
+          -0.3,
+          0.3345,
+          -0.1602
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "lid_rivet_25",
+      "path": "strongbox/lid_assembly/lid_rivets/lid_rivet_25",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.3,
+          0.3215,
+          0.1602
+        ],
+        "max": [
+          0.3042,
+          0.3345,
+          0.1732
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "lid_rivet_26",
+      "path": "strongbox/lid_assembly/lid_rivets/lid_rivet_26",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.3,
+          0.3215,
+          0.0935
+        ],
+        "max": [
+          0.3042,
+          0.3345,
+          0.1065
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "lid_rivet_27",
+      "path": "strongbox/lid_assembly/lid_rivets/lid_rivet_27",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.3,
+          0.3215,
+          0.0268
+        ],
+        "max": [
+          0.3042,
+          0.3345,
+          0.0398
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "lid_rivet_28",
+      "path": "strongbox/lid_assembly/lid_rivets/lid_rivet_28",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.3,
+          0.3215,
+          -0.0398
+        ],
+        "max": [
+          0.3042,
+          0.3345,
+          -0.0268
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "lid_rivet_29",
+      "path": "strongbox/lid_assembly/lid_rivets/lid_rivet_29",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.3,
+          0.3215,
+          -0.1065
+        ],
+        "max": [
+          0.3042,
+          0.3345,
+          -0.0935
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "lid_rivet_30",
+      "path": "strongbox/lid_assembly/lid_rivets/lid_rivet_30",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.3,
+          0.3215,
+          -0.1732
+        ],
+        "max": [
+          0.3042,
+          0.3345,
+          -0.1602
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "lid_rivet_31",
+      "path": "strongbox/lid_assembly/lid_rivets/lid_rivet_31",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.3,
+          0.3655,
+          0.1602
+        ],
+        "max": [
+          0.3042,
+          0.3785,
+          0.1732
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "lid_rivet_32",
+      "path": "strongbox/lid_assembly/lid_rivets/lid_rivet_32",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.3,
+          0.3655,
+          0.0935
+        ],
+        "max": [
+          0.3042,
+          0.3785,
+          0.1065
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "lid_rivet_33",
+      "path": "strongbox/lid_assembly/lid_rivets/lid_rivet_33",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.3,
+          0.3655,
+          0.0268
+        ],
+        "max": [
+          0.3042,
+          0.3785,
+          0.0398
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "lid_rivet_34",
+      "path": "strongbox/lid_assembly/lid_rivets/lid_rivet_34",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.3,
+          0.3655,
+          -0.0398
+        ],
+        "max": [
+          0.3042,
+          0.3785,
+          -0.0268
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "lid_rivet_35",
+      "path": "strongbox/lid_assembly/lid_rivets/lid_rivet_35",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.3,
+          0.3655,
+          -0.1065
+        ],
+        "max": [
+          0.3042,
+          0.3785,
+          -0.0935
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "lid_rivet_36",
+      "path": "strongbox/lid_assembly/lid_rivets/lid_rivet_36",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.3,
+          0.3655,
+          -0.1732
+        ],
+        "max": [
+          0.3042,
+          0.3785,
+          -0.1602
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "lid_rivet_37",
+      "path": "strongbox/lid_assembly/lid_rivets/lid_rivet_37",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.3042,
+          0.3655,
+          0.1602
+        ],
+        "max": [
+          -0.3,
+          0.3785,
+          0.1732
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "lid_rivet_38",
+      "path": "strongbox/lid_assembly/lid_rivets/lid_rivet_38",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.3042,
+          0.3655,
+          0.0935
+        ],
+        "max": [
+          -0.3,
+          0.3785,
+          0.1065
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "lid_rivet_39",
+      "path": "strongbox/lid_assembly/lid_rivets/lid_rivet_39",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.3042,
+          0.3655,
+          0.0268
+        ],
+        "max": [
+          -0.3,
+          0.3785,
+          0.0398
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "lid_rivet_40",
+      "path": "strongbox/lid_assembly/lid_rivets/lid_rivet_40",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.3042,
+          0.3655,
+          -0.0398
+        ],
+        "max": [
+          -0.3,
+          0.3785,
+          -0.0268
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "lid_rivet_41",
+      "path": "strongbox/lid_assembly/lid_rivets/lid_rivet_41",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.3042,
+          0.3655,
+          -0.1065
+        ],
+        "max": [
+          -0.3,
+          0.3785,
+          -0.0935
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "lid_rivet_42",
+      "path": "strongbox/lid_assembly/lid_rivets/lid_rivet_42",
+      "triangles": 46,
+      "color": {
+        "name": "brass",
+        "hex": "#cfa84c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.3042,
+          0.3655,
+          -0.1732
+        ],
+        "max": [
+          -0.3,
+          0.3785,
+          -0.1602
+        ]
+      },
+      "uv_charts": 2,
+      "uv_stretch": 1.0
+    }
+  ],
+  "joints": [
+    {
+      "node": "lid_assembly",
+      "type": "hinge",
+      "pivot_m": [
+        0.0,
+        0.33,
+        -0.212
+      ],
+      "axis": "right",
+      "min": 0.0,
+      "max": 105.0,
+      "unit": "deg"
+    }
+  ],
+  "sockets": [],
+  "textures": [],
+  "texture_bytes": 1180050,
+  "clips": [],
+  "library": [],
+  "errors": [],
+  "warnings": [],
+  "files": {
+    "report": "report.json",
+    "sheet": "sheet.png"
+  },
+  "timings_ms": {
+    "script": 8.6065,
+    "mesh": 12.5187,
+    "bake": 701.2123,
+    "bake_stages": {
+      "atlas": 17.6212,
+      "bvh": 1.4577,
+      "edges": 21.0987,
+      "raster": 23.8305,
+      "masks": 316.1745,
+      "compose": 226.5626,
+      "dilate": 43.3861,
+      "encode": 40.429
+    },
+    "render": 733.1709,
+    "render_tiles": {
+      "view": 721.7133,
+      "front left": 455.9043,
+      "front": 251.4203,
+      "left": 214.1588,
+      "back right": 337.1529,
+      "top": 440.2205,
+      "parts": 18.0575,
+      "moved: front left": 324.8488,
+      "moved: left": 134.6031,
+      "maps": 0.6874,
+      "pbr: front left": 41.424
+    },
+    "encode": 6.2479,
+    "export": 1.5368,
+    "total": 1464.3098
+  },
+  "style": "realistic",
+  "atlas": {
+    "size": 1024,
+    "charts": 344,
+    "shared_groups": 2,
+    "packing_efficiency": 0.7924,
+    "texel_density_ppm": 589.26,
+    "gutter_px": 6,
+    "base_color_bytes": 88531,
+    "orm_bytes": 263393,
+    "normal_bytes": 828126,
+    "total_bytes": 1180050
+  },
+  "instancing": {
+    "unique_meshes": 11,
+    "total_nodes": 137,
+    "meshes_saved": 126
+  },
+  "engine": "2026.12.05.9"
+}

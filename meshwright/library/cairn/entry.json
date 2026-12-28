@@ -1,0 +1,39 @@
+{
+  "name": "cairn",
+  "kind": "asset",
+  "description": "Trail cairn of stacked planar-bedded granite, slate, and limestone slabs with crevice moss, lichen, and damp soil stain",
+  "tags": [
+    "rock",
+    "stone",
+    "cairn",
+    "granite",
+    "slate",
+    "limestone",
+    "trail",
+    "moss",
+    "exterior"
+  ],
+  "size_m": {
+    "width": 0.8557,
+    "height": 0.6883,
+    "depth": 0.7024
+  },
+  "triangles": 2260,
+  "parts": [
+    "base_stone",
+    "mid_slab",
+    "upper_stone",
+    "capstone",
+    "chock_left",
+    "chock_right"
+  ],
+  "joints": [],
+  "sockets": [],
+  "palette": [
+    "#65696e",
+    "#4c535c",
+    "#989285"
+  ],
+  "added": "2026-12-05",
+  "source": ""
+}

@@ -1,0 +1,12 @@
+#!/bin/sh
+# Run the game binary with the given arguments, building it first when the
+# project's own sources are newer. Used by ./check, ./shot and ./play.
+# LANTERN_RUN_ROOT tells the binary where the default level.json is.
+set -e
+root=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+bin="$root/target/release/lantern-run"
+if [ ! -x "$bin" ] ||
+    [ -n "$(find "$root/src" "$root/Cargo.toml" -newer "$bin" -print -quit)" ]; then
+    (cd "$root" && cargo build --release --quiet) >&2
+fi
+LANTERN_RUN_ROOT="$root" exec "$bin" "$@"

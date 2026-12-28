@@ -1,0 +1,13 @@
+[package]
+name = "lantern-run"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+serde_json = "1"
+png = "0.18"
+winit = "0.30"
+softbuffer = "0.4"
+
+[profile.release]
+opt-level = 2

@@ -1,0 +1,139 @@
+{
+  "plan": "scene/plan.json",
+  "files": [
+    {
+      "path": "scene/plan.json",
+      "bytes": 3208,
+      "sha256": "465d3dc87b0b600156877804ff165c549efdd17121b9439a6726f34d65e9150b"
+    },
+    {
+      "path": "scene/stone.bin",
+      "bytes": 36,
+      "sha256": "e4f8f8a90a270f267728d76cda2364609c4dd09e7c83229ec2a2c10c940c3135"
+    },
+    {
+      "path": "scene/stone.gltf",
+      "bytes": 739,
+      "sha256": "efeb9f17f07749686bbd607981964ecaeb1c43c13a669e7a062bef2c373aa0b8"
+    }
+  ],
+  "settings": [
+    {
+      "zone": "cut",
+      "draw_mm": 20000,
+      "haze": {
+        "start_mm": 8000,
+        "full_mm": 18000,
+        "colour": [
+          0.45,
+          0.5,
+          0.52
+        ]
+      }
+    }
+  ],
+  "resolved": {
+    "dependencies": [
+      {
+        "from": "scene/plan.json",
+        "to": "scene/stone.gltf"
+      },
+      {
+        "from": "scene/stone.gltf",
+        "to": "scene/stone.bin"
+      }
+    ],
+    "targets": [
+      {
+        "path": "arrival-2",
+        "kind": "entry"
+      },
+      {
+        "path": "arrival-3",
+        "kind": "entry"
+      },
+      {
+        "path": "arrival-4",
+        "kind": "entry"
+      },
+      {
+        "path": "arrival-5",
+        "kind": "entry"
+      },
+      {
+        "path": "east",
+        "kind": "area"
+      },
+      {
+        "path": "east-home",
+        "kind": "slot"
+      },
+      {
+        "path": "gap",
+        "kind": "crossing"
+      },
+      {
+        "path": "landing",
+        "kind": "entry"
+      },
+      {
+        "path": "lower-cut",
+        "kind": "area"
+      },
+      {
+        "path": "north-home",
+        "kind": "slot"
+      },
+      {
+        "path": "out",
+        "kind": "exit"
+      },
+      {
+        "path": "post",
+        "kind": "landmark"
+      },
+      {
+        "path": "reading",
+        "kind": "part"
+      },
+      {
+        "path": "reading/plate",
+        "kind": "model:slab"
+      },
+      {
+        "path": "spare",
+        "kind": "part"
+      },
+      {
+        "path": "spare/plate",
+        "kind": "model:slab"
+      },
+      {
+        "path": "tablet",
+        "kind": "quest"
+      },
+      {
+        "path": "upper-cut",
+        "kind": "area"
+      },
+      {
+        "path": "way-east",
+        "kind": "waypoint"
+      },
+      {
+        "path": "way-west",
+        "kind": "waypoint"
+      },
+      {
+        "path": "west",
+        "kind": "area"
+      }
+    ],
+    "areas": [
+      "east",
+      "lower-cut",
+      "upper-cut",
+      "west"
+    ]
+  }
+}

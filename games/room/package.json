@@ -1,0 +1,11 @@
+{
+  "format": 1,
+  "game": "lantern-archive",
+  "version": "0.1.0",
+  "files": {
+    "licenses/room-font.txt": "font/LICENSE",
+    "licenses/materials.md": "materials/README.md",
+    "licenses/text-fonts.txt": "../../tools/world-viewer/src/font/LICENSE",
+    "guide.md": "../../docs/ROOM.md"
+  }
+}

@@ -1,0 +1,88 @@
+<?xml version="1.0"?>
+<materialx version="1.39">
+  <add name="curve" type="float">
+    <input name="in1" type="float" nodename="wind" />
+    <input name="in2" type="float" nodename="domain_shift" />
+  </add>
+  <multiply name="domain" type="vector3">
+    <input name="in1" type="vector3" nodename="point" />
+    <input name="in2" type="vector3" value="1.58, 2.0, 1.0" />
+  </multiply>
+  <multiply name="domain_shift" type="float">
+    <input name="in1" type="float" nodename="drift" />
+    <input name="in2" type="float" value="4.0" />
+  </multiply>
+  <fractal3d name="drift" type="float">
+    <input name="diminish" type="float" value="0.49" />
+    <input name="lacunarity" type="float" value="2.035" />
+    <input name="octaves" type="integer" value="4" />
+    <input name="position" type="vector3" nodename="domain" />
+  </fractal3d>
+  <remap name="dune" type="float">
+    <input name="in" type="float" nodename="dune_sin" />
+    <input name="inhigh" type="float" value="1" />
+    <input name="inlow" type="float" value="-1" />
+  </remap>
+  <multiply name="dune_color" type="color3">
+    <input name="in1" type="color3" nodename="ochre" />
+    <input name="in2" type="float" nodename="flecks" />
+  </multiply>
+  <sin name="dune_sin" type="float">
+    <input name="in" type="float" nodename="curve" />
+  </sin>
+  <gltf_pbr name="finish" type="surfaceshader">
+    <input name="base_color" type="color3" nodename="dune_color" />
+    <input name="metallic" type="float" value="0.0" />
+    <input name="normal" type="vector3" nodename="relief" />
+    <input name="roughness" type="float" value="0.84" />
+  </gltf_pbr>
+  <add name="flecks" type="float">
+    <input name="in1" type="float" nodename="shadow" />
+    <input name="in2" type="float" value="1" />
+  </add>
+  <multiply name="grains" type="vector3">
+    <input name="in1" type="vector3" nodename="point" />
+    <input name="in2" type="float" value="123.0" />
+  </multiply>
+  <multiply name="granules" type="float">
+    <input name="in1" type="float" nodename="sand" />
+    <input name="in2" type="float" value="0.048" />
+  </multiply>
+  <mix name="ochre" type="color3">
+    <input name="bg" type="color3" value="0.36, 0.092, 0.027" />
+    <input name="fg" type="color3" value="0.93, 0.39, 0.114" />
+    <input name="mix" type="float" nodename="dune" />
+  </mix>
+  <position name="point" type="vector3">
+    <input name="space" type="string" value="object" />
+  </position>
+  <bump name="relief" type="vector3">
+    <input name="height" type="float" nodename="sandstone" />
+    <input name="scale" type="float" value="0.03" />
+  </bump>
+  <fractal3d name="sand" type="float">
+    <input name="diminish" type="float" value="0.49" />
+    <input name="lacunarity" type="float" value="2.035" />
+    <input name="octaves" type="integer" value="2" />
+    <input name="position" type="vector3" nodename="grains" />
+  </fractal3d>
+  <add name="sandstone" type="float">
+    <input name="in1" type="float" nodename="dune" />
+    <input name="in2" type="float" nodename="granules" />
+  </add>
+  <multiply name="shadow" type="float">
+    <input name="in1" type="float" nodename="sand" />
+    <input name="in2" type="float" value="0.38" />
+  </multiply>
+  <surfacematerial name="sirocco" type="material">
+    <input name="surfaceshader" type="surfaceshader" nodename="finish" />
+  </surfacematerial>
+  <multiply name="wind" type="float">
+    <input name="in1" type="float" nodename="windward" />
+    <input name="in2" type="float" value="28.0" />
+  </multiply>
+  <extract name="windward" type="float">
+    <input name="in" type="vector3" nodename="point" />
+    <input name="index" type="integer" value="1" />
+  </extract>
+</materialx>

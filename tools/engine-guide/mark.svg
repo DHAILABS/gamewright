@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 138">
+  <defs>
+    <linearGradient id="link" x2="0" y2="1">
+      <stop stop-color="#f6ffff"/><stop offset="1" stop-color="#56ffdb"/>
+    </linearGradient>
+    <clipPath id="world"><circle cx="52" cy="48" r="34"/></clipPath>
+  </defs>
+  <g clip-path="url(#world)">
+    <circle cx="52" cy="48" r="34" fill="#103454"/>
+    <circle cx="64" cy="34" r="9" fill="#fff"/>
+    <path fill="#58b9d8" d="M10 68 39 31 59 55 74 44 91 65V90H10Z"/>
+    <path fill="#e9ffff" d="M28 45 39 31 51 46 40 41 36 45 34 42Z"/>
+    <path fill="#24ebc7" d="M7 55 37 67 64 54 92 63V90H7Z"/>
+    <path fill="#057386" d="M40 86 78 61 96 57V90H40Z"/>
+    <path fill="#042037" d="M8 59 22 61 22 56 18 56 26 42 34 56 30 56 30 63 59 78 61 88H8Z"/>
+  </g>
+  <path fill="none" stroke="url(#link)" stroke-width="12" stroke-linecap="round" d="M93 48A41 41 0 1 1 11 48A41 41 0 1 1 93 48M93 13V90Q93 123 56 123H52"/>
+  <path fill="#64ffdd" d="M24 91C27 106 30 110 45 113 30 116 27 120 24 135 21 120 18 116 3 113 18 110 21 106 24 91Z"/>
+  <circle cx="52" cy="123" r="9" fill="#64ffdd"/>
+  <circle cx="52" cy="123" r="4" fill="#061328"/>
+</svg>

@@ -1,0 +1,174 @@
+{
+  "ok": true,
+  "asset": "planked_top",
+  "seed": 0,
+  "triangles": 72,
+  "budget": null,
+  "size_m": {
+    "width": 0.86,
+    "height": 0.05,
+    "depth": 0.86
+  },
+  "bounds_m": {
+    "min": [
+      -0.43,
+      0.0,
+      -0.43
+    ],
+    "max": [
+      0.43,
+      0.05,
+      0.43
+    ]
+  },
+  "parts": [
+    {
+      "name": "board_1",
+      "path": "planked_top/top/board_1",
+      "triangles": 12,
+      "color": {
+        "name": null,
+        "hex": "#7d5f3e"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.43,
+          0.0,
+          -0.43
+        ],
+        "max": [
+          0.43,
+          0.05,
+          -0.2225
+        ]
+      }
+    },
+    {
+      "name": "board_2",
+      "path": "planked_top/top/board_2",
+      "triangles": 12,
+      "color": {
+        "name": null,
+        "hex": "#94744d"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.43,
+          0.0,
+          -0.2125
+        ],
+        "max": [
+          0.43,
+          0.05,
+          -0.005
+        ]
+      }
+    },
+    {
+      "name": "board_3",
+      "path": "planked_top/top/board_3",
+      "triangles": 12,
+      "color": {
+        "name": null,
+        "hex": "#8a6a45"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.43,
+          0.0,
+          0.005
+        ],
+        "max": [
+          0.43,
+          0.05,
+          0.2125
+        ]
+      }
+    },
+    {
+      "name": "board_4",
+      "path": "planked_top/top/board_4",
+      "triangles": 12,
+      "color": {
+        "name": null,
+        "hex": "#94744d"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.43,
+          0.0,
+          0.2225
+        ],
+        "max": [
+          0.43,
+          0.05,
+          0.43
+        ]
+      }
+    },
+    {
+      "name": "batten_1",
+      "path": "planked_top/top/batten_1",
+      "triangles": 12,
+      "color": {
+        "name": null,
+        "hex": "#4d3a28"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.2708,
+          0.0,
+          -0.3263
+        ],
+        "max": [
+          -0.2108,
+          0.0225,
+          0.3263
+        ]
+      }
+    },
+    {
+      "name": "batten_2",
+      "path": "planked_top/top/batten_2",
+      "triangles": 12,
+      "color": {
+        "name": null,
+        "hex": "#4d3a28"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.2108,
+          0.0,
+          -0.3263
+        ],
+        "max": [
+          0.2708,
+          0.0225,
+          0.3263
+        ]
+      }
+    }
+  ],
+  "joints": [],
+  "sockets": [],
+  "library": [],
+  "errors": [],
+  "warnings": [],
+  "files": {
+    "report": "report.json",
+    "sheet": "sheet.png"
+  },
+  "timings_ms": {
+    "script": 0.8178,
+    "mesh": 0.0122,
+    "render": 289.7777,
+    "export": 0.0648,
+    "total": 291.3476
+  }
+}

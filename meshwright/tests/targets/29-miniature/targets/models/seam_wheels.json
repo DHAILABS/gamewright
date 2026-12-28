@@ -1,0 +1,68 @@
+{
+  "name": "seam_wheels",
+  "file": "seam_wheels.glb",
+  "format": "glb",
+  "source": "the seam wheels (slice 29 reference)",
+  "sha256": "08e565ba178b3622b3f52a146fe109697c2f6573f0a01daf0601804f6dbeda63",
+  "bytes": 472588,
+  "scale": 1.0,
+  "size": null,
+  "triangles": 18852,
+  "size_m": [
+    0.108,
+    0.0035,
+    0.055
+  ],
+  "bounds_m": [
+    [
+      -0.054,
+      0.0,
+      -0.0275
+    ],
+    [
+      0.054,
+      0.0035,
+      0.0275
+    ]
+  ],
+  "scaled_size_m": [
+    0.108,
+    0.0035,
+    0.055
+  ],
+  "open_edges": 0,
+  "nonmanifold_edges": 0,
+  "has_normals": true,
+  "has_uvs": true,
+  "nodes": [
+    "seam_wheels_15_20",
+    "wheel_15mm",
+    "wheel_15mm_body",
+    "wheel_15mm_label",
+    "wheel_15mm_dimple",
+    "wheel_20mm",
+    "wheel_20mm_body",
+    "wheel_20mm_label",
+    "wheel_20mm_dimple"
+  ],
+  "materials": [
+    {
+      "name": "red",
+      "color": "#d8232a",
+      "metallic": 0.0,
+      "roughness": 0.9,
+      "textured": false,
+      "triangles": 8772
+    },
+    {
+      "name": "blue",
+      "color": "#1479c4",
+      "metallic": 0.0,
+      "roughness": 0.9,
+      "textured": false,
+      "triangles": 10080
+    }
+  ],
+  "ignored": [],
+  "problems": []
+}

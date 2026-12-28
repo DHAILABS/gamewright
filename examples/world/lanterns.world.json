@@ -1,0 +1,22 @@
+{
+  "version": 2,
+  "prefabs": {
+    "lamp": {
+      "nodes": [{"id":"flame","component":{"light":{"range":4,"color":[1,0.4,0.1]}}}]
+    },
+    "post": {
+      "nodes": [{"id":"hook","local":{"position":[0,2,0]}}],
+      "mounts": [{"parent":"hook","instance":{"id":"lantern","prefab":"lamp",
+        "overrides":{"flame":{"local":{"position":[0.4,0,0]}}}}}]
+    },
+    "frost_post": {
+      "extends":"post",
+      "overrides":{"hook/lantern/flame":{"component":{"light":{"range":6,"color":[0.1,0.5,1]}}}}
+    }
+  },
+  "instances":[
+    {"id":"west","prefab":"post"},
+    {"id":"east","prefab":"frost_post","local":{"position":[10,0,0]},
+     "overrides":{"hook/lantern/flame":{"local":{"position":[-0.4,0,0]}}}}
+  ]
+}

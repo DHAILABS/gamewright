@@ -1,0 +1,37 @@
+{
+  "advanced": {
+    "decals": [
+      {
+        "pattern": "runes",
+        "color": [
+          5,
+          0.21,
+          1.55,
+          0.85
+        ],
+        "radius": 1.32,
+        "life": 2.5,
+        "depth": 0.24,
+        "rotation": 0,
+        "delay": 0,
+        "fade": 0.7
+      },
+      {
+        "pattern": "target",
+        "color": [
+          5,
+          2,
+          0.19,
+          0.85
+        ],
+        "radius": 1.624,
+        "life": 2.5,
+        "depth": 0.24,
+        "rotation": 0.2,
+        "delay": 0.21,
+        "fade": 0.7,
+        "spin": -0.75
+      }
+    ]
+  }
+}

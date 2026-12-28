@@ -1,0 +1,5 @@
+{"version":2,"frames":[
+ {"ticks":730,"accept":true,"expect":{"/life":0,"/won":false}},
+ {"ticks":1,"events":[{"event":"key","code":"KeyR","down":true}],"expect":{"/life":3,"/wave":0}},
+ {"ticks":1,"events":[{"event":"key","code":"KeyR","down":false},{"event":"touch","phase":"start","id":7,"at":[376,241]},{"event":"touch","phase":"end","id":7,"at":[376,241]}],"expect":{"/coins":50,"/towers":[1,0,0,0]}}
+]}

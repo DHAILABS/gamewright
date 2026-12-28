@@ -1,0 +1,80 @@
+{
+  "name": "carved_figure",
+  "file": "carved_figure.glb",
+  "format": "glb",
+  "source": "Carved wayside saint with folded hands and halo, made by tests/model_fixtures.py (carved_figure_glb), in centimetres; not downloaded",
+  "sha256": "9306eada79fd2eaced7776e7c04b74da7d0d887153964bb0a2e6a665fb1c6fdd",
+  "bytes": 72140,
+  "scale": 0.01,
+  "size": null,
+  "triangles": 2768,
+  "size_m": [
+    20.0,
+    52.6,
+    16.2
+  ],
+  "bounds_m": [
+    [
+      -10.0,
+      0.0,
+      -8.0
+    ],
+    [
+      10.0,
+      52.6,
+      8.2
+    ]
+  ],
+  "scaled_size_m": [
+    0.2,
+    0.526,
+    0.162
+  ],
+  "open_edges": 0,
+  "nonmanifold_edges": 0,
+  "has_normals": true,
+  "has_uvs": false,
+  "nodes": [
+    "carved_figure",
+    "robe",
+    "face_and_hands",
+    "plinth",
+    "halo"
+  ],
+  "materials": [
+    {
+      "name": "robe_paint",
+      "color": "#5d7ca2",
+      "metallic": 0.0,
+      "roughness": 0.8,
+      "textured": false,
+      "triangles": 1752
+    },
+    {
+      "name": "skin_paint",
+      "color": "#cead95",
+      "metallic": 0.0,
+      "roughness": 0.7,
+      "textured": false,
+      "triangles": 752
+    },
+    {
+      "name": "stone",
+      "color": "#a29e95",
+      "metallic": 0.0,
+      "roughness": 0.9,
+      "textured": false,
+      "triangles": 24
+    },
+    {
+      "name": "gilt",
+      "color": "#e1bf73",
+      "metallic": 1.0,
+      "roughness": 0.35,
+      "textured": false,
+      "triangles": 240
+    }
+  ],
+  "ignored": [],
+  "problems": []
+}

@@ -1,0 +1,7 @@
+{
+  "layers": [
+    {"shape":"spark","offset":[0,0.1,0],"life":0.81,"size":[0.0107,0.043,0],"color":[[0.69,0.42,0.23,1],[0.69,0.42,0.23,0.76],[0.69,0.42,0.23,0]],"burst":58,"velocity":[0,1.7999999999999998,0],"spread":0.15,"jitter":0.25,"scatter":1.9874999999999998,"gravity":-7,"drag":1.4},
+    {"shape":"glow","offset":[0,0.45,0],"life":0.55,"size":[0.1275,0.51,0],"color":[[0.69,0.42,0.23,1],[0.69,0.42,0.23,0.76],[0.69,0.42,0.23,0]],"light":0.77}
+  ],
+  "advanced": {"debris":{"count":45,"speed":2.65,"lift":2.5,"bounce":0.17,"radius":0.21,"color":[0.53,0.49,0.37],"life":2.6},"decals":[{"pattern":"fracture","color":[0.53,0.49,0.37,0.85],"radius":1.25,"life":3,"depth":0.24,"rotation":0,"delay":0,"fade":0.7}],"volumes":[{"life":1.57,"offset":[0,0.22,0],"radius":[0.31,0.22,0.31],"end_radius":[1.62,0.84,1.62],"drift":[0,0.43,0],"density":1.65,"color":[0.69,0.42,0.23],"heat":0,"swirl":1,"refraction":0.003}]}
+}

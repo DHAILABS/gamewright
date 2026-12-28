@@ -1,0 +1,13 @@
+{
+ "name":"bells", "version":1, "requires":{},
+ "events":{
+  "charter":[{"set":["coins",9]},{"emit":"Vera   /   Four bells lie silent. Bring their voices home."},"return"],
+  "buy":[{"require":["coins",3]},{"add":["coins",-3]},{"add":["oil",1]},{"emit":"Rui   /   A flask for the lamps. Keep it dry."},"return"],
+  "mount":[{"set":["riding",1]},{"emit":"Nessa   /   Juniper knows every road beyond the gate."},"return"],
+  "rest":[{"set":["riding",0]},{"emit":"Juniper settles beside the hitching rail."},"return"],
+  "light":[{"require":["oil",1]},{"add":["oil",-1]},{"add":["bells",1]},{"emit":"A voice returns to the valley."},"return"],
+  "break":[{"add":["gates",1]},{"emit":"The old seal gives way."},"return"],
+  "wages":[{"add":["coins",4]},{"emit":"A courier's fee. Four crowns."},"return"],
+  "finish":[{"require":["bells",4]},{"emit":"Vera   /   Listen. All four bells are singing again."},"return"]
+ }
+}

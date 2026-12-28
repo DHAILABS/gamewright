@@ -1,0 +1,37 @@
+{
+  "version":1,
+  "root":{"id":"hud","type":"Control","theme":"night","children":[
+    {"id":"bag","type":"Panel","size":[478,428],"place":{"anchor":"center","offset":[-164,0]},
+     "movable":true,"title_height":86,"children":[
+       {"id":"body","type":"VBox","preset":"full_rect","children":[
+         {"id":"heading","type":"HBox","children":[
+           {"id":"title","type":"Label","text":"Inventory","variation":"title","size_x":{"expand":true}},
+           {"id":"close","type":"Button","text":"×","horizontal":"centre","custom_minimum":[42,42]}
+         ]},
+         {"id":"category","type":"Label","text":"MATERIALS    /    6 ITEMS","variation":"gold"},
+         {"id":"list","type":"Scroll","size_y":{"expand":true},"children":[
+           {"id":"rows","type":"VBox","children":[
+             {"id":"amber","instance":"rare.ui.json"},
+             {"id":"jade","instance":"row.ui.json","overrides":{"icon":{"image":"jade"},"name":{"text":"Sea glass"},"amount":{"text":"× 8"}}},
+             {"id":"ice","instance":"row.ui.json","overrides":{"icon":{"image":"ice"},"name":{"text":"Glacier quartz"},"amount":{"text":"× 3"}}},
+             {"id":"opal","instance":"row.ui.json","overrides":{"icon":{"image":"opal"},"name":{"text":"Moonstone"},"amount":{"text":"× 1"}}},
+             {"id":"garnet","instance":"rare.ui.json","overrides":{"icon":{"image":"red"},"name":{"text":"Garnet"}}},
+             {"id":"salt","instance":"row.ui.json","overrides":{"icon":{"image":"ice"},"name":{"text":"Rock salt"},"amount":{"text":"× 5"}}}
+           ]}
+         ]},
+         {"id":"footer","type":"Label","text":"Scroll for more   ·   21 / 40 carried","variation":"muted"}
+       ]}
+     ]},
+    {"id":"detail","type":"Panel","size":[300,385],"movable":true,"title_height":60,
+     "dock":{"path":"hud/bag","target":"top_right","own":"top_left","offset":[18,0]},
+     "children":[
+       {"id":"info","type":"VBox","preset":"full_rect","children":[
+         {"id":"rarity","type":"Label","text":"RARE   /   RESIN","variation":"gold"},
+         {"id":"icon","type":"Icon","image":"amber","size":[106,106]},
+         {"id":"item","type":"Label","text":"Amber","variation":"title","horizontal":"centre"},
+         {"id":"lore","type":"Label","text":"A drop of sunlight hardened in the roots of an ancient pine.","overflow":"wrap","variation":"muted","size_y":{"expand":true}},
+         {"id":"use","type":"Button","key_cap":"E","text":"Use item","horizontal":"centre","custom_minimum":[0,48]}
+       ]}
+     ]}
+  ]}
+}

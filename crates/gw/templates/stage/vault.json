@@ -1,0 +1,15 @@
+{
+ "version":1,
+ "prefabs":{
+  "vault":[
+    {"id":"plate","local":{"position":[-2,0.56,0]},"component":{
+      "mesh":"plate","body":{"id":"","position":[0,0,0],"mode":"platform","shape":{"type":"box","size":[2,0.4,1.8]}}}},
+    {"id":"star","local":{"position":[1,5,0]},"component":{
+      "mesh":"core","light":{"color":[4,1.7,0.35],"range":4},
+      "body":{"id":"","position":[0,0,0],"mode":"dynamic","continuous":true,"shape":{"type":"sphere","radius":0.32}}}},
+    {"id":"arch","local":{"position":[0,0,-2]},"component":{"mesh":"arch"}},
+    {"id":"seal","local":{"position":[0,1.6,-2]},"component":{"mesh":"seal"}}
+  ]
+ },
+ "instances":[{"id":"room","prefab":"vault"}]
+}

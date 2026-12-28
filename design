@@ -1,0 +1,16 @@
+#!/usr/bin/env bash
+# Run the local desktop editor without loading Cargo on every launch.
+set -euo pipefail
+root=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)
+app="$root/tools/design"
+bin="$app/target/release/gw-design"
+if [[ ! -x "$bin" ]] || [[ -n "$(find "$app/src" "$app/link" "$app/review" "$app/Cargo.toml" "$app/Cargo.lock" "$root/crates/"{play,cases,assets,scene}/src "$root/crates/gw/templates/world" -type f -newer "$bin" -print -quit)" ]]; then
+    cargo build --release --locked --manifest-path "$app/Cargo.toml" --target-dir "$app/target"
+fi
+# Linux checkouts used for world packaging may already have the X11 libraries.
+xlibs="$root/target/xlibs/usr/lib/x86_64-linux-gnu"
+if [[ -f "$xlibs/libxkbcommon-x11.so.0" ]]; then
+    export LD_LIBRARY_PATH="${LD_LIBRARY_PATH:+$LD_LIBRARY_PATH:}$xlibs"
+fi
+# An adapter is a trusted executable from the game's own project, given by path.
+exec "$bin" "$@"

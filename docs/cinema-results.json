@@ -1,0 +1,42 @@
+{
+  "adapter": "AMD Radeon Graphics (RADV REMBRANDT)",
+  "backend": "Vulkan",
+  "economy": {
+    "frames": 120,
+    "median": 3.7357199999999993,
+    "over": 0,
+    "p95": 5.485359999999999,
+    "p99": 5.66655,
+    "pass_p95": {
+      "glare": 0.34907999999999995,
+      "grade": 0.79416,
+      "mirror": 0.12564,
+      "opaque": 3.2700199999999997,
+      "shadow": 0.10336,
+      "temporal": 0.9079999999999999,
+      "weather": 0.00015999999999999999
+    },
+    "target_ms": 16.666666666666668
+  },
+  "full": {
+    "frames": 120,
+    "median": 10.20336,
+    "over": 0,
+    "p95": 12.061509999999997,
+    "p99": 12.16912,
+    "pass_p95": {
+      "glare": 0.34712,
+      "grade": 3.0967999999999996,
+      "mirror": 0.52548,
+      "opaque": 5.15243,
+      "shadow": 0.35416,
+      "temporal": 2.8088399999999996,
+      "weather": 0.00015999999999999999
+    },
+    "target_ms": 16.666666666666668
+  },
+  "height": 720,
+  "recommended": "full",
+  "width": 1280,
+  "workload": "Three overlapping quads, two opaque materials, one refractive surface"
+}

@@ -1,0 +1,10 @@
+{
+ "name":"refuge","version":1,"requires":{"bells":1},
+ "events":{
+  "water":[{"set":["rain",1]},{"emit":"Mira  /  Cast rain near a burning stall to save it."},"return"],
+  "quench":[{"require":["rain",1]},{"emit":"The rain charm holds. Reach the west quarter."},"return"],
+  "rescue":[{"add":["rescued",1]},{"emit":"The survivors follow your lantern home."},"return"],
+  "clear":[{"set":["vault",1]},{"emit":"Below the arch, an ancient river of stars."},"return"],
+  "restore":[{"require":["vault",1]},{"add":["wards",1]},{"emit":"A protective ward blooms over the valley."},"return"]
+ }
+}

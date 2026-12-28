@@ -1,0 +1,53 @@
+{
+  "name": "anvil_stump",
+  "kind": "asset",
+  "description": "Blacksmith's iron anvil with tapered horn, heel, steel working face, and hold-down cleats mounted on an eight-sided iron-hooped log stump with a cross-peen hammer leaning against the front; uses local palette.json.",
+  "tags": [
+    "workshop",
+    "smithy",
+    "anvil",
+    "stump",
+    "hammer",
+    "iron",
+    "wood",
+    "lathe",
+    "palette"
+  ],
+  "size_m": {
+    "width": 0.6,
+    "height": 0.7,
+    "depth": 0.7051
+  },
+  "triangles": 288,
+  "parts": [
+    "stump",
+    "hoop",
+    "anvil_base",
+    "anvil_plinth",
+    "anvil_waist",
+    "anvil_body",
+    "anvil_heel",
+    "anvil_face",
+    "anvil_step",
+    "anvil_horn",
+    "anvil_cleat_front",
+    "anvil_cleat_back",
+    "hammer_handle",
+    "hammer_head",
+    "hammer_face",
+    "hammer_peen"
+  ],
+  "joints": [],
+  "sockets": [],
+  "palette": [
+    "#7a5a3a",
+    "#6b4e33",
+    "#b08a5a",
+    "#34322f",
+    "#2e2e30",
+    "#8b8f92",
+    "#a08c6c"
+  ],
+  "added": "2026-12-04",
+  "source": "anvil_stump.py with palette.json - slice 2 cold test (neon)"
+}

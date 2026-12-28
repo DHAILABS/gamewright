@@ -1,0 +1,37 @@
+{
+  "name": "poster",
+  "labels": [
+    "poster",
+    "graphic",
+    "bold",
+    "posterized",
+    "screenprint",
+    "pop-art",
+    "comic",
+    "flat-colour",
+    "inked",
+    "punchy"
+  ],
+  "description": "Posterized flat colour in few steps, crisp cel bands, bold outlines and inner ink lines, saturated and punchy.",
+  "good_for": "Bold graphic games, comic and pop-art styles, UI-like props and strong silhouettes.",
+  "preset": "toon",
+  "dials": {
+    "posterize": 0.85,
+    "inner_lines": 0.8,
+    "outline": 0.7,
+    "saturation": 0.75,
+    "contrast": 0.66,
+    "band_softness": 0.0
+  },
+  "look_measured": {
+    "mean_saturation": 0.2782,
+    "value_contrast": 0.6373,
+    "outline_width_px": 3.5266,
+    "crevice_darkness": 0.5041,
+    "gloss": 0.28
+  },
+  "pictures": {
+    "probe": "pictures/poster_probe.png",
+    "chest": "pictures/poster_chest.png"
+  }
+}

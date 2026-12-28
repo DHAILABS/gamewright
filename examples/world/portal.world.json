@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "prefabs": {
+    "waygate": [
+      {"id":"arch","component":{"mesh":"arch"},"children":[
+        {"id":"west","local":{"position":[-1.72,1,0]},"component":{"solid":[0.64,2,0.78]}},
+        {"id":"east","local":{"position":[1.72,1,0]},"component":{"solid":[0.64,2,0.78]}},
+        {"id":"arrival","local":{"position":[0,0,1.6]}}
+      ]},
+      {"id":"magic","component":{"effect":{"name":"runes","seed":11}},"children":[
+        {"id":"iris","local":{"position":[0,1.85,0]},"component":{
+          "animation":{"frames":["iris_low","iris_mid","iris_high","iris_mid"],"fps":3},
+          "effect":{"name":"rift","seed":13,"repeat":true},
+          "light":{"range":8,"color":[0.45,6.5,12]},
+          "audio":{"clip":"hum","near":2,"far":18,"gain":0.35}
+        }},
+        {"id":"crossing","local":{"position":[0,1.45,0]},"component":{
+          "trigger":{"event":"travel","size":[2.4,2.9,0.6],"destination":"north/arch/arrival"},
+          "data":{"requires":"moon_key"}
+        }}
+      ]}
+    ]
+  },
+  "instances": [
+    {"id":"south","prefab":"waygate","local":{"position":[1.2,0,0],"yaw_deg":-12}},
+    {"id":"north","prefab":"waygate","local":{"position":[-6.0,0,-4],"yaw_deg":-32},
+     "overrides":{
+       "magic/crossing":{"component":{"trigger":{"event":"travel","size":[2.4,2.9,0.6],"destination":"south/arch/arrival"}}},
+       "magic/iris":{"component":{"mesh":"sun","effect":{"name":"cinders","repeat":true,"seed":58},
+         "light":{"range":9,"color":[16,4,0.4]},"audio":{"clip":"hum","near":2,"far":18,"gain":0.2}}}
+     }
+    }
+  ]
+}

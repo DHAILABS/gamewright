@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "name": "__NAME__",
+  "host": "arcade",
+  "hz": 60,
+  "sources": ["Cargo.toml","src/main.rs","src/art.rs"],
+  "actions": {
+    "steer": "WASD, arrows or left stick",
+    "navigate": "Left click a destination in logical pixels",
+    "restart": "R, Enter or controller accept",
+    "exit": "Escape"
+  },
+  "observations": {
+    "/position": "Ship centre in logical pixels, X right and Y down",
+    "/linked": "Number of powered signals beyond the start",
+    "/complete": "All signals powered",
+    "/ticks": "Game ticks since restart, frozen on completion"
+  },
+  "cases": {"complete_route":"route.json"}
+}

@@ -1,0 +1,32 @@
+[build-system]
+requires = ["maturin>=1.7,<2.0"]
+build-backend = "maturin"
+
+[project]
+name = "meshwright"
+version = "2026.12.15.1"
+description = "Deterministic 3D asset generation engine for agentic AI"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "mcp>=2.0",
+]
+
+[project.scripts]
+meshwright = "meshwright.cli:main"
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+    "numpy>=2.0",
+    "scipy>=1.13",
+]
+
+[tool.maturin]
+manifest-path = "crates/meshwright-py/Cargo.toml"
+python-source = "python"
+module-name = "meshwright._core"
+features = ["pyo3/extension-module"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

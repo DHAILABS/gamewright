@@ -1,0 +1,81 @@
+<?xml version="1.0"?>
+<materialx version="1.39">
+  <sin name="band" type="float">
+    <input name="in" type="float" nodename="wood" />
+  </sin>
+  <mix name="cobalt" type="color3">
+    <input name="bg" type="color3" value="0.006, 0.013, 0.088" />
+    <input name="fg" type="color3" value="0.62, 0.78, 0.94" />
+    <input name="mix" type="float" nodename="dye" />
+  </mix>
+  <multiply name="domain" type="vector3">
+    <input name="in1" type="vector3" nodename="point" />
+    <input name="in2" type="vector3" value="3.0, 5.0, 2.0" />
+  </multiply>
+  <multiply name="double" type="float">
+    <input name="in1" type="float" nodename="wood" />
+    <input name="in2" type="float" value="2.0" />
+  </multiply>
+  <smoothstep name="dye" type="float">
+    <input name="high" type="float" value="0.65" />
+    <input name="in" type="float" nodename="band" />
+    <input name="low" type="float" value="-0.5" />
+  </smoothstep>
+  <fractal3d name="fibres" type="float">
+    <input name="diminish" type="float" value="0.49" />
+    <input name="lacunarity" type="float" value="2.035" />
+    <input name="octaves" type="integer" value="6" />
+    <input name="position" type="vector3" nodename="domain" />
+  </fractal3d>
+  <sin name="fine" type="float">
+    <input name="in" type="float" nodename="double" />
+  </sin>
+  <gltf_pbr name="finish" type="surfaceshader">
+    <input name="base_color" type="color3" nodename="trim" />
+    <input name="metallic" type="float" nodename="metal" />
+    <input name="normal" type="vector3" nodename="relief" />
+    <input name="roughness" type="float" value="0.18" />
+  </gltf_pbr>
+  <absval name="layers" type="float">
+    <input name="in" type="float" nodename="fine" />
+  </absval>
+  <extract name="lengthwise" type="float">
+    <input name="in" type="vector3" nodename="point" />
+    <input name="index" type="integer" value="1" />
+  </extract>
+  <smoothstep name="lines" type="float">
+    <input name="high" type="float" value="0.17" />
+    <input name="in" type="float" nodename="layers" />
+    <input name="low" type="float" value="0.04" />
+  </smoothstep>
+  <invert name="metal" type="float">
+    <input name="in" type="float" nodename="lines" />
+  </invert>
+  <position name="point" type="vector3">
+    <input name="space" type="string" value="object" />
+  </position>
+  <surfacematerial name="porcelain" type="material">
+    <input name="surfaceshader" type="surfaceshader" nodename="finish" />
+  </surfacematerial>
+  <bump name="relief" type="vector3">
+    <input name="height" type="float" nodename="metal" />
+    <input name="scale" type="float" value="0.0016" />
+  </bump>
+  <multiply name="rings" type="float">
+    <input name="in1" type="float" nodename="lengthwise" />
+    <input name="in2" type="float" value="31.0" />
+  </multiply>
+  <mix name="trim" type="color3">
+    <input name="bg" type="color3" nodename="cobalt" />
+    <input name="fg" type="color3" value="1.0, 0.47, 0.08" />
+    <input name="mix" type="float" nodename="metal" />
+  </mix>
+  <multiply name="winding" type="float">
+    <input name="in1" type="float" nodename="fibres" />
+    <input name="in2" type="float" value="3.3" />
+  </multiply>
+  <add name="wood" type="float">
+    <input name="in1" type="float" nodename="rings" />
+    <input name="in2" type="float" nodename="winding" />
+  </add>
+</materialx>

@@ -1,0 +1,14 @@
+{
+  "captures": {
+    "group0.png": "dd2a229053e7246f3c4ff584a5b7ebc56ce172bd445ba9089bbc38ceebf4818e",
+    "absent.png": "a47dbd9e1bc8ba9b364f0614cfd1241b0cf42441bcb0b6d1969c39f1b4aa83e9",
+    "group1.png": "f65470cb4d0ab9445f9f48467c4b87a563e893e59e7d79055e4fa916a34849ce"
+  },
+  "motion_sha256": "587e3a3f683ffdb90942ac092664ac0bf16dc95500671a787b4e9c01dd526f7c",
+  "normal_speed": "The two camera takes show distinct head, shoulder and arm motion across the shared meshes. In the tower controls, removing the left wizard leaves the other three in place.",
+  "slow_motion": "The transfer at frames 178–210 shows opposing arm poses at the same time. In the separate tower comparison only the first two quarters changed on the swap, by 21,059 and 17,136 pixels. All eight group crops matched their individual controls.",
+  "failure_case": "Run the ensemble example with every palette bound to pose 120. The changed-pixel check rejects stationary left actors even when the solo references are also frozen. The GPU panel regression also selects the second morph block after a resize.",
+  "reuse": "The Second Moon supplies a separate 96-slot recorded track and a shared wizard mesh. The Copper Hart uses 86 live slots plus facial offsets.",
+  "limitations": "The solo test isolates poses across cuts. It does not measure every motion-vector or shadow texel. The web comparison uses the production fixture.",
+  "open_issues": []
+}

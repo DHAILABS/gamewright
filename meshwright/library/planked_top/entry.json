@@ -1,0 +1,36 @@
+{
+  "name": "planked_top",
+  "kind": "part",
+  "description": "Reusable planked wooden top of n rectangular boards laid back to front with gaps, seeded wood shades, and recessed flush-bottom joinery battens.",
+  "tags": [
+    "part",
+    "wood",
+    "planks",
+    "top",
+    "furniture"
+  ],
+  "size_m": {
+    "width": 0.86,
+    "height": 0.05,
+    "depth": 0.86
+  },
+  "triangles": 72,
+  "parts": [
+    "board_1",
+    "board_2",
+    "board_3",
+    "board_4",
+    "batten_1",
+    "batten_2"
+  ],
+  "joints": [],
+  "sockets": [],
+  "palette": [
+    "#7d5f3e",
+    "#94744d",
+    "#8a6a45",
+    "#4d3a28"
+  ],
+  "added": "2026-12-04",
+  "source": "meshwright seed part library"
+}

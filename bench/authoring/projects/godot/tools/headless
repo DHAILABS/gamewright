@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+# tools/headless MODE SCRIPT.json OUT [LEVEL.json]
+# Starts Godot with no display server on cli.gd. MODE is check or shot.
+# Godot changes directory to the project, so the paths are made absolute first.
+set -eu
+here="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+. "$here/tools/godot.sh"
+mode="$1"
+shift
+paths=()
+for path in "$@"; do paths+=("$(absolute "$path")"); done
+exec "$GODOT" --headless --quiet --path "$here" --script res://cli.gd -- "$mode" "${paths[@]}"

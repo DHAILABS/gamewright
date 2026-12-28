@@ -1,0 +1,5 @@
+{"version":2,"frames":[
+ {"ticks":30,"stick":[1,0],"expect":{"/caught":false,"/state":"shut"}},
+ {"ticks":38,"expect":{"/caught":true,"/strikes":1,"/state":"opening","/chimes":0}},
+ {"ticks":52,"expect":{"/won":true,"/missed":false,"/strikes":1,"/chimes":1,"/state":"open"}}
+]}

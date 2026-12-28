@@ -1,0 +1,12 @@
+{
+  "version":1, "frames":[
+    {"ticks":0,"expect":{"/stage":0,"/complete":false}},
+    {"ticks":60,"stick":[0,-1],"expect":{"/stage":0}},
+    {"ticks":52,"accept":true,"expect":{"/stage":1}},
+    {"ticks":150,"stick":[0,-1],"expect":{"/bridge":true,"/carried":true}},
+    {"ticks":66,"stick":[0,-1],"expect":{"/stage":1}},
+    {"ticks":57,"accept":true,"expect":{"/stage":2}},
+    {"ticks":155,"stick":[0,-1],"expect":{"/stage":2}},
+    {"ticks":78,"accept":true,"expect":{"/complete":true}}
+  ]
+}

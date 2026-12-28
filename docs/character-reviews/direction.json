@@ -1,0 +1,14 @@
+{
+  "captures": {
+    "direction-front-90.png": "96f9192bcd594ee383b4841d4c068db30c091d4a49466d46e8ce828bae2a878b",
+    "direction-front-240.png": "6e6b3d779380fff6796cdea8906c92fffe0aec31a740dd617eeff30802ce0fce",
+    "direction-reverse-330.png": "d27a3361d3442d8c95ebdebcd8113fd6c5f01d7e345dfbf879508d74e9ecce64"
+  },
+  "motion_sha256": "8f1229c2ad286cda00cf8ff5e260796ae1800cdc1f4475f25f9cf6f7b0744fd5",
+  "normal_speed": "The main cut goes from the counter to Ivar at the glass cue and then to the musician. At frame 450 the reverse angle now starts with the walker in view.",
+  "slow_motion": "Frame 450 previously showed the inside of a bystander. The corrected reverse sequence from 443–525 keeps the lens clear through the cut and turn. A resident still crosses the foreground of the main take.",
+  "failure_case": "Restore the old 1.9 m orbit at time 15 s. It enters the spectator near the doorway. The head and torso checks now cover recorded shots as well as branching dialogue. See docs/media/hart-rail.jpg.",
+  "reuse": "Night Crossing drives dialogue shots from the two reconstructed head locations. The window test checks voice seeking on restore.",
+  "limitations": "Clearance uses the room envelope and approximate head and torso volumes. Foreground occlusion can still happen. The recorded takes omit the window caption strip.",
+  "open_issues": []
+}

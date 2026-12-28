@@ -1,0 +1,41 @@
+{
+  "name": "ink_wash",
+  "labels": [
+    "ink",
+    "wash",
+    "ink-wash",
+    "pen-and-ink",
+    "sketch",
+    "watercolour",
+    "watercolor",
+    "line-art",
+    "illustration",
+    "pale"
+  ],
+  "description": "Hand-inked outlines and creases over pale, low-saturation washes with loose brush texture.",
+  "good_for": "Illustrated journals, sketchbook and watercolour styles, maps, and quiet story games.",
+  "preset": "painted",
+  "dials": {
+    "detail": 0.1,
+    "saturation": 0.28,
+    "value": 0.68,
+    "contrast": 0.42,
+    "outline": 0.5,
+    "inner_lines": 0.7,
+    "line_hand": 0.65,
+    "strokes": 0.65,
+    "edges": 0.2,
+    "warmth": 0.25
+  },
+  "look_measured": {
+    "mean_saturation": 0.1198,
+    "value_contrast": 0.3481,
+    "outline_width_px": 2.5479,
+    "crevice_darkness": 0.5611,
+    "gloss": 0.2781
+  },
+  "pictures": {
+    "probe": "pictures/ink_wash_probe.png",
+    "chest": "pictures/ink_wash_chest.png"
+  }
+}

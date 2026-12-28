@@ -1,0 +1,96 @@
+<?xml version="1.0"?>
+<materialx version="1.39">
+  <sin name="breath" type="float">
+    <input name="in" type="float" nodename="phase" />
+  </sin>
+  <surfacematerial name="caldera" type="material">
+    <input name="surfaceshader" type="surfaceshader" nodename="finish" />
+  </surfacematerial>
+  <mix name="charcoal" type="color3">
+    <input name="bg" type="color3" value="0.007, 0.003, 0.006" />
+    <input name="fg" type="color3" value="0.043, 0.022, 0.026" />
+    <input name="mix" type="float" nodename="dust" />
+  </mix>
+  <time name="clock" type="float">
+  </time>
+  <absval name="crust" type="float">
+    <input name="in" type="float" nodename="rift" />
+  </absval>
+  <multiply name="domain" type="vector3">
+    <input name="in1" type="vector3" nodename="point" />
+    <input name="in2" type="float" value="2.2" />
+  </multiply>
+  <smoothstep name="dust" type="float">
+    <input name="high" type="float" value="1.1" />
+    <input name="in" type="float" nodename="crust" />
+    <input name="low" type="float" value="0.14" />
+  </smoothstep>
+  <gltf_pbr name="finish" type="surfaceshader">
+    <input name="base_color" type="color3" nodename="charcoal" />
+    <input name="emissive" type="color3" nodename="heat" />
+    <input name="metallic" type="float" value="0.23" />
+    <input name="normal" type="vector3" nodename="relief" />
+    <input name="roughness" type="float" value="0.54" />
+  </gltf_pbr>
+  <invert name="fire" type="float">
+    <input name="in" type="float" nodename="rock" />
+  </invert>
+  <multiply name="flow" type="float">
+    <input name="in1" type="float" nodename="fire" />
+    <input name="in2" type="float" nodename="gw_spell" />
+  </multiply>
+  <constant name="gw_spell" type="float">
+    <input name="value" type="float" value="3.4" />
+  </constant>
+  <multiply name="heat" type="color3">
+    <input name="in1" type="color3" nodename="magma" />
+    <input name="in2" type="float" nodename="flow" />
+  </multiply>
+  <add name="hills" type="float">
+    <input name="in1" type="float" nodename="slope" />
+    <input name="in2" type="float" nodename="rock" />
+  </add>
+  <mix name="magma" type="color3">
+    <input name="bg" type="color3" value="1, 0.029, 0.001" />
+    <input name="fg" type="color3" value="1, 0.65, 0.06" />
+    <input name="mix" type="float" nodename="white" />
+  </mix>
+  <multiply name="phase" type="float">
+    <input name="in1" type="float" nodename="clock" />
+    <input name="in2" type="float" value="2.094395" />
+  </multiply>
+  <position name="point" type="vector3">
+    <input name="space" type="string" value="object" />
+  </position>
+  <bump name="relief" type="vector3">
+    <input name="height" type="float" nodename="hills" />
+    <input name="scale" type="float" value="0.028" />
+  </bump>
+  <add name="rift" type="float">
+    <input name="in1" type="float" nodename="turbulence" />
+    <input name="in2" type="float" nodename="tide" />
+  </add>
+  <smoothstep name="rock" type="float">
+    <input name="high" type="float" value="0.14" />
+    <input name="in" type="float" nodename="crust" />
+    <input name="low" type="float" value="0.012" />
+  </smoothstep>
+  <multiply name="slope" type="float">
+    <input name="in1" type="float" nodename="crust" />
+    <input name="in2" type="float" value="0.28" />
+  </multiply>
+  <multiply name="tide" type="float">
+    <input name="in1" type="float" nodename="breath" />
+    <input name="in2" type="float" value="0.18" />
+  </multiply>
+  <fractal3d name="turbulence" type="float">
+    <input name="diminish" type="float" value="0.58" />
+    <input name="lacunarity" type="float" value="2.035" />
+    <input name="octaves" type="integer" value="7" />
+    <input name="position" type="vector3" nodename="domain" />
+  </fractal3d>
+  <power name="white" type="float">
+    <input name="in1" type="float" nodename="fire" />
+    <input name="in2" type="float" value="4.0" />
+  </power>
+</materialx>

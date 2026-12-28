@@ -1,0 +1,3 @@
+#!/bin/sh
+# ./shot SCRIPT.json OUT.png [LEVEL.json]: draw the game after the script's last observed tick, offscreen.
+exec "$(dirname -- "$0")/tools/run" shot "$@"

@@ -1,0 +1,119 @@
+{
+  "ok": true,
+  "asset": "boulder",
+  "seed": 0,
+  "triangles": 800,
+  "budget": 800,
+  "size_m": {
+    "width": 1.7117,
+    "height": 0.9561,
+    "depth": 1.0453
+  },
+  "bounds_m": {
+    "min": [
+      -0.869,
+      -0.16,
+      -0.517
+    ],
+    "max": [
+      0.8427,
+      0.7961,
+      0.5282
+    ]
+  },
+  "parts": [
+    {
+      "name": "boulder",
+      "path": "boulder/boulder",
+      "triangles": 800,
+      "color": {
+        "name": "granite",
+        "hex": "#62666b"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.869,
+          -0.16,
+          -0.517
+        ],
+        "max": [
+          0.8427,
+          0.7961,
+          0.5282
+        ]
+      },
+      "uv_charts": 75,
+      "uv_stretch": 1.2108
+    }
+  ],
+  "joints": [],
+  "sockets": [],
+  "textures": [],
+  "texture_bytes": 1653318,
+  "clips": [],
+  "library": [],
+  "errors": [],
+  "warnings": [],
+  "files": {
+    "report": "report.json",
+    "sheet": "sheet.png"
+  },
+  "timings_ms": {
+    "script": 24.875,
+    "mesh": 6.8391,
+    "bake": 1034.0912,
+    "bake_stages": {
+      "atlas": 5.9789,
+      "bvh": 0.1246,
+      "edges": 0.9424,
+      "raster": 22.6056,
+      "bake_from_bvh": 1.2315,
+      "masks": 267.5463,
+      "compose": 678.4825,
+      "dilate": 15.3253,
+      "encode": 34.3104
+    },
+    "render": 737.4971,
+    "render_tiles": {
+      "view": 716.7177,
+      "front left": 427.8026,
+      "front": 289.2644,
+      "left": 188.2845,
+      "back right": 390.8713,
+      "top": 434.6528,
+      "parts": 9.4835,
+      "far": 6.8743,
+      "maps": 0.7944,
+      "pbr: front left": 23.0167
+    },
+    "encode": 8.9851,
+    "export": 217.6046,
+    "total": 2030.3821
+  },
+  "far": {
+    "asset": "boulder_far",
+    "triangles": 100,
+    "budget": 100,
+    "outline_iou_front": 0.977,
+    "outline_iou_left": 0.9766,
+    "outline_iou": 0.9766,
+    "colour_diff_front": 0.0145,
+    "colour_diff_left": 0.0157,
+    "colour_diff": 0.0157
+  },
+  "style": "realistic",
+  "atlas": {
+    "size": 1024,
+    "charts": 75,
+    "shared_groups": 0,
+    "packing_efficiency": 0.8945,
+    "texel_density_ppm": 332.94,
+    "gutter_px": 6,
+    "base_color_bytes": 165057,
+    "orm_bytes": 239368,
+    "normal_bytes": 1248893,
+    "total_bytes": 1653318
+  },
+  "engine": "2026.12.05.4"
+}

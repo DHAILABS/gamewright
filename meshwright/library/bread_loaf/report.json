@@ -1,0 +1,143 @@
+{
+  "ok": true,
+  "asset": "bread_loaf",
+  "seed": 0,
+  "triangles": 1870,
+  "budget": 2000,
+  "size_m": {
+    "width": 0.3263,
+    "height": 0.1621,
+    "depth": 0.1882
+  },
+  "bounds_m": {
+    "min": [
+      -0.1632,
+      0.0,
+      -0.0941
+    ],
+    "max": [
+      0.1632,
+      0.1621,
+      0.0941
+    ]
+  },
+  "parts": [
+    {
+      "name": "bread_loaf",
+      "path": "bread_loaf/bread_loaf",
+      "triangles": 1450,
+      "color": {
+        "name": "crust",
+        "hex": "#9c5926"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.1632,
+          0.0,
+          -0.0941
+        ],
+        "max": [
+          0.1632,
+          0.1621,
+          0.0941
+        ]
+      },
+      "uv_charts": 35,
+      "uv_stretch": 1.1493
+    },
+    {
+      "name": "loaf_crumb",
+      "path": "bread_loaf/loaf_crumb",
+      "triangles": 420,
+      "color": {
+        "name": "crumb",
+        "hex": "#d3b588"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.0911,
+          0.107,
+          -0.042
+        ],
+        "max": [
+          0.0955,
+          0.1443,
+          0.0371
+        ]
+      },
+      "uv_charts": 74,
+      "uv_stretch": 1.0
+    }
+  ],
+  "joints": [],
+  "sockets": [],
+  "textures": [],
+  "texture_bytes": 667619,
+  "clips": [],
+  "library": [],
+  "errors": [],
+  "warnings": [],
+  "files": {
+    "report": "report.json",
+    "sheet": "sheet.png"
+  },
+  "timings_ms": {
+    "script": 848.6254,
+    "mesh": 36.3637,
+    "bake": 760.0002,
+    "bake_stages": {
+      "atlas": 15.1314,
+      "bvh": 0.2507,
+      "edges": 3.9849,
+      "raster": 24.9443,
+      "bake_from_bvh": 7.3447,
+      "masks": 368.6327,
+      "compose": 273.935,
+      "dilate": 28.2352,
+      "encode": 30.8724
+    },
+    "render": 911.6259,
+    "render_tiles": {
+      "view": 887.1836,
+      "front left": 415.2392,
+      "front": 550.54,
+      "left": 336.658,
+      "back right": 653.6224,
+      "top": 650.373,
+      "parts": 16.3075,
+      "far": 11.3195,
+      "maps": 0.794,
+      "pbr: front left": 35.2855
+    },
+    "encode": 10.5014,
+    "export": 216.492,
+    "total": 2786.4849
+  },
+  "far": {
+    "asset": "bread_loaf_far",
+    "triangles": 140,
+    "budget": 140,
+    "outline_iou_front": 0.9711,
+    "outline_iou_left": 0.9888,
+    "outline_iou": 0.9711,
+    "colour_diff_front": 0.0241,
+    "colour_diff_left": 0.015,
+    "colour_diff": 0.0241
+  },
+  "style": "realistic",
+  "atlas": {
+    "size": 1024,
+    "charts": 109,
+    "shared_groups": 0,
+    "packing_efficiency": 0.8919,
+    "texel_density_ppm": 1557.28,
+    "gutter_px": 6,
+    "base_color_bytes": 110313,
+    "orm_bytes": 220881,
+    "normal_bytes": 336425,
+    "total_bytes": 667619
+  },
+  "engine": "2026.12.05.6"
+}

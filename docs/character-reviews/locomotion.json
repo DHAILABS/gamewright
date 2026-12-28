@@ -1,0 +1,14 @@
+{
+  "captures": {
+    "locomotion-front-450.png": "b0848985845f97f5eed07bce3649969b14e8f27bf6a377492d51eed2815e4d6e",
+    "locomotion-front-540.png": "c34cc1c8fdc283400b45a8d4df9515e544e1f2d1fe9ddfc22ae132fabec78bfb",
+    "locomotion-reverse-510.png": "bfcdfe06784b8840b0773707263244e71db6b78607938ae87ad2f316e7d2c03a"
+  },
+  "motion_sha256": "a1decde947f90ccde7b56b1670394a8948ae4b3405b97c6a427ee903e88b1955",
+  "normal_speed": "The rear shot at 450 follows a walk, a change of direction and a stop. The reverse angle resolves the crossing when a nearer resident temporarily occupies the main view.",
+  "slow_motion": "At 450–525 the knee lifts exchange sides. Stance feet settle after the turn. The separate moving-support trace limits the worst displacement to 3.80 mm across six rigs.",
+  "failure_case": "Drop the grounded flag for tick 109 in the contact regression in test_character_scenarios.py. The saved schedule rejects it before the displacement limit is consulted.",
+  "reuse": "Night Crossing uses the 3.02 m tower skeleton and a rotating ferry deck. It restores the planted stance halfway through an interruption.",
+  "limitations": "Steps are procedural. Slope and stair coverage comes from sampled soles in the numerical route. The saved intervals originate in a reference run and guard against subsequent lost locks.",
+  "open_issues": []
+}

@@ -1,0 +1,52 @@
+{
+  "name": "rig_wolf",
+  "kind": "asset",
+  "description": "Grey wolf, 0.8 m at the shoulder, on the standard four-legged rig: a woolly body and tail bound with automatic weights, fur cards in a saddle pattern and a brushy tail that follow the skin, and the nine ready-made clips (idle, walk, trot, run, sit, lie, attack, hit, die).",
+  "tags": [
+    "wolf",
+    "dog",
+    "canine",
+    "animal",
+    "quadruped",
+    "four-legged",
+    "creature",
+    "rig",
+    "standard-rig",
+    "skinned",
+    "auto-skin",
+    "fur",
+    "clips",
+    "walk",
+    "trot",
+    "run",
+    "gallop",
+    "realistic"
+  ],
+  "size_m": {
+    "width": 0.4122,
+    "height": 1.0563,
+    "depth": 1.7214
+  },
+  "triangles": 50092,
+  "parts": [
+    "body",
+    "tail",
+    "coat",
+    "brush",
+    "eye_l",
+    "eye_r",
+    "nose"
+  ],
+  "joints": [],
+  "sockets": [],
+  "palette": [
+    "#5a5550",
+    "#8d877e",
+    "#ddd6c8",
+    "#3e3a36",
+    "#c89a2a",
+    "#161413"
+  ],
+  "added": "2026-12-07",
+  "source": "Slice 33 example (standard rigs)"
+}

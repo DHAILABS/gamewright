@@ -1,0 +1,148 @@
+{
+  "ok": true,
+  "asset": "banded_lathe",
+  "seed": 0,
+  "triangles": 272,
+  "budget": null,
+  "size_m": {
+    "width": 0.584,
+    "height": 0.8,
+    "depth": 0.584
+  },
+  "bounds_m": {
+    "min": [
+      -0.292,
+      0.0,
+      -0.292
+    ],
+    "max": [
+      0.292,
+      0.8,
+      0.292
+    ]
+  },
+  "parts": [
+    {
+      "name": "body",
+      "path": "banded_lathe/banded_lathe/body",
+      "triangles": 116,
+      "color": {
+        "name": null,
+        "hex": "#91663c"
+      },
+      "colors": [
+        {
+          "name": null,
+          "hex": "#91663c"
+        },
+        {
+          "name": null,
+          "hex": "#7b5431"
+        },
+        {
+          "name": null,
+          "hex": "#654224"
+        },
+        {
+          "name": null,
+          "hex": "#855d37"
+        }
+      ],
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.28,
+          0.0,
+          -0.28
+        ],
+        "max": [
+          0.28,
+          0.8,
+          0.28
+        ]
+      }
+    },
+    {
+      "name": "band_1",
+      "path": "banded_lathe/banded_lathe/band_1",
+      "triangles": 44,
+      "color": {
+        "name": null,
+        "hex": "#303338"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.255,
+          0.07,
+          -0.255
+        ],
+        "max": [
+          0.255,
+          0.115,
+          0.255
+        ]
+      }
+    },
+    {
+      "name": "band_2",
+      "path": "banded_lathe/banded_lathe/band_2",
+      "triangles": 68,
+      "color": {
+        "name": null,
+        "hex": "#303338"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.292,
+          0.3775,
+          -0.292
+        ],
+        "max": [
+          0.292,
+          0.4225,
+          0.292
+        ]
+      }
+    },
+    {
+      "name": "band_3",
+      "path": "banded_lathe/banded_lathe/band_3",
+      "triangles": 44,
+      "color": {
+        "name": null,
+        "hex": "#303338"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.255,
+          0.685,
+          -0.255
+        ],
+        "max": [
+          0.255,
+          0.73,
+          0.255
+        ]
+      }
+    }
+  ],
+  "joints": [],
+  "sockets": [],
+  "library": [],
+  "errors": [],
+  "warnings": [],
+  "files": {
+    "report": "report.json",
+    "sheet": "sheet.png"
+  },
+  "timings_ms": {
+    "script": 0.7436,
+    "mesh": 0.0295,
+    "render": 328.0083,
+    "export": 0.0997,
+    "total": 329.585
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "name": "signpost",
+  "kind": "asset",
+  "description": "Wooden trail signpost on a stone plinth with a capped vertical post and two angled directional sign arms; seed varies the lower arm angle.",
+  "tags": [
+    "outdoor",
+    "signpost",
+    "wood",
+    "stone",
+    "prop"
+  ],
+  "size_m": {
+    "width": 1.4076,
+    "height": 2.19,
+    "depth": 0.3893
+  },
+  "triangles": 60,
+  "parts": [
+    "plinth",
+    "post",
+    "cap",
+    "arm_upper",
+    "arm_lower"
+  ],
+  "joints": [],
+  "sockets": [],
+  "palette": [
+    "#7a7e82",
+    "#6e4b2c",
+    "#4d331d",
+    "#c79b5c",
+    "#b58344"
+  ],
+  "added": "2026-12-04",
+  "source": "examples/signpost.py - slice 1 reference example"
+}

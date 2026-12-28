@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>gamewright · Gallery</title>
+  <link rel="icon" href="/mark.svg">
+  <link rel="stylesheet" href="/gallery.css">
+  <script defer src="/gallery.js"></script>
+</head>
+<body>
+<header>
+  <img src="/mark.svg" alt=""><strong>gamewright</strong><span>Gallery</span>
+  <a href="/frames">Frames</a>
+  <a href="/physics">Physics</a>
+  <small id="status" role="status">Connecting</small>
+</header>
+<main>
+  <section>
+    <div class="toolbar">
+      <h1 id="title">Screenshots</h1>
+      <button id="prev" aria-label="Previous image" title="Previous (←)">←</button>
+      <button id="next" aria-label="Next image" title="Next (→)">→</button>
+      <button id="compare" aria-pressed="false" title="Pin this image, then select another capture">Compare</button>
+      <a id="original" target="_blank" rel="noopener">Open original ↗</a>
+    </div>
+    <button id="stage" title="View full screen (F)" aria-label="Toggle full screen">
+      <img id="preview" alt="" hidden>
+      <img id="reference" alt="" hidden>
+      <span id="divider" hidden></span><span id="message">Waiting for screenshots</span>
+    </button>
+    <div id="comparison" hidden>
+      <label for="split" id="anchor"></label>
+      <input type="range" id="split" min="0" max="100" value="50" aria-label="Reference image coverage">
+      <span id="candidate"></span>
+      <button id="difference" aria-pressed="false" title="Highlight changed pixels">Difference</button>
+    </div>
+    <div class="meta"><span id="path"></span><span id="size"></span></div>
+  </section>
+  <aside>
+    <div class="toolbar"><h2>Captures</h2><span id="count"></span></div>
+    <input type="search" aria-label="Filter captures" placeholder="Filter by name or folder">
+    <nav aria-label="Screenshots, newest first"></nav>
+  </aside>
+</main>
+</body>
+</html>

@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "root": {
+    "id": "satchel", "type": "Control",
+    "children": [
+      {"id": "card", "type": "Panel", "modal": true, "size": [626, 380],
+       "place": {"anchor": "center", "offset": [0, 0]},
+       "style": {"surface": [0.018,0.034,0.058], "surface_alpha": 0.98, "margin": [24,22,24,22]},
+       "children": [
+         {"id": "body", "type": "VBox", "preset": "full_rect", "children": [
+           {"id": "title", "type": "Label", "text": "COURIER'S SATCHEL", "style": {"text": [1,0.76,0.29]}},
+           {"id": "list", "type": "Scroll", "size_y": {"expand": true}, "children": [
+             {"id": "items", "type": "VBox", "children": [
+               {"id": "oil", "type": "Button", "text": "Lantern oil    × 1", "custom_minimum": [0,60]},
+               {"id": "coins", "type": "Button", "text": "Coins    × 7", "custom_minimum": [0,60]},
+               {"id": "gates", "type": "Button", "text": "Seals opened    0 / 4", "custom_minimum": [0,60]},
+               {"id": "bells", "type": "Button", "text": "Bells restored    0 / 4", "custom_minimum": [0,60]}
+             ]}
+           ]},
+           {"id": "close", "type": "Button", "text": "Close satchel", "custom_minimum": [0,48]}
+         ]}
+       ]}
+    ]
+  }
+}

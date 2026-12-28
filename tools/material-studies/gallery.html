@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Material studies · Gamewright</title><link rel="icon" href="mark.svg">
+<style>
+@font-face{font-family:Inter;src:url(Inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{color-scheme:dark;background:#0a0f16;color:#f5f8ff;font:100%/1.5 Inter,system-ui,sans-serif;--dim:#a8b7ca;--mint:#6ff1d3;--line:#2b3646;--panel:#131c28}
+*{box-sizing:border-box}body,h1,h2,p{margin:0}
+main,header,footer{width:min(92%,1360px);margin:auto}button,a,select{font:inherit;color:inherit}
+button,a.action{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;min-height:42px;padding:9px 16px;border-radius:8px;background:transparent;border:1px solid var(--line);color:#eaf2ff;font-weight:550;font-size:.9rem;cursor:pointer;text-decoration:none}
+button:hover,a.action:hover,button[aria-pressed=true]{border-color:#62cfbd;color:var(--mint);background:#123032}
+button.primary,a.primary{background:var(--mint);border-color:var(--mint);color:#041d22}
+.primary:hover,a.primary:hover{color:#041d22;background:#abffed}
+:focus-visible{outline:2px solid var(--mint);outline-offset:2px}
+header,footer,.head,.row,.brand,.toolbar,.byline,.nav,.choice,.bar{display:flex;align-items:center;gap:12px}
+header,.head,.toolbar,.bar,footer{justify-content:space-between}
+header{padding:19px 0;border-bottom:1px solid var(--line)}
+.brand{font-weight:740;font-size:1.4rem;letter-spacing:-.055em}
+.brand img{width:30px}
+.brand span{margin-left:6px;padding-left:18px;border-left:1px solid #485362;color:#becbd9;font-size:1rem;font-weight:490;letter-spacing:-.02em}
+svg{width:19px;height:19px}
+small,button span{font-size:.8rem;color:var(--dim)}
+.hero{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);align-items:center;gap:clamp(36px,6vw,96px);padding:36px 0 40px}
+.visual{position:relative;border-radius:18px;overflow:hidden;isolation:isolate;background:#1c2738;aspect-ratio:1.17;box-shadow:0 15px 52px #0002}
+.visual img,canvas{display:block;width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+canvas{z-index:1;object-fit:contain;background:#0d151e}
+.bar{position:absolute;left:0;bottom:0;right:0;z-index:2;padding:18px;gap:8px}
+.bar button{background:#08111eca;backdrop-filter:blur(16px);border-color:#ffffff42}
+.bar button:hover{border-color:var(--mint)}
+#big{padding:9px;width:42px}
+#big:after{content:"";display:block;width:16px;height:16px;background:linear-gradient(currentColor,currentColor) center/100% 2px no-repeat,linear-gradient(currentColor,currentColor) center/2px 100% no-repeat;border:1px solid transparent}
+.caption,.legend{font-size:.78rem;text-transform:uppercase;letter-spacing:.13em;font-weight:650;color:var(--mint)}
+.byline{gap:16px;font-size:.87rem;color:var(--dim)}
+.byline .count{font-variant-numeric:tabular-nums;color:var(--mint)}
+.byline b{height:1px;background:#44596d;width:46px}
+h1,h2{font-weight:630;line-height:1.06;letter-spacing:-.052em}
+h1{font-size:clamp(2.5rem,4.8vw,4.9rem);margin:14px 0 16px;overflow-wrap:anywhere}
+h2{font-size:clamp(1.6rem,2.3vw,2.2rem)}
+#description,.notes{color:#b9c8da;line-height:1.64;text-wrap:pretty}
+#description{font-size:clamp(1rem,1.22vw,1.13rem);max-width:47ch}
+.choice,.row,.nav,.toolbar{flex-wrap:wrap}
+.legend{color:#9eacc1;margin-bottom:10px;font-size:.75rem}
+.options{margin:24px 0}
+.choice{gap:7px}
+.choice button,.nav button{font-size:.88rem;padding:7px 12px;min-height:37px}
+.choice button[aria-pressed=true]{background:#263743;color:#fff;border-color:#69878e}
+.actions{padding-top:20px;border-top:1px solid var(--line)}
+#controls{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px;margin:0 0 20px}
+#controls label{display:flex;align-items:center;justify-content:space-between;gap:14px;font-size:.91rem}
+#controls label+label{margin-top:14px}
+input{accent-color:var(--mint);flex:1;min-width:36px;cursor:pointer}
+select{margin-left:auto;appearance:none;background:#222f40 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3 6L8 11L13 6' fill='none' stroke='white' stroke-width='1.4'/%3E%3C/svg%3E") right 10px center/14px no-repeat;padding:6px 34px 6px 10px;border:1px solid #43526a;border-radius:6px}
+output{font-variant-numeric:tabular-nums;color:var(--mint);min-width:42px;text-align:right}
+#message{color:#f1c989;margin-top:12px;font-size:.9rem}
+#message:empty{display:none}
+.library{border-top:1px solid var(--line);padding-top:28px}
+.toolbar{margin-bottom:24px;gap:20px}
+.toolbar small{display:block;margin-top:7px;font-size:.93rem}
+.nav{gap:6px}
+.nav button:not([aria-pressed=true]){border-color:transparent;color:var(--dim)}
+.nav button:hover{color:white}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:26px 18px}
+.grid button{display:block;text-align:left;border:none;padding:0;background:none;font-size:1.04rem;letter-spacing:-.015em;min-width:0}
+.grid img{display:block;width:100%;aspect-ratio:1.18;object-fit:cover;border-radius:12px;margin-bottom:12px;transition:filter .2s ease}
+.grid button:hover img{filter:brightness(1.16)}
+.grid [aria-pressed=true] img{outline:2px solid var(--mint);outline-offset:3px}
+.grid button span{float:right;font-size:.855rem;font-weight:450;letter-spacing:0}
+footer{margin-top:44px;border-top:1px solid var(--line);padding:24px 0 42px}
+.notes{font-size:.88rem;max-width:94ch}
+footer a{color:var(--mint);white-space:nowrap;font-size:.88rem}
+dialog{background:#111a26;border:1px solid #36445a;width:min(1000px,96vw);max-height:92dvh;border-radius:16px;padding:0;box-shadow:0 20px 90px #01050a80;color:inherit}
+dialog::backdrop{background:#05090fd9;backdrop-filter:blur(5px)}
+body:has(dialog[open]){overflow:hidden}
+.head{padding:15px 24px;background:#111a26;position:sticky;top:0;z-index:3;border-bottom:1px solid var(--line)}
+.head h2{font-size:1.38rem;letter-spacing:-.03em}
+#close{border:none;font-size:1.5rem;line-height:1;padding:7px 10px}
+#detail img,video{max-height:76dvh;display:block;width:100%;object-fit:contain;background:#080e16}
+#detail .nav{padding:18px 22px}
+pre{overflow:auto;margin:0;background:#0b111b;color:#d9e7ee;max-height:56vh;padding:20px 24px;font: .9rem/1.62 monospace}
+#tree{padding:6px 26px 28px;max-height:58dvh;overflow:auto}
+details{margin-bottom:6px}
+details details{margin:9px 0 9px 19px;padding-left:18px;border-left:1px solid #40536a}
+summary{cursor:pointer;color:var(--mint);font-weight:540;background:#182637;padding:11px 13px;border-radius:6px;min-width:fit-content}
+summary small{margin-left:10px;font-size:.85rem;font-weight:430;color:#bbcce1}
+.port{padding:6px 16px;font-size:.91rem;color:var(--dim);overflow-wrap:anywhere}
+.port b{color:#eee;font-weight:510;margin-left:14px}
+.stats{padding:14px 25px;border-top:1px solid var(--line);color:#b9c6d9;font-size:.88rem}
+[hidden]{display:none!important}
+@media(max-width:1020px){
+ .hero{gap:28px;grid-template-columns:1fr 1fr}
+ .visual{aspect-ratio:1}
+ .grid{grid-template-columns:repeat(3,1fr)}
+ .hero button{font-size:.85rem;padding-inline:11px}
+ .hero .row{gap:8px}
+}
+@media(max-width:790px){
+ header .brand span{display:none}
+ .hero{grid-template-columns:1fr;padding:22px 0 30px;gap:20px}
+ .visual{aspect-ratio:1.2}
+ .grid{grid-template-columns:repeat(2,1fr);gap:22px 14px}
+ .bar{padding:12px}
+ .options{margin:18px 0}
+ .toolbar{gap:12px}
+ .grid button span{display:block;float:none}
+ h1{margin:8px 0 11px}
+ .head{padding:10px 16px}
+ footer{align-items:start;flex-direction:column}
+}
+@media(max-width:550px){
+ .brand{font-size:1.12rem;gap:6px}
+ .brand img{width:22px}
+ header{gap:4px;padding-block:14px}
+ header .row{gap:6px}
+ header button,header a.action{font-size:.84rem;padding:7px 10px;min-height:38px}
+ header .optional{display:none}
+ .nav button{padding:6px 9px}
+ .nav{gap:0}
+ .visual{aspect-ratio:1.05}
+ #tree{padding:6px 12px}
+ details details{margin-left:6px;padding-left:7px}
+ summary small{display:block}
+}
+@media(max-width:375px){header svg{display:none}.brand{font-size:1rem}.grid button{font-size:.94rem}}
+</style>
+</head>
+<body>
+<header>
+<div class="brand"><img src="mark.svg" alt="">gamewright <span>Material studies</span></div>
+<div class="row">
+<button id="movie"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3L21 12L6 21Z" fill="currentColor"/></svg>Reel <span class="optional">0:18</span></button>
+<a href="Gamewright-MaterialX.zip" class="action primary" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>Get all 50</a>
+</div>
+</header>
+<main>
+<section class="hero" aria-label="Selected material">
+<div class="visual"><img id="still" alt=""><canvas id="live" width="880" height="760" hidden></canvas>
+<div class="bar"><button id="preview">Live preview</button><button id="big" aria-label="Enlarge still image" title="Enlarge still image"></button></div>
+</div>
+<div>
+<div class="byline"><span class="caption" id="seq"></span><b></b><span id="category"></span></div>
+<h1 id="title"></h1>
+<p id="description"></p>
+<div class="options"><div class="legend">Finish</div><div id="choices" class="choice"></div></div>
+<div id="controls" hidden>
+<label>Shape <select id="shape"></select></label>
+<label>Turn <input type="range" id="turn" min="0" max="360"></label>
+<label id="valueRow"><span id="label"></span><input id="value" type="range" step=".01"><output></output></label>
+</div>
+<div class="row actions"><button class="primary" id="inspect">View graph</button><button id="save">Save .mtlx</button><small id="count"></small></div>
+<p id="message" role="status"></p>
+</div>
+</section>
+<section class="library">
+<div class="toolbar"><div><h2>Material library</h2><small>16 graphs &nbsp;·&nbsp; 50 finishes &nbsp;·&nbsp; MaterialX 1.39</small></div><div class="nav" id="filters"></div></div>
+<div class="grid"></div>
+</section>
+</main>
+<footer><p class="notes">Rendered by Gamewright. Live previews use WebGPU. All 50 documents passed validation with MaterialX 1.39.6. Procedural noise, lighting and the OpenPBR approximation can look different in other renderers.</p><a href="https://materialx.org/Specification.html">MaterialX specification</a></footer>
+<dialog aria-labelledby="heading"><div class="head"><h2 id="heading"></h2><button id="close" aria-label="Close">×</button></div><div id="detail"></div></dialog>
+<script>
+const catalog=@@CAT@@,studio=@@STUDIO@@;
+const $=s=>document.querySelector(s),modal=$('dialog'),canvas=$('#live');
+let index=0,variant=0,chosen='All',device,gpu,session=0,playing=false;
+const shapes=['Sphere','Ring','Vase','Block','Knot','Flat','Fluted'];
+const finishes=i=>{
+ const [[id,name],report,source,xml,more]=catalog[i];
+ return [[id,'Original',xml,source,report],...more];
+};
+const current=()=>finishes(index)[variant];
+function edited(){
+ const [id,name,xml,src,report]=current();
+ if(!playing||!report.parameters.length)return current();
+ const [key,base]=report.parameters[0],value=Number($('#value').value);
+ if(value===base)return current();
+ const doc=new DOMParser().parseFromString(xml,'application/xml');
+ doc.querySelector('constant[name="'+key+'"] input[name="value"]').setAttribute('value',String(value));
+ return [id,name,new XMLSerializer().serializeToString(doc),src,{...report,parameters:[[key,value]]}];
+}
+const button=(label,active,click)=>{
+ const el=document.createElement('button');
+ el.setAttribute('aria-pressed',active);el.textContent=label;el.onclick=click;
+ return el;
+};
+function updateGrid(){
+ const grid=$('.grid'),filters=$('#filters');
+ grid.replaceChildren();filters.replaceChildren();
+ for(const key of ['All',...new Set(catalog.map(x=>x[0][2]))]){
+   filters.append(button(key,chosen===key,()=>{chosen=key;updateGrid();}));
+ }
+ catalog.forEach(([[slug,name,cat]],i)=>{
+   if(chosen!=='All'&&chosen!==cat)return;
+   const btn=button(name,i===index,()=>{display(i,0);scrollTo(0,0);});
+   const img=new Image();img.alt='';img.loading='lazy';img.src=slug+'.jpg';
+   const sub=document.createElement('span');sub.textContent=finishes(i).length+' finishes';
+   btn.prepend(img);btn.append(sub);grid.append(btn);
+ });
+}
+function display(i,j){
+ const active=playing;
+ stop();index=i;variant=j;
+ const [[slug,name,category,shape,angle,description,control]]=catalog[i];
+ const [id,finish,,,report]=current();
+ history.replaceState(null,'','#'+id);
+ $('#seq').textContent='Study '+String(i+1).padStart(2,'0')+' / 16';
+ $('#category').textContent=category;
+ $('#title').textContent=name;
+ $('#description').textContent=description;
+ $('#count').textContent=report.nodes+' nodes';
+ $('#still').src=id+'.jpg';$('#still').alt=name+', '+finish;
+ $('#choices').replaceChildren(...finishes(i).map(([,label],n)=>button(label,n===j,()=>display(i,n))));
+ $('#turn').value=angle;$('#shape').value=shapes.indexOf(shape[0].toUpperCase()+shape.slice(1));
+ $('#message').textContent='';
+ $('#valueRow').hidden=!control;
+ if(control){
+   $('#label').textContent=control[0];
+   Object.assign($('#value'),{min:control[1],max:control[2],value:report.parameters[0][1]});
+   $('output').textContent=Number($('#value').value).toFixed(2);
+ }
+ updateGrid();
+ if(active)start();
+}
+function stop(){
+ session++;playing=false;canvas.hidden=true;$('#controls').hidden=true;
+ $('#preview').textContent='Live preview';
+}
+function show(title,content){
+ $('#heading').textContent=title;$('#detail').replaceChildren(content);modal.showModal();modal.scrollTop=0;
+}
+$('#big').onclick=()=>{const img=$('#still').cloneNode();img.removeAttribute('id');show($('#title').textContent,img);};
+$('#movie').onclick=()=>{
+ const video=document.createElement('video');video.controls=true;video.playsInline=true;video.src='studies.mp4';
+ show('Material studies · 18 seconds',video);video.play().catch(()=>{});
+};
+$('#close').onclick=()=>modal.close();
+modal.onclick=e=>{if(e.target===modal)modal.close();};
+modal.onclose=()=>{$('video')?.pause();$('#detail').replaceChildren();};
+$('#save').onclick=()=>{
+ const [id,,xml]=edited(),el=document.createElement('a');
+ const url=URL.createObjectURL(new Blob([xml],{type:'application/xml'}));
+ el.href=url;el.download=id+'.mtlx';el.click();setTimeout(()=>URL.revokeObjectURL(url),2000);
+};
+function inspect(){
+ const [,name,xml,src,report]=edited();
+ const mat=new DOMParser().parseFromString(xml,'application/xml');
+ const nodes=new Map([...mat.documentElement.children].map(el=>[el.getAttribute('name'),el]));
+ const panel=document.createElement('div');
+ panel.innerHTML='<div class="nav"></div><div class="content"></div><div class="stats"></div>';
+ panel.querySelector('.stats').textContent=report.nodes+' nodes  ·  '+report.noise_evaluations+' noise evaluations  ·  '+report.texture_reads+' image reads  ·  '+(report.parameters.length?report.parameters[0][0]+' = '+report.parameters[0][1]:'Fixed inputs');
+ function branch(node,port,depth){
+   const el=nodes.get(node),d=document.createElement('details'),summary=document.createElement('summary'),label=document.createElement('small');
+   d.open=depth<3;
+   summary.textContent=(port?port+'  /  ':'')+node;
+   label.textContent=el.tagName+' · '+el.getAttribute('type');summary.append(label);d.append(summary);
+   for(const input of el.children){
+     const name=input.getAttribute('name'),link=input.getAttribute('nodename');
+     if(link)d.append(branch(link,name,depth+1));
+     else{
+       const div=document.createElement('div'),value=document.createElement('b');div.className='port';div.textContent=name;
+       value.textContent=input.getAttribute('value');div.append(value);d.append(div);
+     }
+   }
+   return d;
+ }
+ function tab(active){
+   const tabs=panel.querySelector('.nav');
+   const page=document.createElement(active==='Connections'?'div':'pre');
+   if(active==='Connections'){page.id='tree';page.append(branch(report.output,'',0));}
+   else page.textContent=active==='MaterialX'?xml:src;
+   tabs.replaceChildren(...['Connections','MaterialX','WGSL'].map(t=>button(t,t===active,()=>tab(t))));
+   panel.querySelector('.content').replaceChildren(page);
+ }
+ tab('Connections');
+ show($('#title').textContent+' · '+name,panel);
+}
+$('#inspect').onclick=inspect;
+for(const [n,label] of shapes.entries())$('#shape').add(new Option(label,n));
+$('#value').oninput=()=>$('output').textContent=Number($('#value').value).toFixed(2);
+async function start(){
+ const token=++session;playing=true;
+ $('#message').textContent='';$('#preview').textContent='Loading…';
+ try{
+  if(!device){
+    const adapter=await navigator.gpu?.requestAdapter();
+    if(!adapter)throw new Error('No WebGPU adapter');
+    device=await adapter.requestDevice();
+    device.lost.then(()=>{device=null;stop();$('#message').textContent='The graphics device disconnected. The stills and reel are available.';});
+  }
+  if(session!==token)return;
+  gpu=canvas.getContext('webgpu');
+  const format=navigator.gpu.getPreferredCanvasFormat();
+  gpu.configure({device,format,alphaMode:'opaque'});
+  // Browser canvas targets are unorm. Match the native sRGB attachment.
+  const code=current()[3]+'\n'+studio.replace('@fragment fn fs(@builtin(position)pixel:vec4f)->@location(0) vec4f','fn shade(pixel:vec4f)->vec4f')+
+    '\n@fragment fn show(@builtin(position) pixel:vec4f)->@location(0) vec4f { let c=saturate(shade(pixel).rgb);return vec4f(select(1.055*pow(c,vec3f(1./2.4))-.055,12.92*c,c<=vec3f(.0031308)),1.); }';
+  const module=device.createShaderModule({code});
+  const pipe=await device.createRenderPipelineAsync({layout:'auto',vertex:{module,entryPoint:'vs'},fragment:{module,entryPoint:'show',targets:[{format}]}});
+  if(session!==token)return;
+  const buf=device.createBuffer({size:48,usage:GPUBufferUsage.COPY_DST|GPUBufferUsage.UNIFORM});
+  const bind=device.createBindGroup({layout:pipe.getBindGroupLayout(0),entries:[{binding:0,resource:{buffer:buf}}]});
+  canvas.hidden=false;$('#controls').hidden=false;$('#preview').textContent='Back to still';
+  const started=performance.now(),dynamic=current()[4].animated;
+  let last=-1000,prev='';
+  function draw(now){
+    if(session!==token){buf.destroy();return;}
+    const angle=Number($('#turn').value),shape=Number($('#shape').value),v=Number($('#value').value);
+    const state=[angle,shape,v].join();
+    if(!modal.open&&!document.hidden&&(state!==prev||(dynamic&&now-last>38))){
+      prev=state;last=now;
+      device.queue.writeBuffer(buf,0,new Float32Array([canvas.width,canvas.height,(now-started)/1000,angle*Math.PI/180,v,0,0,0,shape,1,0,0]));
+      const enc=device.createCommandEncoder();
+      const pass=enc.beginRenderPass({colorAttachments:[{view:gpu.getCurrentTexture().createView(),loadOp:'clear',clearValue:[0,0,0,1],storeOp:'store'}]});
+      pass.setPipeline(pipe);pass.setBindGroup(0,bind);pass.draw(3);pass.end();device.queue.submit([enc.finish()]);
+      // Back-pressure keeps animated materials responsive on software adapters.
+      device.queue.onSubmittedWorkDone().then(()=>requestAnimationFrame(draw),()=>buf.destroy());
+      return;
+    }
+    requestAnimationFrame(draw);
+  }
+  draw(started);
+ }catch(e){
+   if(session!==token)return;
+   stop();$('#message').textContent='Live preview needs compatible WebGPU support. The rendered finishes, graphs and reel still work.';
+   console.info(e.message);
+ }
+}
+$('#preview').onclick=()=>playing?stop():start();
+let initial=[0,0];
+catalog.forEach((_,i)=>finishes(i).forEach(([id],j)=>{if('#'+id===location.hash)initial=[i,j];}));
+display(...initial);
+</script>
+</body></html>

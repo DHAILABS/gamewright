@@ -1,0 +1,56 @@
+{
+  "name": "toy_robot",
+  "kind": "asset",
+  "description": "A plastic toy robot: glossy and matte plastic shells, rubber feet, chrome joints and a translucent visor lit from inside, a painted chest stripe and paint worn off the edges. Shows named bases, one parametric base (mw.base) and layers with masks (stripes, edges times noise). Builds in every style.",
+  "tags": [
+    "toy",
+    "robot",
+    "plastic",
+    "chrome",
+    "rubber",
+    "layers",
+    "mask",
+    "stripe",
+    "painted-stripe",
+    "worn-paint",
+    "parametric-base",
+    "visor",
+    "glow",
+    "materials"
+  ],
+  "size_m": {
+    "width": 0.222,
+    "height": 0.358,
+    "depth": 0.11
+  },
+  "triangles": 2260,
+  "parts": [
+    "foot_left",
+    "foot_right",
+    "leg_left",
+    "leg_right",
+    "hips",
+    "torso",
+    "neck",
+    "head",
+    "visor",
+    "shoulder_left",
+    "arm_left",
+    "hand_left",
+    "shoulder_right",
+    "arm_right",
+    "hand_right"
+  ],
+  "joints": [],
+  "sockets": [],
+  "palette": [
+    "#26282b",
+    "#7d838c",
+    "#d2d5d8",
+    "#c8352c",
+    "#ece4d4",
+    "#5ad2ff"
+  ],
+  "added": "2026-12-06",
+  "source": "Slice 32 example (examples/toy_robot.py), added in slice 32b"
+}

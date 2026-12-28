@@ -1,0 +1,299 @@
+{
+  "ok": true,
+  "clean": true,
+  "asset": "milk_churn",
+  "seed": 0,
+  "triangles": 7088,
+  "budget": 16000,
+  "size_m": {
+    "width": 0.4246,
+    "height": 0.686,
+    "depth": 0.3296
+  },
+  "bounds_m": {
+    "min": [
+      -0.2123,
+      0.0,
+      -0.1648
+    ],
+    "max": [
+      0.2123,
+      0.686,
+      0.1648
+    ]
+  },
+  "parts": [
+    {
+      "name": "body",
+      "path": "milk_churn/body",
+      "triangles": 2600,
+      "color": {
+        "name": "tin",
+        "hex": "#b9bdc0"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.161,
+          0.0,
+          -0.161
+        ],
+        "max": [
+          0.161,
+          0.616,
+          0.161
+        ]
+      },
+      "uv_charts": 5,
+      "uv_stretch": 1.4288
+    },
+    {
+      "name": "strap_1",
+      "path": "milk_churn/strap_1",
+      "triangles": 868,
+      "color": {
+        "name": "leather",
+        "hex": "#6b4226"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.1648,
+          0.0826,
+          -0.1648
+        ],
+        "max": [
+          0.1648,
+          0.117,
+          0.1647
+        ]
+      },
+      "uv_charts": 11,
+      "uv_stretch": 1.144
+    },
+    {
+      "name": "buckle_1",
+      "path": "milk_churn/buckle_1",
+      "triangles": 44,
+      "color": {
+        "name": "brass",
+        "hex": "#b08a45"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.1711,
+          0.0788,
+          -0.0151
+        ],
+        "max": [
+          -0.1644,
+          0.1208,
+          0.015
+        ]
+      },
+      "uv_charts": 6,
+      "uv_stretch": 1.0003
+    },
+    {
+      "name": "strap_2",
+      "path": "milk_churn/strap_2",
+      "triangles": 960,
+      "color": {
+        "name": "leather",
+        "hex": "#6b4226"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.1648,
+          0.3421,
+          -0.1648
+        ],
+        "max": [
+          0.1648,
+          0.3783,
+          0.1648
+        ]
+      },
+      "uv_charts": 11,
+      "uv_stretch": 1.1077
+    },
+    {
+      "name": "buckle_2",
+      "path": "milk_churn/buckle_2",
+      "triangles": 44,
+      "color": {
+        "name": "brass",
+        "hex": "#b08a45"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.1711,
+          0.3392,
+          -0.015
+        ],
+        "max": [
+          -0.1644,
+          0.3813,
+          0.0151
+        ]
+      },
+      "uv_charts": 6,
+      "uv_stretch": 1.0004
+    },
+    {
+      "name": "lid",
+      "path": "milk_churn/lid",
+      "triangles": 574,
+      "color": {
+        "name": "tin_dark",
+        "hex": "#8d9296"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.117,
+          0.616,
+          -0.117
+        ],
+        "max": [
+          0.117,
+          0.665,
+          0.117
+        ]
+      },
+      "uv_charts": 4,
+      "uv_stretch": 1.2313
+    },
+    {
+      "name": "lid_knob",
+      "path": "milk_churn/lid_knob",
+      "triangles": 142,
+      "color": {
+        "name": "tin_dark",
+        "hex": "#8d9296"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.016,
+          0.664,
+          -0.016
+        ],
+        "max": [
+          0.016,
+          0.686,
+          0.016
+        ]
+      },
+      "uv_charts": 27,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "handle_left",
+      "path": "milk_churn/handle_left",
+      "triangles": 1092,
+      "color": {
+        "name": "tin",
+        "hex": "#b9bdc0"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.1164,
+          0.4075,
+          -0.0354
+        ],
+        "max": [
+          0.2123,
+          0.5292,
+          0.007
+        ]
+      },
+      "uv_charts": 3,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "handle_right",
+      "path": "milk_churn/handle_right",
+      "triangles": 764,
+      "color": {
+        "name": "tin",
+        "hex": "#b9bdc0"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.2123,
+          0.4075,
+          -0.0075
+        ],
+        "max": [
+          -0.1164,
+          0.5292,
+          0.0075
+        ]
+      },
+      "uv_charts": 3,
+      "uv_stretch": 1.0
+    }
+  ],
+  "joints": [],
+  "sockets": [],
+  "textures": [],
+  "texture_bytes": 1175555,
+  "clips": [],
+  "library": [],
+  "errors": [],
+  "warnings": [],
+  "files": {
+    "report": "report.json",
+    "sheet": "sheet.png"
+  },
+  "timings_ms": {
+    "script": 260.2473,
+    "mesh": 20.3829,
+    "bake": 537.4833,
+    "bake_stages": {
+      "atlas": 14.4582,
+      "bvh": 1.5603,
+      "edges": 15.8544,
+      "raster": 26.0706,
+      "masks": 229.1762,
+      "compose": 176.6778,
+      "dilate": 32.5045,
+      "encode": 35.133
+    },
+    "render": 670.1823,
+    "render_tiles": {
+      "view": 660.4282,
+      "front left": 378.6073,
+      "front": 321.9779,
+      "left": 316.3459,
+      "back right": 315.7984,
+      "top": 287.904,
+      "parts": 15.2259,
+      "maps": 0.5747,
+      "pbr: front left": 16.5474
+    },
+    "encode": 5.7231,
+    "export": 9.7502,
+    "total": 1505.3009
+  },
+  "style": "realistic",
+  "atlas": {
+    "size": 1024,
+    "charts": 76,
+    "shared_groups": 0,
+    "packing_efficiency": 0.7941,
+    "texel_density_ppm": 752.34,
+    "gutter_px": 6,
+    "base_color_bytes": 94882,
+    "orm_bytes": 263433,
+    "normal_bytes": 817240,
+    "total_bytes": 1175555
+  },
+  "engine": "2026.12.06.3"
+}

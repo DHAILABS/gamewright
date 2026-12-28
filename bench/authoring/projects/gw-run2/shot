@@ -1,0 +1,3 @@
+#!/bin/sh
+# ./shot SCRIPT.json OUT.png [LEVEL.json]: play a script with no window and write a picture at 2 pixels per unit.
+exec "$(dirname "$0")/run" shot "$@"

@@ -1,0 +1,31 @@
+{
+  "name": "canvas_cloth",
+  "file": "canvas_cloth.jpg",
+  "use": "tile",
+  "size_m": 0.5,
+  "width": 1024,
+  "height": 1024,
+  "has_alpha": false,
+  "bytes": 280231,
+  "source": "generate_image: natural unbleached coarse woven linen sailcloth, orthographic top-down, flat even diffuse lighting, seamless",
+  "sha256": "55b3abaadb3d56ebdc4567547f3d995d25e3d599072040c5f9dec84145af2e35",
+  "analysis": {
+    "seam_strength": 0.0709,
+    "seam_h": 0.0227,
+    "seam_v": 0.0709,
+    "baked_light": 0.0126,
+    "delight_removed": 0.0,
+    "baked_light_after": 0.0138,
+    "busyness": 1.0,
+    "average_color": "#cbb391",
+    "main_colors": [
+      "#c9b18e",
+      "#e3cba9",
+      "#ab936f",
+      "#806845"
+    ]
+  },
+  "warnings": [
+    "high visual busyness (1.00); toon style will fall back to average colour"
+  ]
+}

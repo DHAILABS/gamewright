@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "bodies": [
+    {"id":"floor","shape":{"type":"box","size":[10,0.2,10]},"position":[0,-0.1,0]},
+    {"id":"landing","sensor":true,"shape":{"type":"box","size":[3,0.2,3]},"position":[0,1.6,0]},
+    {"id":"crate","mode":"dynamic","shape":{"type":"box","size":[1,1,1]},"position":[0,3,0],"yaw_deg":27},
+    {"id":"post","shape":{"type":"box","size":[0.2,0.2,0.2]},"position":[-4,2,0],"layers":{"member":4,"mask":2}},
+    {"id":"leaf","mode":"dynamic","shape":{"type":"box","size":[2,0.1,1]},"position":[-3,2,0],"layers":{"member":2,"mask":4}},
+    {"id":"ball","mode":"dynamic","continuous":true,"shape":{"type":"sphere","radius":0.15},"position":[2,2,0],"velocity":[0,-240,0]}
+  ],
+  "hinges":[{"id":"gate","bodies":["post","leaf"],"anchors":[[0,0,0],[-1,0,0]],"axis":[0,0,1],"limits_deg":[-30,30]}],
+  "inputs":[
+    {"tick":301,"action":{"op":"impulse","id":"crate","impulse":[0,6,0]}},
+    {"tick":301,"action":{"op":"release_hinge","id":"gate"}},
+    {"tick":334,"action":{"op":"remove","id":"landing"}}
+  ],
+  "checkpoints":[0,1,30,90,300,335],
+  "probes":[
+    {"start":[0,5,0],"delta":[0,-6,0],"radius":0.1},
+    {"start":[-3,5,0],"delta":[0,-6,0],"radius":0.1,"layers":{"member":4,"mask":2}},
+    {"start":[-3,5,0],"delta":[0,-6,0],"radius":0.1,"layers":{"member":1,"mask":2}}
+  ]
+}

@@ -1,0 +1,1 @@
+{"inputs": [{"from": 1, "to": 30, "keys": ["right"]}, {"from": 11, "to": 20, "keys": ["left"]}, {"from": 15, "to": 40, "keys": ["down"]}, {"from": 500, "to": 600, "keys": ["up"]}], "observe": [0, 1, 10, 11, 20, 21, 33, 40, 41, 97]}

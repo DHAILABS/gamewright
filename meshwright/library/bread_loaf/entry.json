@@ -1,0 +1,36 @@
+{
+  "name": "bread_loaf",
+  "kind": "asset",
+  "description": "Crusty artisan sourdough bread loaf with blended dome, flat hearth base, baker's scores with a raised ear and paler crumb inside, and a fine flour dusting thickest on top.",
+  "tags": [
+    "bread",
+    "loaf",
+    "sourdough",
+    "food",
+    "bakery",
+    "organic",
+    "blob",
+    "remesh",
+    "scored",
+    "flour",
+    "dust"
+  ],
+  "size_m": {
+    "width": 0.3263,
+    "height": 0.1621,
+    "depth": 0.1882
+  },
+  "triangles": 1870,
+  "parts": [
+    "bread_loaf",
+    "loaf_crumb"
+  ],
+  "joints": [],
+  "sockets": [],
+  "palette": [
+    "#9c5926",
+    "#d3b588"
+  ],
+  "added": "2026-12-05",
+  "source": "Slice 20 organic example"
+}

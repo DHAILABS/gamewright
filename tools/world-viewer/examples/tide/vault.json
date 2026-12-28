@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "unit": 0.25,
+  "palette": {
+    "stone": [0.17, 0.207, 0.258],
+    "cornice": [0.28, 0.33, 0.36],
+    "lapis": [0.034, 0.077, 0.112],
+    "slate": [0.055, 0.099, 0.135],
+    "brass": [0.65, 0.316, 0.087],
+    "edge": [0.044, 0.058, 0.088]
+  },
+  "parts": {
+    "black": [{"op":"add","min":[0,-1,0],"max":[8,0,8],"paint":"lapis"}],
+    "white": [{"op":"add","min":[0,-1,0],"max":[8,0,8],"paint":"slate"}],
+    "opening": [
+      {"op":"cut","min":[-7,0,-3],"max":[7,15,3]},
+      {"op":"cut","min":[-6,15,-3],"max":[6,17,3]},
+      {"op":"cut","min":[-4,17,-3],"max":[4,18,3]},
+      {"op":"cut","min":[-2,18,-3],"max":[2,19,3]},
+      {"op":"mark","kind":"arch","at":[0,0,0]}
+    ],
+    "portal": [
+      {"op":"add","min":[-24,0,-2],"max":[24,25,2],"paint":"stone"},
+      {"op":"add","min":[-24,19,-2],"max":[24,20,2],"paint":"brass"},
+      {"op":"add","min":[-24,20,-3],"max":[24,21,3],"paint":"cornice"},
+      {"op":"place","part":"opening","at":[0,0,0]},
+      {"op":"mark","kind":"sconce","at":[-10,9,3]},
+      {"op":"mark","kind":"sconce","at":[10,9,3]}
+    ],
+    "pier": [
+      {"op":"add","min":[-2,0,-2],"max":[2,24,2],"paint":"edge"},
+      {"op":"add","min":[-3,0,-3],"max":[3,2,3],"paint":"stone"},
+      {"op":"add","min":[-3,2,-3],"max":[3,3,3],"paint":"brass"},
+      {"op":"add","min":[-3,18,-3],"max":[3,20,3],"paint":"cornice"},
+      {"op":"add","min":[-3,20,-3],"max":[3,21,3],"paint":"brass"},
+      {"op":"mark","kind":"flute","at":[0,0,0]}
+    ],
+    "window": [
+      {"op":"cut","min":[-5,4,-4],"max":[5,16,4]},
+      {"op":"cut","min":[-3,16,-4],"max":[3,18,4]},
+      {"op":"add","min":[-1,4,-1],"max":[1,18,1],"paint":"brass"},
+      {"op":"add","min":[-6,3,-3],"max":[6,4,3],"paint":"cornice"},
+      {"op":"mark","kind":"window","at":[0,0,0]}
+    ],
+    "relic": [
+      {"op":"mark","kind":"wheel","at":[0,6,0]},
+      {"op":"mark","kind":"inlay","at":[0,0,0]}
+    ]
+  },
+  "steps": [
+    {"op":"grid","at":[-24,0,-56],"pitch":[8,8],
+     "rows":["ababab","bababa","ababab","bababa","ababab","bababa","ababab","bababa","ababab","bababa","ababab","bababa","ababab","bababa"],
+     "legend":{"a":{"part":"black"},"b":{"part":"white"}}},
+    {"op":"add","min":[-26,0,-58],"max":[26,25,58],"paint":"stone"},
+    {"op":"cut","min":[-23,0,-55],"max":[23,26,55]},
+    {"op":"grid","at":[-24,0,-48],"pitch":[48,16],
+      "rows":["LR","LR","LR","LR","LR","LR","LR"],
+      "legend":{"L":{"part":"window","turn":1},"R":{"part":"window","turn":3}}},
+    {"op":"grid","at":[0,0,-40],"pitch":[1,32],
+      "rows":["P","P","P"],"legend":{"P":{"part":"portal"}}},
+    {"op":"grid","at":[-17,0,-40],"pitch":[34,16],
+      "rows":["pp","pp","pp","pp","pp","pp","pp"],
+      "legend":{"p":{"part":"pier"}}},
+    {"op":"keep","min":[-26,-1,-58],"max":[26,24,58]},
+    {"op":"mark","kind":"spawn","at":[0,0,47]},
+    {"op":"place","part":"relic","at":[0,0,32]},
+    {"op":"mark","kind":"waypoint","at":[0,0,18]},
+    {"op":"place","part":"relic","at":[-8,0,0]},
+    {"op":"mark","kind":"waypoint","at":[0,0,-8]},
+    {"op":"place","part":"relic","at":[8,0,-28]},
+    {"op":"mark","kind":"gate","at":[0,0,-40]},
+    {"op":"mark","kind":"exit","at":[0,0,-46]}
+  ]
+}

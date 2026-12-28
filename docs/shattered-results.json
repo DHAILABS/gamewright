@@ -1,0 +1,514 @@
+{
+  "pre_camera": {
+    "frames": 108000,
+    "p50_ms": 8.904,
+    "p95_ms": 11.72,
+    "p99_ms": 13.217,
+    "p100_ms": 43.659,
+    "over_60hz": 217,
+    "over_30hz": 1,
+    "over_50ms": 0,
+    "mean_ms": 9.118
+  },
+  "concurrent": {
+    "adapter": "AMD Radeon Graphics (RADV REMBRANDT)",
+    "backend": "Vulkan",
+    "driver": "Mesa 26.0.8-1ubuntu0.3",
+    "cold_ms": 57.7,
+    "warm": {
+      "frames": 108000,
+      "p50_ms": 8.989,
+      "p95_ms": 12.214,
+      "p99_ms": 17.645,
+      "p100_ms": 59.787,
+      "over_60hz": 1378,
+      "over_30hz": 21,
+      "over_50ms": 1,
+      "mean_ms": 9.351
+    },
+    "worst_frame": 2192,
+    "streamed": {
+      "frames": 175,
+      "p50_ms": 9.996,
+      "p95_ms": 13.224,
+      "p99_ms": 18.52,
+      "p100_ms": 22.855,
+      "over_60hz": 6,
+      "over_30hz": 0,
+      "over_50ms": 0,
+      "mean_ms": 10.524
+    },
+    "peak": {
+      "cpu_payload": 4049776,
+      "gpu_payload": 3036900,
+      "triangles": 69772,
+      "instances": 570
+    },
+    "peak_rss_kib": 100768,
+    "terrain_changes": 176,
+    "metres": 5734.98,
+    "modes": {
+      "indoors": {
+        "frames": 4762,
+        "p50_ms": 10.614,
+        "p95_ms": 14.431,
+        "p99_ms": 21.536,
+        "p100_ms": 26.581,
+        "over_60hz": 145,
+        "over_30hz": 0,
+        "over_50ms": 0,
+        "mean_ms": 10.865
+      },
+      "mounted": {
+        "frames": 30786,
+        "p50_ms": 8.428,
+        "p95_ms": 10.178,
+        "p99_ms": 10.982,
+        "p100_ms": 30.816,
+        "over_60hz": 26,
+        "over_30hz": 0,
+        "over_50ms": 0,
+        "mean_ms": 8.622
+      },
+      "swimming": {
+        "frames": 3994,
+        "p50_ms": 10.899,
+        "p95_ms": 15.855,
+        "p99_ms": 24.516,
+        "p100_ms": 41.681,
+        "over_60hz": 189,
+        "over_30hz": 1,
+        "over_50ms": 0,
+        "mean_ms": 11.587
+      },
+      "climbing": {
+        "frames": 1816,
+        "p50_ms": 9.022,
+        "p95_ms": 9.765,
+        "p99_ms": 10.202,
+        "p100_ms": 11.392,
+        "over_60hz": 0,
+        "over_30hz": 0,
+        "over_50ms": 0,
+        "mean_ms": 8.898
+      },
+      "vault": {
+        "frames": 3178,
+        "p50_ms": 10.468,
+        "p95_ms": 16.37,
+        "p99_ms": 21.974,
+        "p100_ms": 26.581,
+        "over_60hz": 141,
+        "over_30hz": 0,
+        "over_50ms": 0,
+        "mean_ms": 10.789
+      }
+    }
+  },
+  "join": {
+    "window": {
+      "adapter": "llvmpipe (LLVM 21.1.8, 256 bits)",
+      "backend": "Vulkan",
+      "launch_ms": 9660.453091000001,
+      "presented": 3,
+      "sample": "The Shattered Kingdom"
+    },
+    "requests": 292,
+    "responses": 292,
+    "first_ms": 5.4,
+    "last_ms": 9614.4
+  },
+  "native_deltas": [
+    {
+      "target": "aarch64-apple-darwin",
+      "from_revision": "b335f81e3f71331c4679b9ad66b54ac03b000a6e",
+      "to_revision": "bedbea32f416d44682bca60965074455778d16ce",
+      "before_sha256": "8dc67c321d41c8368a83e5f40f9aff61e83ae48bf62069c7dfd8d859c3368122",
+      "after_sha256": "991f5ece9876f34ba5b0233264042d66a13015113e488748d2a60e6de5de7468",
+      "reused": 377,
+      "patch_bytes": 14266825,
+      "full_bytes": 16387912,
+      "reconstructed": true,
+      "wrong_host_rejected": true
+    },
+    {
+      "target": "x86_64-pc-windows-msvc",
+      "from_revision": "b335f81e3f71331c4679b9ad66b54ac03b000a6e",
+      "to_revision": "bedbea32f416d44682bca60965074455778d16ce",
+      "before_sha256": "487c29aeb1bace5f72a045af1f14aa53863163e3bcddaa1c5275ea1560301c42",
+      "after_sha256": "b306e3282a6812f3289c75a1f9e20c1ee502c8e59015739f396a8c336ee5be37",
+      "reused": 418,
+      "patch_bytes": 9986397,
+      "full_bytes": 11599432,
+      "reconstructed": true,
+      "wrong_host_rejected": true
+    }
+  ],
+  "sdk": {
+    "version": "0.1.0-alpha.3",
+    "schema": 1,
+    "private": true,
+    "revision": "bedbea32f416d44682bca60965074455778d16ce",
+    "targets": [
+      "x86_64-unknown-linux-gnu",
+      "x86_64-pc-windows-msvc",
+      "aarch64-apple-darwin"
+    ],
+    "missing_text": [
+      "block-0.1.6",
+      "dispatch-0.2.0",
+      "malloc_buf-0.0.6"
+    ],
+    "sha256": "4380ef5c63f675b8044786664806b7c882c20db70e366c46bbd1ee46b643adaa",
+    "files": 1000,
+    "indexed": 2021,
+    "archive": "gamewright-sdk-0.1.0-alpha.3.zip",
+    "bytes": 6171231
+  },
+  "sdk_update": {
+    "sha256_before": "2d53ccb13a74e58b03aec5e8b6a2a123acf34db674635a330ab2fb0896aa1ee2",
+    "sha256_after": "4380ef5c63f675b8044786664806b7c882c20db70e366c46bbd1ee46b643adaa",
+    "bytes": 538983,
+    "full_bytes": 6171231,
+    "reused": 911,
+    "changed": 89,
+    "rollback": true,
+    "archive": "sdk-alpha2-to-alpha3.zip",
+    "sha256": "36fba53886cac74c62b3ad3bc9e1ade291df4e0f0846226807a5846f42125e30"
+  },
+  "starters": {
+    "spark": {
+      "checkpoints": 5,
+      "sha256": "6fee79e1bb2c22c563794d21b85bec1b4c54dbde6be9be5c843a64de0822ba61"
+    },
+    "glade": {
+      "checkpoints": 8,
+      "sha256": "6058f9924f55a387c7d4e8add2146385bedb76c4d9fa47341b73ebc0c0baba64"
+    }
+  },
+  "native": [
+    {
+      "archive": "shattered-kingdom-0.1.0-alpha.3-x86_64-unknown-linux-gnu.zip",
+      "sha256": "d3ccfe9db7bea9b3a284604f346b9e67c0a26cf49a4a98a4e9702689a7b7256b",
+      "revision": "bedbea32f416d44682bca60965074455778d16ce",
+      "target": "x86_64-unknown-linux-gnu",
+      "ticks": 53991,
+      "network": {
+        "clients": 100,
+        "corrections": 102,
+        "dropped": 2262,
+        "duplicated": 1361,
+        "elapsed": 8.80447006225586,
+        "encrypted": true,
+        "late_joins": 25,
+        "linked": 2,
+        "near": 16,
+        "reordered": 1208,
+        "resumed": true,
+        "through": 210
+      },
+      "dependencies": 239,
+      "missing_text": [],
+      "update": {
+        "reused": 431,
+        "bytes": 13237,
+        "rollback": true
+      },
+      "graphics": {
+        "backend": "Vulkan",
+        "cold_ms": 55.837584,
+        "driver": "Mesa 26.0.8-1ubuntu0.3",
+        "fps": 1,
+        "frames": 31,
+        "gpu": "AMD Radeon Graphics (RADV REMBRANDT)",
+        "gpu_timing": true,
+        "max_ms": 473.842682,
+        "median_ms": 79.056942,
+        "p95_ms": 251.87796899999998,
+        "p99_ms": 473.842682,
+        "peak_rss_kib": 111828,
+        "quality": "Low",
+        "sample": "The Shattered Kingdom",
+        "start": 0
+      }
+    },
+    {
+      "archive": "shattered-kingdom-0.1.0-alpha.3-x86_64-pc-windows-msvc.zip",
+      "sha256": "b306e3282a6812f3289c75a1f9e20c1ee502c8e59015739f396a8c336ee5be37",
+      "revision": "bedbea32f416d44682bca60965074455778d16ce",
+      "target": "x86_64-pc-windows-msvc",
+      "ticks": 53991,
+      "network": {
+        "clients": 100,
+        "corrections": 102,
+        "dropped": 2262,
+        "duplicated": 1361,
+        "elapsed": 8.071529388427734,
+        "encrypted": true,
+        "late_joins": 25,
+        "linked": 2,
+        "near": 16,
+        "reordered": 1208,
+        "resumed": true,
+        "through": 210
+      },
+      "dependencies": 231,
+      "missing_text": [],
+      "update": {
+        "reused": 421,
+        "bytes": 12381,
+        "rollback": true
+      },
+      "graphics": {
+        "backend": "Dx12",
+        "cold_ms": 395.51910000000004,
+        "driver": "",
+        "fps": 1,
+        "frames": 31,
+        "gpu": "Microsoft Basic Render Driver",
+        "gpu_timing": true,
+        "max_ms": 617.8238,
+        "median_ms": 214.37619999999998,
+        "p95_ms": 616.3634999999999,
+        "p99_ms": 617.8238,
+        "peak_rss_kib": null,
+        "quality": "Low",
+        "sample": "The Shattered Kingdom",
+        "start": 0
+      }
+    },
+    {
+      "archive": "shattered-kingdom-0.1.0-alpha.3-aarch64-apple-darwin.zip",
+      "sha256": "991f5ece9876f34ba5b0233264042d66a13015113e488748d2a60e6de5de7468",
+      "revision": "bedbea32f416d44682bca60965074455778d16ce",
+      "target": "aarch64-apple-darwin",
+      "ticks": 53991,
+      "network": {
+        "clients": 100,
+        "corrections": 102,
+        "dropped": 2262,
+        "duplicated": 1361,
+        "elapsed": 19.23370361328125,
+        "encrypted": true,
+        "late_joins": 25,
+        "linked": 2,
+        "near": 16,
+        "reordered": 1208,
+        "resumed": true,
+        "through": 210
+      },
+      "dependencies": 227,
+      "missing_text": [
+        "block",
+        "dispatch",
+        "malloc_buf"
+      ],
+      "update": {
+        "reused": 380,
+        "bytes": 11817,
+        "rollback": true
+      },
+      "graphics": {
+        "backend": "Metal",
+        "cold_ms": 1127.3889159999999,
+        "driver": "",
+        "fps": 1,
+        "frames": 31,
+        "gpu": "Apple Paravirtual device",
+        "gpu_timing": false,
+        "max_ms": 424.970708,
+        "median_ms": 113.023542,
+        "p95_ms": 325.16620800000004,
+        "p99_ms": 424.970708,
+        "peak_rss_kib": null,
+        "quality": "Low",
+        "sample": "The Shattered Kingdom",
+        "start": 0
+      }
+    }
+  ],
+  "cpu": {
+    "tick": 53991,
+    "stops": 53,
+    "bag": {
+      "bells": 4,
+      "coins": 33,
+      "gates": 4,
+      "oil": 0,
+      "rain": 1,
+      "rescued": 2,
+      "riding": 0,
+      "vault": 1,
+      "wards": 2
+    },
+    "damage": {
+      "age": [
+        0,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50
+      ],
+      "wet": 1
+    }
+  },
+  "baseline": {
+    "frames": 108000,
+    "p50_ms": 9.023,
+    "p95_ms": 16.002,
+    "p99_ms": 27.189,
+    "p100_ms": 69.439,
+    "over_60hz": 4902,
+    "over_30hz": 77,
+    "over_50ms": 3,
+    "mean_ms": 9.879
+  },
+  "route": {
+    "adapter": "AMD Radeon Graphics (RADV REMBRANDT)",
+    "backend": "Vulkan",
+    "driver": "Mesa 26.0.8-1ubuntu0.3",
+    "cold_ms": 53.571,
+    "warm": {
+      "frames": 108000,
+      "p50_ms": 8.801,
+      "p95_ms": 12.081,
+      "p99_ms": 16.746,
+      "p100_ms": 48.118,
+      "over_60hz": 1108,
+      "over_30hz": 11,
+      "over_50ms": 0,
+      "mean_ms": 9.227
+    },
+    "worst_frame": 72593,
+    "streamed": {
+      "frames": 175,
+      "p50_ms": 9.943,
+      "p95_ms": 12.616,
+      "p99_ms": 18.041,
+      "p100_ms": 24.672,
+      "over_60hz": 3,
+      "over_30hz": 0,
+      "over_50ms": 0,
+      "mean_ms": 10.323
+    },
+    "peak": {
+      "cpu_payload": 4049776,
+      "gpu_payload": 3036900,
+      "triangles": 69772,
+      "instances": 570
+    },
+    "peak_rss_kib": 98436,
+    "terrain_changes": 176,
+    "metres": 5734.98,
+    "modes": {
+      "indoors": {
+        "frames": 4762,
+        "p50_ms": 10.729,
+        "p95_ms": 13.5,
+        "p99_ms": 21.5,
+        "p100_ms": 23.788,
+        "over_60hz": 138,
+        "over_30hz": 0,
+        "over_50ms": 0,
+        "mean_ms": 11.007
+      },
+      "mounted": {
+        "frames": 30786,
+        "p50_ms": 8.348,
+        "p95_ms": 9.939,
+        "p99_ms": 10.698,
+        "p100_ms": 24.481,
+        "over_60hz": 8,
+        "over_30hz": 0,
+        "over_50ms": 0,
+        "mean_ms": 8.478
+      },
+      "swimming": {
+        "frames": 3994,
+        "p50_ms": 10.753,
+        "p95_ms": 11.87,
+        "p99_ms": 12.992,
+        "p100_ms": 24.982,
+        "over_60hz": 8,
+        "over_30hz": 0,
+        "over_50ms": 0,
+        "mean_ms": 10.882
+      },
+      "climbing": {
+        "frames": 1816,
+        "p50_ms": 10.345,
+        "p95_ms": 18.508,
+        "p99_ms": 22.553,
+        "p100_ms": 37.166,
+        "over_60hz": 235,
+        "over_30hz": 2,
+        "over_50ms": 0,
+        "mean_ms": 11.779
+      },
+      "vault": {
+        "frames": 3178,
+        "p50_ms": 10.733,
+        "p95_ms": 15.877,
+        "p99_ms": 22.022,
+        "p100_ms": 23.788,
+        "over_60hz": 137,
+        "over_30hz": 0,
+        "over_50ms": 0,
+        "mean_ms": 11.053
+      }
+    },
+    "binary_sha256": "01ee51f24d495ed3965bed71fd615d6681081f3d8f37b1b8badab591a0f4a71a"
+  },
+  "paced": {
+    "elapsed": 7200.023495973,
+    "frames": 36000,
+    "max_ms": 97.641368,
+    "max_rss_kib": 90152,
+    "passed": true,
+    "real_time": true,
+    "restores": 24,
+    "ticks": 216000,
+    "minute_samples": 120,
+    "route_end_kib": [
+      75744,
+      66112,
+      66248,
+      64296
+    ],
+    "terrain_changes": [
+      173,
+      173,
+      173,
+      173
+    ],
+    "binary_sha256": "d9e2b2c6f26ef6efb311169c3aab43fdebdfc856eda0953969a8de7cfc0f24b8",
+    "build": "Early private siege build, before renderer and gameplay changes"
+  },
+  "accelerated": {
+    "elapsed": 311.652097809,
+    "frames": 36000,
+    "max_ms": 89.172721,
+    "max_rss_kib": 108800,
+    "passed": true,
+    "real_time": false,
+    "restores": 24,
+    "ticks": 216000,
+    "minute_samples": 120,
+    "route_end_kib": [
+      99332,
+      101028,
+      97416,
+      97748
+    ],
+    "terrain_changes": [
+      173,
+      173,
+      173,
+      173
+    ],
+    "binary_sha256": "01ee51f24d495ed3965bed71fd615d6681081f3d8f37b1b8badab591a0f4a71a"
+  }
+}

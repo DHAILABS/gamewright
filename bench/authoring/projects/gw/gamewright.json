@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "name": "lantern-run",
+  "host": "arcade",
+  "hz": 60,
+  "sources": ["Cargo.toml","level.json","src/main.rs","src/level.rs","src/sim.rs","src/script.rs","src/art.rs"],
+  "actions": {
+    "steer": "Arrows, WASD or left stick past half way; opposite directions cancel",
+    "dash": "Space, or controller accept for one tick: 10 fast ticks, then a 45 tick cooldown",
+    "restart": "R",
+    "exit": "Escape"
+  },
+  "observations": {
+    "/player": "Player centre in arena units, X right and Y down",
+    "/wardens": "Warden centres in arena units, in level order",
+    "/lanterns": "Whether each lantern is lit, in level order",
+    "/lit": "Number of lanterns lit",
+    "/lives": "Lives left",
+    "/dash_ready": "True when the dash cooldown is 0",
+    "/state": "playing, won or lost",
+    "/time": "Ticks simulated while playing, frozen once won or lost"
+  },
+  "cases": {"complete_route":"route.json"}
+}

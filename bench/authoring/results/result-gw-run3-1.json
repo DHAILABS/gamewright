@@ -1,0 +1,62 @@
+{
+ "project": "projects/gw",
+ "phase": 1,
+ "scripts_passed": 5,
+ "scripts": 5,
+ "observations_matched": 174,
+ "observations": 174,
+ "shots_passed": 2,
+ "shots": 2,
+ "detail": {
+  "p1-caught": {
+   "observations": 46,
+   "matched": 46,
+   "seconds": 0.02,
+   "pass": true
+  },
+  "p1-idle": {
+   "observations": 14,
+   "matched": 14,
+   "seconds": 0.02,
+   "pass": true
+  },
+  "p1-mixed": {
+   "observations": 10,
+   "matched": 10,
+   "seconds": 0.02,
+   "pass": true
+  },
+  "p1-walls": {
+   "observations": 45,
+   "matched": 45,
+   "seconds": 0.02,
+   "pass": true
+  },
+  "p1-win": {
+   "observations": 59,
+   "matched": 59,
+   "seconds": 0.02,
+   "pass": true
+  }
+ },
+ "shot_detail": {
+  "idle": {
+   "probes": 6,
+   "matched": 6,
+   "size": [
+    640,
+    360
+   ],
+   "pass": true
+  },
+  "win": {
+   "probes": 6,
+   "matched": 6,
+   "size": [
+    640,
+    360
+   ],
+   "pass": true
+  }
+ }
+}

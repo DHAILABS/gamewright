@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "frames": [
+    {"ticks": 0, "expect": {"/state": "playing", "/lit": 0, "/lives": 3, "/player": [20.0, 90.0], "/wardens": [[250.0, 20.0]], "/lanterns": [false, false, false, false], "/dash_ready": true}},
+    {"ticks": 100, "expect": {"/wardens": [[250.0, 120.0]], "/time": 100}},
+    {"ticks": 100, "expect": {"/wardens": [[250.0, 20.0]], "/player": [20.0, 90.0], "/time": 200}}
+  ]
+}

@@ -1,0 +1,74 @@
+<?xml version="1.0"?>
+<materialx version="1.39">
+  <smoothstep name="age" type="float">
+    <input name="high" type="float" value="0.43" />
+    <input name="in" type="float" nodename="corrosion" />
+    <input name="low" type="float" value="-0.4" />
+  </smoothstep>
+  <mix name="bronze" type="color3">
+    <input name="bg" type="color3" value="0.92, 0.215, 0.043" />
+    <input name="fg" type="color3" value="0.18, 0.038, 0.003" />
+    <input name="mix" type="float" nodename="age" />
+  </mix>
+  <invert name="conductive" type="float">
+    <input name="in" type="float" nodename="patina" />
+  </invert>
+  <fractal3d name="corrosion" type="float">
+    <input name="diminish" type="float" value="0.62" />
+    <input name="lacunarity" type="float" value="2.035" />
+    <input name="octaves" type="integer" value="7" />
+    <input name="position" type="vector3" nodename="domain" />
+  </fractal3d>
+  <multiply name="domain" type="vector3">
+    <input name="in1" type="vector3" nodename="point" />
+    <input name="in2" type="float" value="3.3" />
+  </multiply>
+  <add name="erosion" type="float">
+    <input name="in1" type="float" nodename="corrosion" />
+    <input name="in2" type="float" nodename="gw_damage" />
+  </add>
+  <gltf_pbr name="finish" type="surfaceshader">
+    <input name="base_color" type="color3" nodename="oxide" />
+    <input name="metallic" type="float" nodename="conductive" />
+    <input name="normal" type="vector3" nodename="relief" />
+    <input name="roughness" type="float" nodename="finish_rough" />
+  </gltf_pbr>
+  <mix name="finish_rough" type="float">
+    <input name="bg" type="float" value="0.24" />
+    <input name="fg" type="float" value="0.83" />
+    <input name="mix" type="float" nodename="patina" />
+  </mix>
+  <constant name="gw_damage" type="float">
+    <input name="value" type="float" value="0.16" />
+  </constant>
+  <mix name="oxide" type="color3">
+    <input name="bg" type="color3" nodename="bronze" />
+    <input name="fg" type="color3" nodename="turquoise" />
+    <input name="mix" type="float" nodename="patina" />
+  </mix>
+  <smoothstep name="patina" type="float">
+    <input name="high" type="float" value="0.38" />
+    <input name="in" type="float" nodename="erosion" />
+    <input name="low" type="float" value="0.14" />
+  </smoothstep>
+  <position name="point" type="vector3">
+    <input name="space" type="string" value="object" />
+  </position>
+  <bump name="relief" type="vector3">
+    <input name="height" type="float" nodename="corrosion" />
+    <input name="scale" type="float" value="0.012" />
+  </bump>
+  <mix name="turquoise" type="color3">
+    <input name="bg" type="color3" value="0.002, 0.033, 0.035" />
+    <input name="fg" type="color3" value="0.042, 0.45, 0.36" />
+    <input name="mix" type="float" nodename="wash" />
+  </mix>
+  <surfacematerial name="verdigris" type="material">
+    <input name="surfaceshader" type="surfaceshader" nodename="finish" />
+  </surfacematerial>
+  <smoothstep name="wash" type="float">
+    <input name="high" type="float" value="0.88" />
+    <input name="in" type="float" nodename="corrosion" />
+    <input name="low" type="float" value="0.17" />
+  </smoothstep>
+</materialx>

@@ -1,0 +1,239 @@
+{
+  "ok": true,
+  "asset": "cairn",
+  "seed": 0,
+  "triangles": 2260,
+  "budget": 2400,
+  "size_m": {
+    "width": 0.8557,
+    "height": 0.6883,
+    "depth": 0.7024
+  },
+  "bounds_m": {
+    "min": [
+      -0.4206,
+      -0.06,
+      -0.3516
+    ],
+    "max": [
+      0.4351,
+      0.6283,
+      0.3508
+    ]
+  },
+  "parts": [
+    {
+      "name": "base_stone",
+      "path": "cairn/stack/base_stone",
+      "triangles": 640,
+      "color": {
+        "name": "granite",
+        "hex": "#65696e"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.4206,
+          -0.06,
+          -0.3516
+        ],
+        "max": [
+          0.4161,
+          0.2792,
+          0.3508
+        ]
+      },
+      "uv_charts": 27,
+      "uv_stretch": 1.4183
+    },
+    {
+      "name": "mid_slab",
+      "path": "cairn/stack/mid_slab",
+      "triangles": 520,
+      "color": {
+        "name": "slate",
+        "hex": "#4c535c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.2968,
+          0.2492,
+          -0.2482
+        ],
+        "max": [
+          0.3226,
+          0.4093,
+          0.2701
+        ]
+      },
+      "uv_charts": 37,
+      "uv_stretch": 1.4184
+    },
+    {
+      "name": "upper_stone",
+      "path": "cairn/stack/upper_stone",
+      "triangles": 440,
+      "color": {
+        "name": "limestone",
+        "hex": "#989285"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.2215,
+          0.3833,
+          -0.1933
+        ],
+        "max": [
+          0.2416,
+          0.5211,
+          0.1978
+        ]
+      },
+      "uv_charts": 19,
+      "uv_stretch": 1.4172
+    },
+    {
+      "name": "capstone",
+      "path": "cairn/stack/capstone",
+      "triangles": 340,
+      "color": {
+        "name": "granite",
+        "hex": "#65696e"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.1337,
+          0.4991,
+          -0.12
+        ],
+        "max": [
+          0.1543,
+          0.6283,
+          0.12
+        ]
+      },
+      "uv_charts": 17,
+      "uv_stretch": 1.0769
+    },
+    {
+      "name": "chock_left",
+      "path": "cairn/chocks/chock_left",
+      "triangles": 180,
+      "color": {
+        "name": "slate",
+        "hex": "#4c535c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.2049,
+          -0.02,
+          0.0441
+        ],
+        "max": [
+          0.4351,
+          0.11,
+          0.2359
+        ]
+      },
+      "uv_charts": 9,
+      "uv_stretch": 1.1495
+    },
+    {
+      "name": "chock_right",
+      "path": "cairn/chocks/chock_right",
+      "triangles": 140,
+      "color": {
+        "name": "limestone",
+        "hex": "#989285"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.4106,
+          -0.02,
+          -0.1957
+        ],
+        "max": [
+          -0.2094,
+          0.0996,
+          -0.0243
+        ]
+      },
+      "uv_charts": 9,
+      "uv_stretch": 1.2424
+    }
+  ],
+  "joints": [],
+  "sockets": [],
+  "textures": [],
+  "texture_bytes": 1678992,
+  "clips": [],
+  "library": [],
+  "errors": [],
+  "warnings": [],
+  "files": {
+    "report": "report.json",
+    "sheet": "sheet.png"
+  },
+  "timings_ms": {
+    "script": 140.5861,
+    "mesh": 25.6115,
+    "bake": 1076.6549,
+    "bake_stages": {
+      "atlas": 11.596,
+      "bvh": 0.3921,
+      "edges": 2.7767,
+      "raster": 25.7647,
+      "bake_from_bvh": 6.2723,
+      "masks": 422.2383,
+      "compose": 556.0863,
+      "dilate": 15.4956,
+      "encode": 30.2362
+    },
+    "render": 933.5385,
+    "render_tiles": {
+      "view": 914.6774,
+      "front left": 490.2233,
+      "front": 323.1443,
+      "left": 237.3834,
+      "back right": 485.2825,
+      "top": 609.9229,
+      "parts": 15.8937,
+      "far": 6.3675,
+      "maps": 0.6218,
+      "pbr: front left": 23.1615
+    },
+    "encode": 8.4006,
+    "export": 251.0269,
+    "total": 2435.1013
+  },
+  "far": {
+    "asset": "cairn_far",
+    "triangles": 178,
+    "budget": 180,
+    "outline_iou_front": 0.9726,
+    "outline_iou_left": 0.9852,
+    "outline_iou": 0.9726,
+    "colour_diff_front": 0.0139,
+    "colour_diff_left": 0.0181,
+    "colour_diff": 0.0181
+  },
+  "style": "realistic",
+  "atlas": {
+    "size": 1024,
+    "charts": 118,
+    "shared_groups": 0,
+    "packing_efficiency": 0.8799,
+    "texel_density_ppm": 469.7,
+    "gutter_px": 6,
+    "base_color_bytes": 154785,
+    "orm_bytes": 307038,
+    "normal_bytes": 1217169,
+    "total_bytes": 1678992
+  },
+  "engine": "2026.12.05.4"
+}

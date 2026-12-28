@@ -1,0 +1,57 @@
+{
+  "name": "fox",
+  "kind": "asset",
+  "description": "Red fox sitting with its tail wrapped round its feet: a blended skinned body under groomed fur cards (white chest and cheeks, black stockings, white tail tip), whiskers, and an idle clip with an ear twitch and a tail swish.",
+  "tags": [
+    "fox",
+    "animal",
+    "creature",
+    "mammal",
+    "fur",
+    "furry",
+    "hair",
+    "cards",
+    "groom",
+    "whiskers",
+    "tail",
+    "skinned",
+    "idle",
+    "realistic",
+    "painted",
+    "toon"
+  ],
+  "size_m": {
+    "width": 0.3396,
+    "height": 0.4559,
+    "depth": 0.4368
+  },
+  "triangles": 33474,
+  "parts": [
+    "body",
+    "tail",
+    "ear_left",
+    "ear_right",
+    "coat",
+    "brush",
+    "eye_l",
+    "pupil_l",
+    "eye_r",
+    "pupil_r",
+    "nose",
+    "whiskers"
+  ],
+  "joints": [],
+  "sockets": [],
+  "palette": [
+    "#8a3b1b",
+    "#2a201b",
+    "#b9562a",
+    "#ebe4d8",
+    "#c98a2a",
+    "#16110e",
+    "#1c1715",
+    "#efe9df"
+  ],
+  "added": "2026-12-06",
+  "source": "Slice 24 hero example; slice 24b: shorter, deeper muzzle, finer denser coat"
+}

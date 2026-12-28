@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "name": "__NAME__",
+  "host": "__HOST__",
+  "hz": 60,
+  "sources": ["Cargo.toml", "src/lib.rs", "src/main.rs"],
+  "actions": {
+    "move": "WASD or left touch stick",
+    "look": "Drag or use left and right arrows",
+    "restart": "R or Pause then Restart",
+    "pause": "Escape or pause button"
+  },
+  "observations": {
+    "/lit": "Number of beacons lit",
+    "/complete": "All beacons lit"
+  },
+  "cases": {"light_beacons": "route.json"}
+}

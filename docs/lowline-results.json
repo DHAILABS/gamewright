@@ -1,0 +1,102 @@
+[
+  {
+    "quality": "Economy",
+    "output": [
+      960,
+      540
+    ],
+    "frames": 2400,
+    "setup_seconds": 0.673,
+    "pass_sum_ms": {
+      "50": 6.64,
+      "95": 8.46,
+      "99": 20.44,
+      "100": 28.83
+    },
+    "over_16_67_ms": 44,
+    "pass_p95_ms": {
+      "shadow": 1.87,
+      "mirror": 1.05,
+      "opaque": 3.5,
+      "weather": 1.73,
+      "temporal": 0.39,
+      "glare": 0.25,
+      "grade": 0.45
+    }
+  },
+  {
+    "quality": "Economy",
+    "output": [
+      1280,
+      720
+    ],
+    "frames": 1200,
+    "setup_seconds": 1.042,
+    "pass_sum_ms": {
+      "50": 9.47,
+      "95": 12.63,
+      "99": 13.66,
+      "100": 14.01
+    },
+    "over_16_67_ms": 0,
+    "pass_p95_ms": {
+      "shadow": 1.82,
+      "mirror": 1.07,
+      "opaque": 6.75,
+      "weather": 2.21,
+      "temporal": 0.92,
+      "glare": 0.61,
+      "grade": 1.23
+    }
+  },
+  {
+    "quality": "Full",
+    "output": [
+      1280,
+      720
+    ],
+    "frames": 600,
+    "setup_seconds": 0.652,
+    "pass_sum_ms": {
+      "50": 21.1,
+      "95": 24.65,
+      "99": 26.88,
+      "100": 29.38
+    },
+    "over_16_67_ms": 598,
+    "pass_p95_ms": {
+      "shadow": 3.42,
+      "mirror": 1.04,
+      "opaque": 10.83,
+      "weather": 3.66,
+      "temporal": 2.97,
+      "glare": 0.47,
+      "grade": 4.61
+    }
+  },
+  {
+    "quality": "Full",
+    "output": [
+      1920,
+      1080
+    ],
+    "frames": 1200,
+    "setup_seconds": 0.737,
+    "pass_sum_ms": {
+      "50": 48.19,
+      "95": 66.69,
+      "99": 76.7,
+      "100": 111.74
+    },
+    "over_16_67_ms": 1200,
+    "pass_p95_ms": {
+      "shadow": 6.46,
+      "mirror": 3.91,
+      "opaque": 32.12,
+      "weather": 8.6,
+      "temporal": 9.2,
+      "glare": 1.42,
+      "grade": 11.78
+    }
+  }
+]

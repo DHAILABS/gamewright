@@ -1,0 +1,16 @@
+{
+  "nodes": {
+    "stone": {"op":"position", "type":"vector3", "space":"object"},
+    "scale": {"op":"multiply", "type":"vector3", "in1":"@stone", "in2":[2.4,4.3,3.0]},
+    "folds": {"op":"fractal3d", "type":"float", "octaves":6, "position":"@scale", "diminish":0.54},
+    "vein": {"op":"absval", "type":"float", "in":"@folds"},
+    "seam": {"op":"smoothstep", "type":"float", "in":"@vein", "low":0.018, "high":0.065},
+    "agate": {"op":"smoothstep", "type":"float", "in":"@folds", "low":-0.5, "high":0.9},
+    "jade": {"op":"mix", "type":"color3", "bg":[0.003,0.025,0.031], "fg":[0.028,0.65,0.38], "mix":"@agate"},
+    "gild": {"op":"mix", "type":"color3", "bg":[1.0,0.54,0.12], "fg":"@jade", "mix":"@seam"},
+    "gold": {"op":"invert", "type":"float", "in":"@seam", "amount":1},
+    "relief": {"op":"bump", "type":"vector3", "height":"@gold", "scale":0.003},
+    "stoneware": {"op":"gltf_pbr", "type":"surfaceshader", "base_color":"@gild", "roughness":0.23, "metallic":"@gold", "normal":"@relief"},
+    "vessel": {"op":"surfacematerial", "type":"material", "surfaceshader":"@stoneware"}
+  }
+}

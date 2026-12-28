@@ -1,0 +1,31 @@
+{
+  "name": "old_grey_stone",
+  "file": "old_grey_stone.jpg",
+  "use": "tile",
+  "size_m": 1.0,
+  "width": 1024,
+  "height": 1024,
+  "has_alpha": false,
+  "bytes": 479868,
+  "source": "Generated with an OpenAI image model, 5 December 2026",
+  "sha256": "5f54573bc6055a81e5ce83b6c616b62f8f42013eb5a86b4795462ba45f04ebc5",
+  "analysis": {
+    "seam_strength": 0.0178,
+    "seam_h": 0.0178,
+    "seam_v": 0.0031,
+    "baked_light": 0.0472,
+    "delight_removed": 0.0178,
+    "baked_light_after": 0.0294,
+    "busyness": 0.8233,
+    "average_color": "#8b8986",
+    "main_colors": [
+      "#8f8d89",
+      "#767571",
+      "#acaaa6",
+      "#5c5a56"
+    ]
+  },
+  "warnings": [
+    "high visual busyness (0.82); toon style will fall back to average colour"
+  ]
+}

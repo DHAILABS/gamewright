@@ -1,0 +1,38 @@
+{
+  "name": "weathered_realistic",
+  "labels": [
+    "weathered",
+    "realistic",
+    "old",
+    "ancient",
+    "mossy",
+    "outdoor",
+    "ruined",
+    "aged",
+    "natural",
+    "abandoned"
+  ],
+  "description": "Realistic materials left outdoors for ages: faded, worn and chipped, mossy below, dusty in hollows, natural colour.",
+  "good_for": "Ruins, forests, abandoned places and outdoor props in realistic or semi-realistic worlds.",
+  "preset": "realistic",
+  "dials": {
+    "age": 1.0,
+    "moss": 0.22,
+    "dust": 0.3,
+    "wetness": 0.12,
+    "crevices": 0.7,
+    "variation": 0.5,
+    "saturation": 0.44
+  },
+  "look_measured": {
+    "mean_saturation": 0.3016,
+    "value_contrast": 0.5817,
+    "outline_width_px": 0.0,
+    "crevice_darkness": 0.6855,
+    "gloss": 0.1699
+  },
+  "pictures": {
+    "probe": "pictures/weathered_realistic_probe.png",
+    "chest": "pictures/weathered_realistic_chest.png"
+  }
+}

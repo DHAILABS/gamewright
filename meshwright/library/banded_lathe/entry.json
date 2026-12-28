@@ -1,0 +1,36 @@
+{
+  "name": "banded_lathe",
+  "kind": "part",
+  "description": "Reusable turned lathe body wrapped with n evenly spaced bands that follow its profile using band(), useful for barrels, tubs, buckets, and columns.",
+  "tags": [
+    "part",
+    "lathe",
+    "bands",
+    "wood",
+    "iron",
+    "container"
+  ],
+  "size_m": {
+    "width": 0.584,
+    "height": 0.8,
+    "depth": 0.584
+  },
+  "triangles": 272,
+  "parts": [
+    "body",
+    "band_1",
+    "band_2",
+    "band_3"
+  ],
+  "joints": [],
+  "sockets": [],
+  "palette": [
+    "#91663c",
+    "#7b5431",
+    "#654224",
+    "#855d37",
+    "#303338"
+  ],
+  "added": "2026-12-04",
+  "source": "meshwright seed part library"
+}

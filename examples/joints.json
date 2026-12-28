@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "bodies": [
+    {"id":"beam","shape":{"type":"box","size":[4,0.2,0.2]},"position":[0,4,0]},
+    {"id":"bell","mode":"dynamic","shape":{"type":"sphere","radius":0.22},"position":[-1.5,3,0],"velocity":[1,0,0]},
+    {"id":"weight","mode":"dynamic","shape":{"type":"box","size":[0.28,0.28,0.28]},"position":[0,3,0]},
+    {"id":"chime","mode":"dynamic","shape":{"type":"sphere","radius":0.2},"position":[1.5,3,0]}
+  ],
+  "joints": [
+    {"id":"pivot","bodies":["beam","bell"],"anchors":[[-1.5,0,0],[0,1,0]],"kind":{"type":"ball","limits_deg":[[-25,25],[-15,15],[-55,55]]}},
+    {"id":"guide","bodies":["beam","weight"],"anchors":[[0,-1,0],[0,0,0]],"kind":{"type":"slider","axis":[0,1,0],"limits":[-0.45,0.45]}},
+    {"id":"wire","bodies":["beam","chime"],"anchors":[[1.5,0,0],[0,0,0]],"kind":{"type":"spring","length":0.6,"stiffness":9,"damping":0.3}}
+  ],
+  "inputs":[{"tick":91,"action":{"op":"release_joint","id":"guide"}}],
+  "checkpoints":[0,30,90,120]
+}

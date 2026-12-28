@@ -1,0 +1,12 @@
+{"version":1,"frames":[
+ {"ticks":0,"expect":{"/coins":90,"/wave":0}},
+ {"ticks":1,"click":[376,241],"expect":{"/coins":50}},
+ {"ticks":1,"click":[472,305],"expect":{"/coins":10,"/towers":[1,1,0,0]}},
+ {"ticks":1,"click":[635,284],"expect":{"/coins":10}},
+ {"ticks":170,"click":[896,586],"expect":{"/wave":1}},
+ {"ticks":650,"expect":{"/ready":true,"/kills":6,"/coins":70}},
+ {"ticks":1,"click":[472,305],"expect":{"/coins":40}},
+ {"ticks":1,"click":[635,391],"expect":{"/towers":[1,2,0,1]}},
+ {"ticks":220,"click":[896,586],"expect":{"/wave":2}},
+ {"ticks":550,"expect":{"/won":true,"/kills":16,"/life":3}}
+]}

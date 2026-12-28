@@ -1,0 +1,11 @@
+[package]
+name = "gw-spatial"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+glam = "0.30.10"
+
+[lints]
+workspace = true

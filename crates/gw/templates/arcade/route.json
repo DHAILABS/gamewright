@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "frames": [
+    {"ticks": 0, "expect": {"/linked": 0, "/complete": false}},
+    {"ticks": 80, "click": [328,195], "expect": {"/linked": 1}},
+    {"ticks": 80, "click": [573,367], "expect": {"/linked": 2}},
+    {"ticks": 80, "click": [763,169], "expect": {"/linked": 3}},
+    {"ticks": 80, "click": [846,427], "expect": {"/linked": 4, "/complete": true}}
+  ]
+}

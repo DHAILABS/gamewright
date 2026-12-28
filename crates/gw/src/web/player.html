@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Gamewright</title>
+<style>
+@STYLE@
+</style>
+</head>
+<body>
+<canvas id="scene" aria-label="Game view"></canvas>
+<header>
+  <div class="brand">
+    <svg viewBox="0 0 48 48" aria-hidden="true">
+      <circle cx="24" cy="24" r="17"/><circle cx="24" cy="24" r="13"/>
+      <path d="M24 1L28 20 47 24 28 28 24 47 20 28 1 24 20 20Z" fill="#112631"/>
+      <path d="M24 15L28 24 24 33 20 24Z" fill="currentColor"/>
+      <path d="M9 9L16 16M32 32L39 39M9 39L16 32M32 16L39 9"/>
+    </svg>
+    <div><small>Gamewright</small><div id="title"></div></div>
+  </div>
+  <div id="quest" role="status"><div id="gems"></div><span id="task"></span></div>
+  <nav>
+    <button id="sound" aria-label="Enable sound" title="Enable sound" aria-pressed="false">
+      <svg viewBox="0 0 24 24"><path d="M3 9H7L13 4V20L7 15H3Z"/><path class="off" d="M17 10L22 15M17 15L22 10"/><path class="on" d="M16 8Q20 12 16 16M19 5Q25 12 19 19"/></svg>
+    </button>
+    <button id="screen" aria-label="Toggle fullscreen" title="Toggle fullscreen">
+      <svg viewBox="0 0 24 24"><path d="M4 10V4H10M14 4H20V10M20 14V20H14M10 20H4V14"/></svg>
+    </button>
+    <button id="pause" aria-label="Pause" title="Pause (Esc)">
+      <svg viewBox="0 0 24 24"><path d="M8 5V19M16 5V19" stroke-width="3"/></svg>
+    </button>
+  </nav>
+</header>
+<div id="stick"><i></i></div>
+<footer>
+  <div id="keys"><span><kbd>W A S D</kbd> Move</span><span><kbd>← →</kbd> Turn</span><span>Drag to look</span><span><kbd>Shift</kbd> Run</span><span><kbd>R</kbd> Restart</span></div>
+  <div id="touch">Left to move · Right to look</div>
+  <button class="cta" id="watch" hidden><svg viewBox="0 0 24 24"><path d="M6 4L20 12 6 20Z" fill="currentColor"/></svg><span>Watch run</span></button>
+</footer>
+<section id="overlay" role="dialog" aria-modal="true" aria-labelledby="message">
+  <small id="mode">Gamewright</small>
+  <h1 id="message">Opening…</h1>
+  <div id="choices" hidden>
+    <button class="cta" id="resume">Resume</button>
+    <button class="cta" id="again">Restart</button>
+    <button class="cta" id="demo">Watch run</button>
+  </div>
+</section>
+<noscript>Enable JavaScript to play this game.</noscript>
+<script>
+'use strict';
+const packed = '@GAME@';
+@RENDER@
+@PLAYER@
+</script>
+</body>
+</html>

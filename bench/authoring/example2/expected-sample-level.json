@@ -1,0 +1,328 @@
+{
+ "observations": [
+  {
+   "tick": 0,
+   "player": [
+    160.0,
+    90.0
+   ],
+   "lit": 0,
+   "lives": 2,
+   "state": "playing",
+   "time": 0,
+   "wardens": [
+    [
+     130.0,
+     60.0
+    ],
+    [
+     230.0,
+     60.0
+    ]
+   ],
+   "lanterns": [
+    false,
+    false,
+    false
+   ],
+   "dash_ready": true
+  },
+  {
+   "tick": 1,
+   "player": [
+    155.5,
+    90.0
+   ],
+   "lit": 0,
+   "lives": 2,
+   "state": "playing",
+   "time": 1,
+   "wardens": [
+    [
+     131.5,
+     60.0
+    ],
+    [
+     230.0,
+     61.0
+    ]
+   ],
+   "lanterns": [
+    false,
+    false,
+    false
+   ],
+   "dash_ready": false
+  },
+  {
+   "tick": 10,
+   "player": [
+    115.0,
+    90.0
+   ],
+   "lit": 0,
+   "lives": 2,
+   "state": "playing",
+   "time": 10,
+   "wardens": [
+    [
+     145.0,
+     60.0
+    ],
+    [
+     230.0,
+     70.0
+    ]
+   ],
+   "lanterns": [
+    false,
+    false,
+    false
+   ],
+   "dash_ready": false
+  },
+  {
+   "tick": 11,
+   "player": [
+    113.5,
+    90.0
+   ],
+   "lit": 0,
+   "lives": 2,
+   "state": "playing",
+   "time": 11,
+   "wardens": [
+    [
+     146.5,
+     60.0
+    ],
+    [
+     230.0,
+     71.0
+    ]
+   ],
+   "lanterns": [
+    false,
+    false,
+    false
+   ],
+   "dash_ready": false
+  },
+  {
+   "tick": 42,
+   "player": [
+    67.0,
+    90.0
+   ],
+   "lit": 1,
+   "lives": 2,
+   "state": "playing",
+   "time": 42,
+   "wardens": [
+    [
+     187.0,
+     60.0
+    ],
+    [
+     230.0,
+     102.0
+    ]
+   ],
+   "lanterns": [
+    false,
+    true,
+    false
+   ],
+   "dash_ready": false
+  },
+  {
+   "tick": 45,
+   "player": [
+    67.0,
+    90.0
+   ],
+   "lit": 1,
+   "lives": 2,
+   "state": "playing",
+   "time": 45,
+   "wardens": [
+    [
+     182.5,
+     60.0
+    ],
+    [
+     230.0,
+     105.0
+    ]
+   ],
+   "lanterns": [
+    false,
+    true,
+    false
+   ],
+   "dash_ready": false
+  },
+  {
+   "tick": 46,
+   "player": [
+    67.0,
+    90.0
+   ],
+   "lit": 1,
+   "lives": 2,
+   "state": "playing",
+   "time": 46,
+   "wardens": [
+    [
+     181.0,
+     60.0
+    ],
+    [
+     230.0,
+     106.0
+    ]
+   ],
+   "lanterns": [
+    false,
+    true,
+    false
+   ],
+   "dash_ready": true
+  },
+  {
+   "tick": 62,
+   "player": [
+    67.0,
+    90.0
+   ],
+   "lit": 1,
+   "lives": 2,
+   "state": "playing",
+   "time": 62,
+   "wardens": [
+    [
+     157.0,
+     60.0
+    ],
+    [
+     230.0,
+     122.0
+    ]
+   ],
+   "lanterns": [
+    false,
+    true,
+    false
+   ],
+   "dash_ready": true
+  },
+  {
+   "tick": 87,
+   "player": [
+    67.0,
+    52.5
+   ],
+   "lit": 1,
+   "lives": 2,
+   "state": "playing",
+   "time": 87,
+   "wardens": [
+    [
+     140.5,
+     60.0
+    ],
+    [
+     230.0,
+     147.0
+    ]
+   ],
+   "lanterns": [
+    false,
+    true,
+    false
+   ],
+   "dash_ready": true
+  },
+  {
+   "tick": 127,
+   "player": [
+    67.0,
+    52.5
+   ],
+   "lit": 1,
+   "lives": 2,
+   "state": "playing",
+   "time": 127,
+   "wardens": [
+    [
+     179.5,
+     60.0
+    ],
+    [
+     230.0,
+     133.0
+    ]
+   ],
+   "lanterns": [
+    false,
+    true,
+    false
+   ],
+   "dash_ready": true
+  },
+  {
+   "tick": 130,
+   "player": [
+    80.5,
+    52.5
+   ],
+   "lit": 1,
+   "lives": 2,
+   "state": "playing",
+   "time": 130,
+   "wardens": [
+    [
+     175.0,
+     60.0
+    ],
+    [
+     230.0,
+     130.0
+    ]
+   ],
+   "lanterns": [
+    false,
+    true,
+    false
+   ],
+   "dash_ready": false
+  },
+  {
+   "tick": 180,
+   "player": [
+    202.0,
+    90.0
+   ],
+   "lit": 1,
+   "lives": 1,
+   "state": "playing",
+   "time": 180,
+   "wardens": [
+    [
+     160.0,
+     60.0
+    ],
+    [
+     230.0,
+     80.0
+    ]
+   ],
+   "lanterns": [
+    false,
+    true,
+    false
+   ],
+   "dash_ready": true
+  }
+ ]
+}

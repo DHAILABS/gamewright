@@ -1,0 +1,67 @@
+<?xml version="1.0"?>
+<materialx version="1.39">
+  <multiply name="charge" type="color3">
+    <input name="in1" type="color3" value="0.013, 0.44, 1" />
+    <input name="in2" type="float" nodename="intensity" />
+  </multiply>
+  <invert name="circuit" type="float">
+    <input name="in" type="float" nodename="conductors" />
+  </invert>
+  <absval name="circuitry" type="float">
+    <input name="in" type="float" nodename="lines" />
+  </absval>
+  <time name="clock" type="float">
+  </time>
+  <smoothstep name="conductors" type="float">
+    <input name="high" type="float" value="0.28" />
+    <input name="in" type="float" nodename="circuitry" />
+    <input name="low" type="float" value="0.01" />
+  </smoothstep>
+  <multiply name="domain" type="vector3">
+    <input name="in1" type="vector3" nodename="point" />
+    <input name="in2" type="float" value="4.6" />
+  </multiply>
+  <gltf_pbr name="finish" type="surfaceshader">
+    <input name="base_color" type="color3" value="0.007, 0.009, 0.022" />
+    <input name="emissive" type="color3" nodename="charge" />
+    <input name="metallic" type="float" value="0.84" />
+    <input name="normal" type="vector3" nodename="relief" />
+    <input name="roughness" type="float" value="0.28" />
+  </gltf_pbr>
+  <constant name="gw_audio" type="float">
+    <input name="value" type="float" value="1.7" />
+  </constant>
+  <multiply name="intensity" type="float">
+    <input name="in1" type="float" nodename="circuit" />
+    <input name="in2" type="float" nodename="gw_audio" />
+  </multiply>
+  <sin name="lines" type="float">
+    <input name="in" type="float" nodename="sweep" />
+  </sin>
+  <worleynoise3d name="nodes" type="float">
+    <input name="jitter" type="float" value="0.78" />
+    <input name="position" type="vector3" nodename="domain" />
+  </worleynoise3d>
+  <multiply name="phase" type="float">
+    <input name="in1" type="float" nodename="clock" />
+    <input name="in2" type="float" value="2.094395" />
+  </multiply>
+  <position name="point" type="vector3">
+    <input name="space" type="string" value="object" />
+  </position>
+  <surfacematerial name="pulse" type="material">
+    <input name="surfaceshader" type="surfaceshader" nodename="finish" />
+  </surfacematerial>
+  <bump name="relief" type="vector3">
+    <input name="height" type="float" nodename="circuit" />
+    <input name="scale" type="float" value="0.001" />
+  </bump>
+  <multiply name="ripple" type="float">
+    <input name="in1" type="float" nodename="nodes" />
+    <input name="in2" type="float" value="13.5" />
+  </multiply>
+  <add name="sweep" type="float">
+    <input name="in1" type="float" nodename="ripple" />
+    <input name="in2" type="float" nodename="phase" />
+  </add>
+</materialx>

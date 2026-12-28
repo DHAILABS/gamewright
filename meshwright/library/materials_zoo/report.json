@@ -1,0 +1,1307 @@
+{
+  "ok": true,
+  "clean": true,
+  "asset": "materials_zoo",
+  "seed": 0,
+  "triangles": 12672,
+  "budget": null,
+  "size_m": {
+    "width": 1.23,
+    "height": 0.11,
+    "depth": 1.065
+  },
+  "bounds_m": {
+    "min": [
+      -0.615,
+      0.0,
+      -1.015
+    ],
+    "max": [
+      0.615,
+      0.11,
+      0.05
+    ]
+  },
+  "parts": [
+    {
+      "name": "plastic_glossy",
+      "path": "materials_zoo/plastic_glossy",
+      "triangles": 44,
+      "color": {
+        "name": null,
+        "hex": "#c23a30"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.53,
+          0.0,
+          -0.05
+        ],
+        "max": [
+          -0.43,
+          0.07,
+          0.05
+        ]
+      },
+      "uv_charts": 6,
+      "uv_stretch": 1.4142
+    },
+    {
+      "name": "plastic_matte",
+      "path": "materials_zoo/plastic_matte",
+      "triangles": 44,
+      "color": {
+        "name": null,
+        "hex": "#3f6fae"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.37,
+          0.0,
+          -0.05
+        ],
+        "max": [
+          -0.27,
+          0.07,
+          0.05
+        ]
+      },
+      "uv_charts": 6,
+      "uv_stretch": 1.4142
+    },
+    {
+      "name": "soft_touch",
+      "path": "materials_zoo/soft_touch",
+      "triangles": 44,
+      "color": {
+        "name": null,
+        "hex": "#34363a"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.21,
+          0.0,
+          -0.05
+        ],
+        "max": [
+          -0.11,
+          0.07,
+          0.05
+        ]
+      },
+      "uv_charts": 6,
+      "uv_stretch": 1.4142
+    },
+    {
+      "name": "translucent_plastic",
+      "path": "materials_zoo/translucent_plastic",
+      "triangles": 44,
+      "color": {
+        "name": null,
+        "hex": "#d9e6ee"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.05,
+          0.0,
+          -0.05
+        ],
+        "max": [
+          0.05,
+          0.07,
+          0.05
+        ]
+      },
+      "uv_charts": 6,
+      "uv_stretch": 1.4142
+    },
+    {
+      "name": "rubber",
+      "path": "materials_zoo/rubber",
+      "triangles": 44,
+      "color": {
+        "name": null,
+        "hex": "#2e2e30"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.11,
+          0.0,
+          -0.05
+        ],
+        "max": [
+          0.21,
+          0.07,
+          0.05
+        ]
+      },
+      "uv_charts": 6,
+      "uv_stretch": 1.4142
+    },
+    {
+      "name": "rubber_worn",
+      "path": "materials_zoo/rubber_worn",
+      "triangles": 44,
+      "color": {
+        "name": null,
+        "hex": "#3a3937"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.27,
+          0.0,
+          -0.05
+        ],
+        "max": [
+          0.37,
+          0.07,
+          0.05
+        ]
+      },
+      "uv_charts": 6,
+      "uv_stretch": 1.4142
+    },
+    {
+      "name": "vinyl",
+      "path": "materials_zoo/vinyl",
+      "triangles": 44,
+      "color": {
+        "name": null,
+        "hex": "#7c2f2a"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.43,
+          0.0,
+          -0.05
+        ],
+        "max": [
+          0.53,
+          0.07,
+          0.05
+        ]
+      },
+      "uv_charts": 6,
+      "uv_stretch": 1.4142
+    },
+    {
+      "name": "aluminium",
+      "path": "materials_zoo/aluminium",
+      "triangles": 284,
+      "color": {
+        "name": null,
+        "hex": "#c8ccd0"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.606,
+          0.0,
+          -0.206
+        ],
+        "max": [
+          -0.514,
+          0.095,
+          -0.114
+        ]
+      },
+      "uv_charts": 4,
+      "uv_stretch": 1.0316
+    },
+    {
+      "name": "chrome",
+      "path": "materials_zoo/chrome",
+      "triangles": 284,
+      "color": {
+        "name": null,
+        "hex": "#d2d5d8"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.446,
+          0.0,
+          -0.206
+        ],
+        "max": [
+          -0.354,
+          0.095,
+          -0.114
+        ]
+      },
+      "uv_charts": 4,
+      "uv_stretch": 1.0316
+    },
+    {
+      "name": "gold",
+      "path": "materials_zoo/gold",
+      "triangles": 284,
+      "color": {
+        "name": null,
+        "hex": "#efc45e"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.286,
+          0.0,
+          -0.206
+        ],
+        "max": [
+          -0.194,
+          0.095,
+          -0.114
+        ]
+      },
+      "uv_charts": 4,
+      "uv_stretch": 1.0316
+    },
+    {
+      "name": "silver",
+      "path": "materials_zoo/silver",
+      "triangles": 284,
+      "color": {
+        "name": null,
+        "hex": "#e3e1dc"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.126,
+          0.0,
+          -0.206
+        ],
+        "max": [
+          -0.034,
+          0.095,
+          -0.114
+        ]
+      },
+      "uv_charts": 4,
+      "uv_stretch": 1.0316
+    },
+    {
+      "name": "galvanised",
+      "path": "materials_zoo/galvanised",
+      "triangles": 284,
+      "color": {
+        "name": null,
+        "hex": "#a6acb0"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.034,
+          0.0,
+          -0.206
+        ],
+        "max": [
+          0.126,
+          0.095,
+          -0.114
+        ]
+      },
+      "uv_charts": 4,
+      "uv_stretch": 1.0316
+    },
+    {
+      "name": "pewter",
+      "path": "materials_zoo/pewter",
+      "triangles": 284,
+      "color": {
+        "name": null,
+        "hex": "#8f9395"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.194,
+          0.0,
+          -0.206
+        ],
+        "max": [
+          0.286,
+          0.095,
+          -0.114
+        ]
+      },
+      "uv_charts": 4,
+      "uv_stretch": 1.0316
+    },
+    {
+      "name": "brushed_steel",
+      "path": "materials_zoo/brushed_steel",
+      "triangles": 284,
+      "color": {
+        "name": null,
+        "hex": "#adb2b7"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.354,
+          0.0,
+          -0.206
+        ],
+        "max": [
+          0.446,
+          0.095,
+          -0.114
+        ]
+      },
+      "uv_charts": 4,
+      "uv_stretch": 1.0316
+    },
+    {
+      "name": "oil_film",
+      "path": "materials_zoo/oil_film",
+      "triangles": 284,
+      "color": {
+        "name": null,
+        "hex": "#5e6266"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.514,
+          0.0,
+          -0.206
+        ],
+        "max": [
+          0.606,
+          0.095,
+          -0.114
+        ]
+      },
+      "uv_charts": 4,
+      "uv_stretch": 1.0316
+    },
+    {
+      "name": "skin",
+      "path": "materials_zoo/skin",
+      "triangles": 516,
+      "color": {
+        "name": null,
+        "hex": "#d4a08a"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.53,
+          0.0,
+          -0.37
+        ],
+        "max": [
+          -0.43,
+          0.1,
+          -0.27
+        ]
+      },
+      "uv_charts": 3,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "wax",
+      "path": "materials_zoo/wax",
+      "triangles": 516,
+      "color": {
+        "name": null,
+        "hex": "#ece1c4"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.37,
+          0.0,
+          -0.37
+        ],
+        "max": [
+          -0.27,
+          0.1,
+          -0.27
+        ]
+      },
+      "uv_charts": 3,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "bone",
+      "path": "materials_zoo/bone",
+      "triangles": 516,
+      "color": {
+        "name": null,
+        "hex": "#dbd0b6"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.21,
+          0.0,
+          -0.37
+        ],
+        "max": [
+          -0.11,
+          0.1,
+          -0.27
+        ]
+      },
+      "uv_charts": 3,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "horn",
+      "path": "materials_zoo/horn",
+      "triangles": 516,
+      "color": {
+        "name": null,
+        "hex": "#4c3b2c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.05,
+          0.0,
+          -0.37
+        ],
+        "max": [
+          0.05,
+          0.1,
+          -0.27
+        ]
+      },
+      "uv_charts": 3,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "paper",
+      "path": "materials_zoo/paper",
+      "triangles": 516,
+      "color": {
+        "name": null,
+        "hex": "#ebe5d4"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.11,
+          0.0,
+          -0.37
+        ],
+        "max": [
+          0.21,
+          0.1,
+          -0.27
+        ]
+      },
+      "uv_charts": 3,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "cardboard",
+      "path": "materials_zoo/cardboard",
+      "triangles": 516,
+      "color": {
+        "name": null,
+        "hex": "#ad875a"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.27,
+          0.0,
+          -0.37
+        ],
+        "max": [
+          0.37,
+          0.1,
+          -0.27
+        ]
+      },
+      "uv_charts": 3,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "cork",
+      "path": "materials_zoo/cork",
+      "triangles": 516,
+      "color": {
+        "name": null,
+        "hex": "#b2865a"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.43,
+          0.0,
+          -0.37
+        ],
+        "max": [
+          0.53,
+          0.1,
+          -0.27
+        ]
+      },
+      "uv_charts": 3,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "concrete",
+      "path": "materials_zoo/concrete",
+      "triangles": 44,
+      "color": {
+        "name": null,
+        "hex": "#9b9893"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.535,
+          0.0,
+          -0.535
+        ],
+        "max": [
+          -0.425,
+          0.05,
+          -0.425
+        ]
+      },
+      "uv_charts": 6,
+      "uv_stretch": 1.4142
+    },
+    {
+      "name": "asphalt",
+      "path": "materials_zoo/asphalt",
+      "triangles": 44,
+      "color": {
+        "name": null,
+        "hex": "#3e3e3f"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.375,
+          0.0,
+          -0.535
+        ],
+        "max": [
+          -0.265,
+          0.05,
+          -0.425
+        ]
+      },
+      "uv_charts": 6,
+      "uv_stretch": 1.4142
+    },
+    {
+      "name": "marble",
+      "path": "materials_zoo/marble",
+      "triangles": 44,
+      "color": {
+        "name": null,
+        "hex": "#e4e0d9"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.215,
+          0.0,
+          -0.535
+        ],
+        "max": [
+          -0.105,
+          0.05,
+          -0.425
+        ]
+      },
+      "uv_charts": 6,
+      "uv_stretch": 1.4142
+    },
+    {
+      "name": "porcelain",
+      "path": "materials_zoo/porcelain",
+      "triangles": 44,
+      "color": {
+        "name": null,
+        "hex": "#f0f0ec"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.055,
+          0.0,
+          -0.535
+        ],
+        "max": [
+          0.055,
+          0.05,
+          -0.425
+        ]
+      },
+      "uv_charts": 6,
+      "uv_stretch": 1.4142
+    },
+    {
+      "name": "ice",
+      "path": "materials_zoo/ice",
+      "triangles": 44,
+      "color": {
+        "name": null,
+        "hex": "#d4e9f2"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.105,
+          0.0,
+          -0.535
+        ],
+        "max": [
+          0.215,
+          0.05,
+          -0.425
+        ]
+      },
+      "uv_charts": 6,
+      "uv_stretch": 1.4142
+    },
+    {
+      "name": "gem",
+      "path": "materials_zoo/gem",
+      "triangles": 44,
+      "color": {
+        "name": null,
+        "hex": "#c42340"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.265,
+          0.0,
+          -0.535
+        ],
+        "max": [
+          0.375,
+          0.05,
+          -0.425
+        ]
+      },
+      "uv_charts": 6,
+      "uv_stretch": 1.4142
+    },
+    {
+      "name": "jade",
+      "path": "materials_zoo/jade",
+      "triangles": 44,
+      "color": {
+        "name": null,
+        "hex": "#5f9a72"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.425,
+          0.0,
+          -0.535
+        ],
+        "max": [
+          0.535,
+          0.05,
+          -0.425
+        ]
+      },
+      "uv_charts": 6,
+      "uv_stretch": 1.4142
+    },
+    {
+      "name": "velvet",
+      "path": "materials_zoo/velvet",
+      "triangles": 44,
+      "color": {
+        "name": null,
+        "hex": "#6c1f3c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.615,
+          0.0,
+          -0.695
+        ],
+        "max": [
+          -0.505,
+          0.045,
+          -0.585
+        ]
+      },
+      "uv_charts": 22,
+      "uv_stretch": 1.4142
+    },
+    {
+      "name": "satin",
+      "path": "materials_zoo/satin",
+      "triangles": 44,
+      "color": {
+        "name": null,
+        "hex": "#c8b2d6"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.455,
+          0.0,
+          -0.695
+        ],
+        "max": [
+          -0.345,
+          0.045,
+          -0.585
+        ]
+      },
+      "uv_charts": 22,
+      "uv_stretch": 1.4142
+    },
+    {
+      "name": "denim",
+      "path": "materials_zoo/denim",
+      "triangles": 44,
+      "color": {
+        "name": null,
+        "hex": "#3c5479"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.295,
+          0.0,
+          -0.695
+        ],
+        "max": [
+          -0.185,
+          0.045,
+          -0.585
+        ]
+      },
+      "uv_charts": 22,
+      "uv_stretch": 1.4142
+    },
+    {
+      "name": "knit",
+      "path": "materials_zoo/knit",
+      "triangles": 44,
+      "color": {
+        "name": null,
+        "hex": "#b5463b"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.135,
+          0.0,
+          -0.695
+        ],
+        "max": [
+          -0.025,
+          0.045,
+          -0.585
+        ]
+      },
+      "uv_charts": 18,
+      "uv_stretch": 1.4142
+    },
+    {
+      "name": "felt",
+      "path": "materials_zoo/felt",
+      "triangles": 44,
+      "color": {
+        "name": null,
+        "hex": "#3e6b4a"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.025,
+          0.0,
+          -0.695
+        ],
+        "max": [
+          0.135,
+          0.045,
+          -0.585
+        ]
+      },
+      "uv_charts": 18,
+      "uv_stretch": 1.4142
+    },
+    {
+      "name": "leather_smooth",
+      "path": "materials_zoo/leather_smooth",
+      "triangles": 44,
+      "color": {
+        "name": null,
+        "hex": "#6c4429"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.185,
+          0.0,
+          -0.695
+        ],
+        "max": [
+          0.295,
+          0.045,
+          -0.585
+        ]
+      },
+      "uv_charts": 22,
+      "uv_stretch": 1.4142
+    },
+    {
+      "name": "leather_pebbled",
+      "path": "materials_zoo/leather_pebbled",
+      "triangles": 44,
+      "color": {
+        "name": null,
+        "hex": "#5c3a25"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.345,
+          0.0,
+          -0.695
+        ],
+        "max": [
+          0.455,
+          0.045,
+          -0.585
+        ]
+      },
+      "uv_charts": 22,
+      "uv_stretch": 1.4142
+    },
+    {
+      "name": "suede",
+      "path": "materials_zoo/suede",
+      "triangles": 44,
+      "color": {
+        "name": null,
+        "hex": "#8a6142"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.505,
+          0.0,
+          -0.695
+        ],
+        "max": [
+          0.615,
+          0.045,
+          -0.585
+        ]
+      },
+      "uv_charts": 22,
+      "uv_stretch": 1.4142
+    },
+    {
+      "name": "sheen_cloth",
+      "path": "materials_zoo/sheen_cloth",
+      "triangles": 516,
+      "color": {
+        "name": null,
+        "hex": "#3a1d5c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.61,
+          0.0,
+          -0.85
+        ],
+        "max": [
+          -0.51,
+          0.1,
+          -0.75
+        ]
+      },
+      "uv_charts": 3,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "hot_specular",
+      "path": "materials_zoo/hot_specular",
+      "triangles": 516,
+      "color": {
+        "name": null,
+        "hex": "#20242a"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.45,
+          0.0,
+          -0.85
+        ],
+        "max": [
+          -0.35,
+          0.1,
+          -0.75
+        ]
+      },
+      "uv_charts": 3,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "anisotropic_metal",
+      "path": "materials_zoo/anisotropic_metal",
+      "triangles": 516,
+      "color": {
+        "name": null,
+        "hex": "#b8bcc2"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.29,
+          0.0,
+          -0.85
+        ],
+        "max": [
+          -0.19,
+          0.1,
+          -0.75
+        ]
+      },
+      "uv_charts": 3,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "iridescent_film",
+      "path": "materials_zoo/iridescent_film",
+      "triangles": 516,
+      "color": {
+        "name": null,
+        "hex": "#1a1c22"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.13,
+          0.0,
+          -0.85
+        ],
+        "max": [
+          -0.03,
+          0.1,
+          -0.75
+        ]
+      },
+      "uv_charts": 3,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "subsurface_soap",
+      "path": "materials_zoo/subsurface_soap",
+      "triangles": 516,
+      "color": {
+        "name": null,
+        "hex": "#e8c8a8"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.03,
+          0.0,
+          -0.85
+        ],
+        "max": [
+          0.13,
+          0.1,
+          -0.75
+        ]
+      },
+      "uv_charts": 3,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "dispersive_crystal",
+      "path": "materials_zoo/dispersive_crystal",
+      "triangles": 516,
+      "color": {
+        "name": null,
+        "hex": "#ffffff"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.19,
+          0.0,
+          -0.85
+        ],
+        "max": [
+          0.29,
+          0.1,
+          -0.75
+        ]
+      },
+      "uv_charts": 3,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "car_paint",
+      "path": "materials_zoo/car_paint",
+      "triangles": 516,
+      "color": {
+        "name": null,
+        "hex": "#0d3b66"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.35,
+          0.0,
+          -0.85
+        ],
+        "max": [
+          0.45,
+          0.1,
+          -0.75
+        ]
+      },
+      "uv_charts": 3,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "tinted_glass",
+      "path": "materials_zoo/tinted_glass",
+      "triangles": 516,
+      "color": {
+        "name": null,
+        "hex": "#ffffff"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.51,
+          0.0,
+          -0.85
+        ],
+        "max": [
+          0.61,
+          0.1,
+          -0.75
+        ]
+      },
+      "uv_charts": 3,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "layer_rust",
+      "path": "materials_zoo/layer_rust",
+      "triangles": 44,
+      "color": {
+        "name": null,
+        "hex": "#adb2b7"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.29,
+          0.0,
+          -1.01
+        ],
+        "max": [
+          -0.19,
+          0.08,
+          -0.91
+        ]
+      },
+      "uv_charts": 6,
+      "uv_stretch": 1.4142
+    },
+    {
+      "name": "layer_moss",
+      "path": "materials_zoo/layer_moss",
+      "triangles": 800,
+      "color": {
+        "name": "granite",
+        "hex": "#6e6d6b"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.1399,
+          0.0,
+          -1.015
+        ],
+        "max": [
+          -0.0201,
+          0.0698,
+          -0.905
+        ]
+      },
+      "uv_charts": 21,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "layer_stripe",
+      "path": "materials_zoo/layer_stripe",
+      "triangles": 516,
+      "color": {
+        "name": null,
+        "hex": "#2a62c8"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.03,
+          0.0,
+          -1.01
+        ],
+        "max": [
+          0.13,
+          0.1,
+          -0.91
+        ]
+      },
+      "uv_charts": 3,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "layer_tread",
+      "path": "materials_zoo/layer_tread",
+      "triangles": 332,
+      "color": {
+        "name": null,
+        "hex": "#2e2e30"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.22,
+          0.0,
+          -1.015
+        ],
+        "max": [
+          0.26,
+          0.11,
+          -0.905
+        ]
+      },
+      "uv_charts": 3,
+      "uv_stretch": 1.2845
+    }
+  ],
+  "joints": [],
+  "sockets": [],
+  "textures": [],
+  "texture_bytes": 1359402,
+  "clips": [],
+  "library": [],
+  "errors": [],
+  "warnings": [],
+  "files": {
+    "report": "report.json",
+    "sheet": "sheet.png"
+  },
+  "timings_ms": {
+    "script": 49.826,
+    "mesh": 37.0344,
+    "bake": 732.4838,
+    "bake_stages": {
+      "atlas": 43.0236,
+      "bvh": 2.3239,
+      "edges": 24.5554,
+      "raster": 24.021,
+      "bake_from_bvh": 1.2835,
+      "masks": 354.3082,
+      "compose": 197.4365,
+      "dilate": 40.3264,
+      "encode": 29.8673
+    },
+    "render": 953.6414,
+    "render_tiles": {
+      "view": 924.4577,
+      "front left": 613.0476,
+      "front": 406.195,
+      "left": 388.5038,
+      "back right": 599.0243,
+      "top": 594.3111,
+      "parts": 13.3075,
+      "maps": 0.9267,
+      "pbr: front left": 27.2424
+    },
+    "encode": 8.6618,
+    "export": 30.3054,
+    "total": 1818.0814
+  },
+  "style": "realistic",
+  "atlas": {
+    "size": 1024,
+    "charts": 362,
+    "shared_groups": 0,
+    "packing_efficiency": 0.7516,
+    "texel_density_ppm": 663.03,
+    "gutter_px": 6,
+    "base_color_bytes": 135247,
+    "orm_bytes": 370552,
+    "normal_bytes": 853603,
+    "total_bytes": 1359402
+  },
+  "look": {
+    "preset": "realistic",
+    "broad": {},
+    "dials": {
+      "detail": 1.0,
+      "light": 0.0,
+      "bands": 0.0,
+      "band_softness": 0.0,
+      "outline": 0.0,
+      "strokes": 0.0,
+      "edges": 0.0,
+      "warmth": 0.0,
+      "rim": 0.0,
+      "shadow_amount": 0.0,
+      "shadow": "#3a4a6a",
+      "saturation": 0.5,
+      "contrast": 0.5,
+      "value": 0.5,
+      "gloss": 0.0,
+      "rounding": 0.003,
+      "simplify": 0.0,
+      "weathering": 0.0,
+      "wetness": 0.0,
+      "snow": 0.0,
+      "moss": 0.0,
+      "dust": 0.0,
+      "variation": 0.0,
+      "crevices": 0.0,
+      "top_light": 0.0,
+      "highlights": 0.0,
+      "harmony": 0.0,
+      "key": "#6c8ea8",
+      "posterize": 0.0,
+      "inner_lines": 0.0,
+      "line_color": 0.0,
+      "line_hand": 0.0,
+      "light_dir": "up left front",
+      "outline_color": "#1d1b22"
+    }
+  },
+  "look_measured": {
+    "mean_saturation": 0.1949,
+    "value_contrast": 0.7412,
+    "outline_width_px": 0.0,
+    "crevice_darkness": 0.6864,
+    "gloss": 0.4388
+  },
+  "engine": "2026.12.06.11"
+}

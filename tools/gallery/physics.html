@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Physics replay · gamewright</title>
+<link rel="stylesheet" href="/physics.css">
+<script defer src="/physics.js"></script>
+<header><a href="/"><img src="/mark.svg" alt="">gamewright</a><span>Physics replay</span><a href="/frames">Frame inspector ↗</a></header>
+<main>
+<div class="row"><h1>2D motion</h1><select id="source" aria-label="Replay"></select><small id="info" role="status">Loading…</small></div>
+<div id="report" hidden>
+<section>
+<div class="viewer">
+<canvas aria-label="Bodies and contact paths"></canvas>
+<div id="keys"><span>● Dynamic</span><span>◆ Platform</span><span>◌ Sensor</span><span>■ Fixed</span></div>
+<div class="row"><button id="play">Play</button><button id="prev" aria-label="Previous tick">‹</button><input type="range" id="time" min="0" value="0" aria-label="Tick"><button id="next" aria-label="Next tick">›</button><output></output></div>
+</div>
+<aside><label>Inspect body<select id="item"></select></label><dl></dl><h2>Contacts</h2><div id="events"></div></aside>
+</section>
+</div>
+</main>
+</html>

@@ -1,0 +1,13 @@
+[Unit]
+Description=gamewright local screenshot gallery
+
+[Service]
+Type=simple
+WorkingDirectory=%h/work/gamewright
+ExecStart=/usr/bin/python3 -B tools/gallery/server.py
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=true
+
+[Install]
+WantedBy=default.target

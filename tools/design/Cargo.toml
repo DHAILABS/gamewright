@@ -1,0 +1,41 @@
+[workspace]
+members = ["link", "review"]
+resolver = "3"
+
+[package]
+name = "gw-design"
+version = "0.3.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+gw-design-review = {path="review"}
+gw-assets = {path="../../crates/assets"}
+glam = "0.30"
+gltf = {version="1.4",default-features=false,features=["utils"]}
+image = {version="0.25",default-features=false,features=["png","jpeg"]}
+anyhow = "1"
+eframe = { version = "0.31.1", default-features = false, features = ["default_fonts", "glow", "x11"] }
+# Draws the editor offscreen for GW_DESIGN_PICTURE, with the versions eframe uses.
+egui-wgpu = { version = "0.31.1", default-features = false }
+wgpu = "24"
+pollster = "0.4"
+# The game renderer, for the place view.
+world-viewer = { path = "../world-viewer", features = ["egui"] }
+# Pins the editor window to X11, whose GL setup it builds.
+winit = { version = "0.30", default-features = false, features = ["x11"] }
+gw-design-link = { path = "link" }
+gw-play = { path = "../../crates/play" }
+gw-cases = { path = "../../crates/cases" }
+serde_json = { version = "1", features = ["float_roundtrip"] }
+tempfile = "3"
+sha2 = "0.10"
+
+[profile.dev]
+debug = 0
+incremental = false
+
+[profile.dev.package.epaint]
+opt-level = 2
+[profile.dev.package.egui]
+opt-level = 2

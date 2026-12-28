@@ -1,0 +1,8 @@
+{
+  "version":1, "host":"forest", "name":"__NAME__", "hz":60,
+  "sources":["Cargo.toml","src/main.rs","src/game.rs","src/grove.rs","src/sound.rs","fox.json","fox.glb","spruce.glb","far.glb"],
+  "animations":{"fox.json":"fox.glb"},
+  "actions":{"move":"WASD relative to camera","orbit":"Arrow keys","jump":"Space","spell":"1 Ember or 2 Frost","interact":"E, left click or tap to cast or ring","restart":"R","exit":"Escape"},
+  "observations":{"/ticks":"60 Hz simulation clock","/stage":"0 thorns, 1 seal, 2 bell, 3 dawn","/complete":"The bell rang","/bridge":"Riding the crossing","/grounded":"Capsule has support","/position":"Feet in millimetres","/spell":"Selected element","/carried":"Moved with the bridge"},
+  "cases":{"dawn":"route.json"}
+}

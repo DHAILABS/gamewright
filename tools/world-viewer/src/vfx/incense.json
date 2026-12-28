@@ -1,0 +1,6 @@
+{
+  "layers": [
+    {"shape":"spark","offset":[0,0.77,0],"life":0.94,"size":[0.008,0.032,0],"color":[[0.47,0.24,0.64,1],[0.47,0.24,0.64,0.76],[0.47,0.24,0.64,0]],"burst":14,"velocity":[0.28,0.7,0],"spread":0.24,"jitter":0.25,"rate":51,"duration":2.1,"turbulence":2.1}
+  ],
+  "advanced": {"volumes":[{"life":3,"offset":[0,0.77,0],"radius":[0.24,0.77,0.24],"end_radius":[0.34559999999999996,0.9779,0.34559999999999996],"drift":[0.28,0.7,0],"density":2.8,"color":[0.47,0.24,0.64],"heat":0.31,"swirl":2.1,"refraction":0.014}]}
+}

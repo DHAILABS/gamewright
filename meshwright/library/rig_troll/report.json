@@ -1,0 +1,1224 @@
+{
+  "ok": true,
+  "clean": true,
+  "asset": "rig_troll",
+  "seed": 0,
+  "triangles": 12060,
+  "budget": 20000,
+  "size_m": {
+    "width": 3.4678,
+    "height": 2.4256,
+    "depth": 1.0998
+  },
+  "bounds_m": {
+    "min": [
+      -1.7478,
+      -0.0063,
+      -0.3698
+    ],
+    "max": [
+      1.72,
+      2.4194,
+      0.7301
+    ]
+  },
+  "parts": [
+    {
+      "name": "body",
+      "path": "rig_troll/body",
+      "triangles": 9000,
+      "color": {
+        "name": "skin",
+        "hex": "#7d8a63"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -1.72,
+          -0.0063,
+          -0.3206
+        ],
+        "max": [
+          1.72,
+          2.4194,
+          0.4197
+        ]
+      },
+      "uv_charts": 199,
+      "uv_stretch": 1.404
+    },
+    {
+      "name": "belt",
+      "path": "rig_troll/belt",
+      "triangles": 900,
+      "color": {
+        "name": "belt",
+        "hex": "#3b2a1c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.3698,
+          0.8296,
+          -0.3698
+        ],
+        "max": [
+          0.3698,
+          1.6303,
+          0.3698
+        ]
+      },
+      "uv_charts": 10,
+      "uv_stretch": 1.1743
+    },
+    {
+      "name": "flaps",
+      "path": "rig_troll/flaps",
+      "triangles": 600,
+      "color": {
+        "name": "cloth",
+        "hex": "#6b4a2e"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.2002,
+          0.9098,
+          -0.295
+        ],
+        "max": [
+          0.2002,
+          1.2102,
+          0.365
+        ]
+      },
+      "uv_charts": 12,
+      "uv_stretch": 1.0686
+    },
+    {
+      "name": "club",
+      "path": "rig_troll/club",
+      "triangles": 1400,
+      "color": {
+        "name": "wood",
+        "hex": "#5e4128"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -1.7478,
+          1.6744,
+          -0.1552
+        ],
+        "max": [
+          -0.9116,
+          1.9051,
+          0.7301
+        ]
+      },
+      "uv_charts": 53,
+      "uv_stretch": 1.4114
+    },
+    {
+      "name": "eye_l",
+      "path": "rig_troll/eye_l",
+      "triangles": 80,
+      "color": {
+        "name": "eye",
+        "hex": "#e0c040"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.0499,
+          2.1595,
+          0.2352
+        ],
+        "max": [
+          0.1101,
+          2.2197,
+          0.2958
+        ]
+      },
+      "uv_charts": 9,
+      "uv_stretch": 1.2943
+    },
+    {
+      "name": "eye_r",
+      "path": "rig_troll/eye_r",
+      "triangles": 80,
+      "color": {
+        "name": "eye",
+        "hex": "#e0c040"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.1101,
+          2.1595,
+          0.2352
+        ],
+        "max": [
+          -0.0499,
+          2.2197,
+          0.2958
+        ]
+      },
+      "uv_charts": 9,
+      "uv_stretch": 1.2943
+    }
+  ],
+  "joints": [],
+  "sockets": [],
+  "textures": [],
+  "texture_bytes": 196388,
+  "clips": [
+    {
+      "name": "idle",
+      "seconds": 3.4709,
+      "keys": 84,
+      "loop": true,
+      "below_ground_m": 0.0061,
+      "foot_slide_m": null,
+      "loop_diff_deg": 0.0,
+      "loop_diff_m": 0.0,
+      "floating_clusters": 1
+    },
+    {
+      "name": "walk",
+      "seconds": 1.5096,
+      "keys": 37,
+      "loop": true,
+      "below_ground_m": 0.0065,
+      "foot_slide_m": null,
+      "loop_diff_deg": 0.0,
+      "loop_diff_m": 0.0,
+      "floating_clusters": 1
+    },
+    {
+      "name": "run",
+      "seconds": 0.9056,
+      "keys": 25,
+      "loop": true,
+      "below_ground_m": 0.0078,
+      "foot_slide_m": null,
+      "loop_diff_deg": 0.0,
+      "loop_diff_m": 0.0,
+      "floating_clusters": 1
+    },
+    {
+      "name": "jump",
+      "seconds": 1.627,
+      "keys": 40,
+      "loop": false,
+      "below_ground_m": 0.0091,
+      "foot_slide_m": null,
+      "loop_diff_deg": 0.0,
+      "loop_diff_m": 0.0,
+      "floating_clusters": 1
+    },
+    {
+      "name": "crouch",
+      "seconds": 2.6032,
+      "keys": 63,
+      "loop": true,
+      "below_ground_m": 0.0043,
+      "foot_slide_m": null,
+      "loop_diff_deg": 0.0,
+      "loop_diff_m": 0.0,
+      "floating_clusters": 1
+    },
+    {
+      "name": "attack",
+      "seconds": 1.4389,
+      "keys": 36,
+      "loop": false,
+      "below_ground_m": 0.0062,
+      "foot_slide_m": null,
+      "loop_diff_deg": 0.0,
+      "loop_diff_m": 0.0,
+      "floating_clusters": 1
+    },
+    {
+      "name": "hit",
+      "seconds": 0.6725,
+      "keys": 17,
+      "loop": false,
+      "below_ground_m": 0.0072,
+      "foot_slide_m": null,
+      "loop_diff_deg": 0.0,
+      "loop_diff_m": 0.0,
+      "floating_clusters": 1
+    },
+    {
+      "name": "die",
+      "seconds": 2.8201,
+      "keys": 69,
+      "loop": false,
+      "below_ground_m": 0.0,
+      "foot_slide_m": null,
+      "loop_diff_deg": 0.0,
+      "loop_diff_m": 0.0,
+      "floating_clusters": 1
+    },
+    {
+      "name": "sit",
+      "seconds": 1.9524,
+      "keys": 48,
+      "loop": false,
+      "below_ground_m": 0.0,
+      "foot_slide_m": null,
+      "loop_diff_deg": 0.0,
+      "loop_diff_m": 0.0,
+      "floating_clusters": 1
+    },
+    {
+      "name": "wave",
+      "seconds": 1.7354,
+      "keys": 43,
+      "loop": true,
+      "below_ground_m": 0.0061,
+      "foot_slide_m": null,
+      "loop_diff_deg": 0.0,
+      "loop_diff_m": 0.0,
+      "floating_clusters": 1
+    }
+  ],
+  "library": [],
+  "errors": [],
+  "warnings": [],
+  "files": {
+    "report": "report.json",
+    "sheet": "sheet.png"
+  },
+  "timings_ms": {
+    "script": 1678.0995,
+    "mesh": 4490.2532,
+    "bake": 1317.4883,
+    "bake_stages": {
+      "atlas": 147.7821,
+      "bvh": 2.6619,
+      "edges": 46.3412,
+      "raster": 45.9076,
+      "bake_from_bvh": 22.4747,
+      "masks": 866.5142,
+      "compose": 130.9814,
+      "dilate": 20.1212,
+      "encode": 23.1677
+    },
+    "render": 2528.1059,
+    "render_tiles": {
+      "view": 468.7952,
+      "front left": 299.2699,
+      "front": 205.5442,
+      "left": 166.2566,
+      "back right": 317.0231,
+      "top": 328.9604,
+      "parts": 18.2623,
+      "maps": 2.719,
+      "atlas": 114.2246,
+      "film idle": 186.691,
+      "film walk": 180.383,
+      "film run": 193.458,
+      "film jump": 172.3201,
+      "film crouch": 184.0481,
+      "film attack": 168.7219,
+      "film hit": 177.1006,
+      "film die": 268.3059,
+      "film sit": 167.8576,
+      "film wave": 192.0035
+    },
+    "encode": 24.1275,
+    "export": 19.4157,
+    "total": 10104.5526
+  },
+  "rig": {
+    "skeletons": [
+      {
+        "name": "troll_rig",
+        "root": "Root",
+        "bones": [
+          "Root",
+          "Hips",
+          "Spine",
+          "Chest",
+          "UpperChest",
+          "Neck",
+          "Head",
+          "LeftShoulder",
+          "LeftUpperArm",
+          "LeftLowerArm",
+          "LeftHand",
+          "LeftUpperLeg",
+          "LeftLowerLeg",
+          "LeftFoot",
+          "LeftToes",
+          "RightShoulder",
+          "RightUpperArm",
+          "RightLowerArm",
+          "RightHand",
+          "RightUpperLeg",
+          "RightLowerLeg",
+          "RightFoot",
+          "RightToes"
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "part": "body",
+        "binding": "auto",
+        "bones": {
+          "Chest": 0.3794,
+          "Head": 1.0,
+          "Hips": 0.203,
+          "LeftFoot": 0.8971,
+          "LeftHand": 1.0,
+          "LeftLowerArm": 0.7347,
+          "LeftLowerLeg": 0.6819,
+          "LeftShoulder": 0.4396,
+          "LeftToes": 0.9557,
+          "LeftUpperArm": 0.8042,
+          "LeftUpperLeg": 0.8127,
+          "Neck": 0.457,
+          "RightFoot": 0.8968,
+          "RightHand": 1.0,
+          "RightLowerArm": 0.7355,
+          "RightLowerLeg": 0.6824,
+          "RightShoulder": 0.4381,
+          "RightToes": 0.956,
+          "RightUpperArm": 0.8041,
+          "RightUpperLeg": 0.8095,
+          "Spine": 0.323,
+          "UpperChest": 0.4798
+        }
+      },
+      {
+        "part": "belt",
+        "binding": "on_bone",
+        "bone": "Hips"
+      },
+      {
+        "part": "flaps",
+        "binding": "on_bone",
+        "bone": "Hips"
+      },
+      {
+        "part": "club",
+        "binding": "on_bone",
+        "bone": "RightHand"
+      },
+      {
+        "part": "eye_l",
+        "binding": "on_bone",
+        "bone": "Head"
+      },
+      {
+        "part": "eye_r",
+        "binding": "on_bone",
+        "bone": "Head"
+      }
+    ],
+    "clips": [
+      {
+        "clip": "idle",
+        "moving_bones": [
+          {
+            "bone": "Hips",
+            "max_angle_deg": 1.1998,
+            "max_move_m": 0.0329
+          },
+          {
+            "bone": "Spine",
+            "max_angle_deg": 2.7121
+          },
+          {
+            "bone": "Chest",
+            "max_angle_deg": 3.1641
+          },
+          {
+            "bone": "UpperChest",
+            "max_angle_deg": 3.1641
+          },
+          {
+            "bone": "Neck",
+            "max_angle_deg": 1.4983
+          },
+          {
+            "bone": "Head",
+            "max_angle_deg": 2.2474
+          },
+          {
+            "bone": "LeftShoulder",
+            "max_angle_deg": 1.4997
+          },
+          {
+            "bone": "LeftUpperArm",
+            "max_angle_deg": 72.5354
+          },
+          {
+            "bone": "LeftLowerArm",
+            "max_angle_deg": 11.2562
+          },
+          {
+            "bone": "LeftUpperLeg",
+            "max_angle_deg": 19.6864
+          },
+          {
+            "bone": "LeftLowerLeg",
+            "max_angle_deg": 22.9527
+          },
+          {
+            "bone": "LeftFoot",
+            "max_angle_deg": 19.9295
+          },
+          {
+            "bone": "RightShoulder",
+            "max_angle_deg": 1.4997
+          },
+          {
+            "bone": "RightUpperArm",
+            "max_angle_deg": 72.5354
+          },
+          {
+            "bone": "RightLowerArm",
+            "max_angle_deg": 11.2562
+          },
+          {
+            "bone": "RightUpperLeg",
+            "max_angle_deg": 19.6864
+          },
+          {
+            "bone": "RightLowerLeg",
+            "max_angle_deg": 22.9527
+          },
+          {
+            "bone": "RightFoot",
+            "max_angle_deg": 19.9295
+          }
+        ]
+      },
+      {
+        "clip": "walk",
+        "moving_bones": [
+          {
+            "bone": "Hips",
+            "max_angle_deg": 7.8263,
+            "max_move_m": 0.0966
+          },
+          {
+            "bone": "Spine",
+            "max_angle_deg": 2.9521
+          },
+          {
+            "bone": "Chest",
+            "max_angle_deg": 3.4424
+          },
+          {
+            "bone": "UpperChest",
+            "max_angle_deg": 3.4424
+          },
+          {
+            "bone": "Neck",
+            "max_angle_deg": 1.9241
+          },
+          {
+            "bone": "Head",
+            "max_angle_deg": 2.8841
+          },
+          {
+            "bone": "LeftUpperArm",
+            "max_angle_deg": 73.014
+          },
+          {
+            "bone": "LeftLowerArm",
+            "max_angle_deg": 31.415
+          },
+          {
+            "bone": "LeftUpperLeg",
+            "max_angle_deg": 52.6624
+          },
+          {
+            "bone": "LeftLowerLeg",
+            "max_angle_deg": 73.6605
+          },
+          {
+            "bone": "LeftFoot",
+            "max_angle_deg": 32.2439
+          },
+          {
+            "bone": "LeftToes",
+            "max_angle_deg": 35.0348
+          },
+          {
+            "bone": "RightUpperArm",
+            "max_angle_deg": 73.014
+          },
+          {
+            "bone": "RightLowerArm",
+            "max_angle_deg": 31.415
+          },
+          {
+            "bone": "RightUpperLeg",
+            "max_angle_deg": 52.6624
+          },
+          {
+            "bone": "RightLowerLeg",
+            "max_angle_deg": 73.6605
+          },
+          {
+            "bone": "RightFoot",
+            "max_angle_deg": 32.2439
+          },
+          {
+            "bone": "RightToes",
+            "max_angle_deg": 35.0348
+          }
+        ]
+      },
+      {
+        "clip": "run",
+        "moving_bones": [
+          {
+            "bone": "Hips",
+            "max_angle_deg": 8.2728,
+            "max_move_m": 0.1413
+          },
+          {
+            "bone": "Spine",
+            "max_angle_deg": 3.7592
+          },
+          {
+            "bone": "Chest",
+            "max_angle_deg": 4.3861
+          },
+          {
+            "bone": "UpperChest",
+            "max_angle_deg": 4.3861
+          },
+          {
+            "bone": "Neck",
+            "max_angle_deg": 2.5408
+          },
+          {
+            "bone": "Head",
+            "max_angle_deg": 3.8117
+          },
+          {
+            "bone": "LeftUpperArm",
+            "max_angle_deg": 78.7992
+          },
+          {
+            "bone": "LeftLowerArm",
+            "max_angle_deg": 89.3556
+          },
+          {
+            "bone": "LeftUpperLeg",
+            "max_angle_deg": 68.3949
+          },
+          {
+            "bone": "LeftLowerLeg",
+            "max_angle_deg": 104.0254
+          },
+          {
+            "bone": "LeftFoot",
+            "max_angle_deg": 36.1176
+          },
+          {
+            "bone": "LeftToes",
+            "max_angle_deg": 43.5
+          },
+          {
+            "bone": "RightUpperArm",
+            "max_angle_deg": 78.7992
+          },
+          {
+            "bone": "RightLowerArm",
+            "max_angle_deg": 89.3556
+          },
+          {
+            "bone": "RightUpperLeg",
+            "max_angle_deg": 68.3949
+          },
+          {
+            "bone": "RightLowerLeg",
+            "max_angle_deg": 104.0254
+          },
+          {
+            "bone": "RightFoot",
+            "max_angle_deg": 36.1176
+          },
+          {
+            "bone": "RightToes",
+            "max_angle_deg": 43.5
+          }
+        ]
+      },
+      {
+        "clip": "jump",
+        "moving_bones": [
+          {
+            "bone": "Hips",
+            "max_angle_deg": 7.9957,
+            "max_move_m": 0.3272
+          },
+          {
+            "bone": "Spine",
+            "max_angle_deg": 8.8316
+          },
+          {
+            "bone": "Chest",
+            "max_angle_deg": 10.3036
+          },
+          {
+            "bone": "UpperChest",
+            "max_angle_deg": 10.3036
+          },
+          {
+            "bone": "Neck",
+            "max_angle_deg": 5.8622
+          },
+          {
+            "bone": "Head",
+            "max_angle_deg": 8.7933
+          },
+          {
+            "bone": "LeftUpperArm",
+            "max_angle_deg": 153.5132
+          },
+          {
+            "bone": "LeftLowerArm",
+            "max_angle_deg": 28.8561
+          },
+          {
+            "bone": "LeftUpperLeg",
+            "max_angle_deg": 57.7731
+          },
+          {
+            "bone": "LeftLowerLeg",
+            "max_angle_deg": 90.1456
+          },
+          {
+            "bone": "LeftFoot",
+            "max_angle_deg": 45.326
+          },
+          {
+            "bone": "RightUpperArm",
+            "max_angle_deg": 153.5132
+          },
+          {
+            "bone": "RightLowerArm",
+            "max_angle_deg": 28.8561
+          },
+          {
+            "bone": "RightUpperLeg",
+            "max_angle_deg": 57.7731
+          },
+          {
+            "bone": "RightLowerLeg",
+            "max_angle_deg": 90.1456
+          },
+          {
+            "bone": "RightFoot",
+            "max_angle_deg": 45.326
+          }
+        ]
+      },
+      {
+        "clip": "crouch",
+        "moving_bones": [
+          {
+            "bone": "Hips",
+            "max_angle_deg": 0.0,
+            "max_move_m": 0.3399
+          },
+          {
+            "bone": "Spine",
+            "max_angle_deg": 7.7992
+          },
+          {
+            "bone": "Chest",
+            "max_angle_deg": 9.0991
+          },
+          {
+            "bone": "UpperChest",
+            "max_angle_deg": 9.0991
+          },
+          {
+            "bone": "Neck",
+            "max_angle_deg": 7.2989
+          },
+          {
+            "bone": "Head",
+            "max_angle_deg": 10.9482
+          },
+          {
+            "bone": "LeftUpperArm",
+            "max_angle_deg": 70.3435
+          },
+          {
+            "bone": "LeftLowerArm",
+            "max_angle_deg": 41.8524
+          },
+          {
+            "bone": "LeftUpperLeg",
+            "max_angle_deg": 52.6592
+          },
+          {
+            "bone": "LeftLowerLeg",
+            "max_angle_deg": 91.5725
+          },
+          {
+            "bone": "LeftFoot",
+            "max_angle_deg": 44.1808
+          },
+          {
+            "bone": "RightUpperArm",
+            "max_angle_deg": 70.3435
+          },
+          {
+            "bone": "RightLowerArm",
+            "max_angle_deg": 41.8524
+          },
+          {
+            "bone": "RightUpperLeg",
+            "max_angle_deg": 52.6592
+          },
+          {
+            "bone": "RightLowerLeg",
+            "max_angle_deg": 91.5725
+          },
+          {
+            "bone": "RightFoot",
+            "max_angle_deg": 44.1808
+          }
+        ]
+      },
+      {
+        "clip": "attack",
+        "moving_bones": [
+          {
+            "bone": "Hips",
+            "max_angle_deg": 16.1128,
+            "max_move_m": 0.1524
+          },
+          {
+            "bone": "Spine",
+            "max_angle_deg": 11.4033
+          },
+          {
+            "bone": "Chest",
+            "max_angle_deg": 13.3019
+          },
+          {
+            "bone": "UpperChest",
+            "max_angle_deg": 13.3019
+          },
+          {
+            "bone": "Neck",
+            "max_angle_deg": 5.9275
+          },
+          {
+            "bone": "Head",
+            "max_angle_deg": 8.8901
+          },
+          {
+            "bone": "LeftUpperArm",
+            "max_angle_deg": 71.0639
+          },
+          {
+            "bone": "LeftLowerArm",
+            "max_angle_deg": 33.8335
+          },
+          {
+            "bone": "LeftUpperLeg",
+            "max_angle_deg": 42.9597
+          },
+          {
+            "bone": "LeftLowerLeg",
+            "max_angle_deg": 56.0745
+          },
+          {
+            "bone": "LeftFoot",
+            "max_angle_deg": 33.5528
+          },
+          {
+            "bone": "RightUpperArm",
+            "max_angle_deg": 177.0378
+          },
+          {
+            "bone": "RightLowerArm",
+            "max_angle_deg": 88.7783
+          },
+          {
+            "bone": "RightUpperLeg",
+            "max_angle_deg": 34.477
+          },
+          {
+            "bone": "RightLowerLeg",
+            "max_angle_deg": 55.1045
+          },
+          {
+            "bone": "RightFoot",
+            "max_angle_deg": 39.7696
+          }
+        ]
+      },
+      {
+        "clip": "hit",
+        "moving_bones": [
+          {
+            "bone": "Hips",
+            "max_angle_deg": 8.4417,
+            "max_move_m": 0.1006
+          },
+          {
+            "bone": "Spine",
+            "max_angle_deg": 3.3349
+          },
+          {
+            "bone": "Chest",
+            "max_angle_deg": 3.8934
+          },
+          {
+            "bone": "UpperChest",
+            "max_angle_deg": 3.8934
+          },
+          {
+            "bone": "Neck",
+            "max_angle_deg": 7.3679
+          },
+          {
+            "bone": "Head",
+            "max_angle_deg": 11.0504
+          },
+          {
+            "bone": "LeftUpperArm",
+            "max_angle_deg": 71.0639
+          },
+          {
+            "bone": "LeftLowerArm",
+            "max_angle_deg": 28.7826
+          },
+          {
+            "bone": "LeftUpperLeg",
+            "max_angle_deg": 25.8595
+          },
+          {
+            "bone": "LeftLowerLeg",
+            "max_angle_deg": 40.8849
+          },
+          {
+            "bone": "LeftFoot",
+            "max_angle_deg": 21.4432
+          },
+          {
+            "bone": "RightUpperArm",
+            "max_angle_deg": 71.0639
+          },
+          {
+            "bone": "RightLowerArm",
+            "max_angle_deg": 28.7826
+          },
+          {
+            "bone": "RightUpperLeg",
+            "max_angle_deg": 22.6657
+          },
+          {
+            "bone": "RightLowerLeg",
+            "max_angle_deg": 41.1101
+          },
+          {
+            "bone": "RightFoot",
+            "max_angle_deg": 27.8028
+          }
+        ]
+      },
+      {
+        "clip": "die",
+        "moving_bones": [
+          {
+            "bone": "Root",
+            "max_angle_deg": 0.0,
+            "max_move_m": 0.312
+          },
+          {
+            "bone": "Hips",
+            "max_angle_deg": 90.0,
+            "max_move_m": 1.1353
+          },
+          {
+            "bone": "Spine",
+            "max_angle_deg": 9.0308
+          },
+          {
+            "bone": "Chest",
+            "max_angle_deg": 10.5358
+          },
+          {
+            "bone": "UpperChest",
+            "max_angle_deg": 10.5358
+          },
+          {
+            "bone": "Neck",
+            "max_angle_deg": 13.8092
+          },
+          {
+            "bone": "Head",
+            "max_angle_deg": 20.7119
+          },
+          {
+            "bone": "LeftUpperArm",
+            "max_angle_deg": 71.0639
+          },
+          {
+            "bone": "LeftLowerArm",
+            "max_angle_deg": 28.8562
+          },
+          {
+            "bone": "LeftUpperLeg",
+            "max_angle_deg": 143.313
+          },
+          {
+            "bone": "LeftLowerLeg",
+            "max_angle_deg": 129.0788
+          },
+          {
+            "bone": "LeftFoot",
+            "max_angle_deg": 54.0796
+          },
+          {
+            "bone": "RightUpperArm",
+            "max_angle_deg": 71.0639
+          },
+          {
+            "bone": "RightLowerArm",
+            "max_angle_deg": 28.8562
+          },
+          {
+            "bone": "RightUpperLeg",
+            "max_angle_deg": 143.313
+          },
+          {
+            "bone": "RightLowerLeg",
+            "max_angle_deg": 130.4804
+          },
+          {
+            "bone": "RightFoot",
+            "max_angle_deg": 54.0796
+          }
+        ]
+      },
+      {
+        "clip": "sit",
+        "moving_bones": [
+          {
+            "bone": "Root",
+            "max_angle_deg": 0.0,
+            "max_move_m": 0.203
+          },
+          {
+            "bone": "Hips",
+            "max_angle_deg": 22.0,
+            "max_move_m": 1.1353
+          },
+          {
+            "bone": "Spine",
+            "max_angle_deg": 10.0499
+          },
+          {
+            "bone": "Chest",
+            "max_angle_deg": 11.7249
+          },
+          {
+            "bone": "UpperChest",
+            "max_angle_deg": 11.7249
+          },
+          {
+            "bone": "Neck",
+            "max_angle_deg": 5.8799
+          },
+          {
+            "bone": "Head",
+            "max_angle_deg": 8.8199
+          },
+          {
+            "bone": "LeftUpperArm",
+            "max_angle_deg": 93.4377
+          },
+          {
+            "bone": "LeftLowerArm",
+            "max_angle_deg": 31.8562
+          },
+          {
+            "bone": "LeftUpperLeg",
+            "max_angle_deg": 157.4908
+          },
+          {
+            "bone": "LeftLowerLeg",
+            "max_angle_deg": 127.5929
+          },
+          {
+            "bone": "LeftFoot",
+            "max_angle_deg": 97.1216
+          },
+          {
+            "bone": "RightUpperArm",
+            "max_angle_deg": 93.4377
+          },
+          {
+            "bone": "RightLowerArm",
+            "max_angle_deg": 31.8562
+          },
+          {
+            "bone": "RightUpperLeg",
+            "max_angle_deg": 157.4908
+          },
+          {
+            "bone": "RightLowerLeg",
+            "max_angle_deg": 127.5929
+          },
+          {
+            "bone": "RightFoot",
+            "max_angle_deg": 97.1216
+          }
+        ]
+      },
+      {
+        "clip": "wave",
+        "moving_bones": [
+          {
+            "bone": "Hips",
+            "max_angle_deg": 0.0,
+            "max_move_m": 0.0279
+          },
+          {
+            "bone": "Spine",
+            "max_angle_deg": 2.0397
+          },
+          {
+            "bone": "Chest",
+            "max_angle_deg": 2.3796
+          },
+          {
+            "bone": "UpperChest",
+            "max_angle_deg": 2.3796
+          },
+          {
+            "bone": "Neck",
+            "max_angle_deg": 3.9363
+          },
+          {
+            "bone": "Head",
+            "max_angle_deg": 5.9176
+          },
+          {
+            "bone": "LeftUpperArm",
+            "max_angle_deg": 71.0639
+          },
+          {
+            "bone": "LeftLowerArm",
+            "max_angle_deg": 11.2562
+          },
+          {
+            "bone": "LeftUpperLeg",
+            "max_angle_deg": 18.7915
+          },
+          {
+            "bone": "LeftLowerLeg",
+            "max_angle_deg": 19.7037
+          },
+          {
+            "bone": "LeftFoot",
+            "max_angle_deg": 18.9568
+          },
+          {
+            "bone": "RightUpperArm",
+            "max_angle_deg": 93.3984
+          },
+          {
+            "bone": "RightLowerArm",
+            "max_angle_deg": 81.8059
+          },
+          {
+            "bone": "RightHand",
+            "max_angle_deg": 7.9776
+          },
+          {
+            "bone": "RightUpperLeg",
+            "max_angle_deg": 18.7915
+          },
+          {
+            "bone": "RightLowerLeg",
+            "max_angle_deg": 19.7037
+          },
+          {
+            "bone": "RightFoot",
+            "max_angle_deg": 18.9568
+          }
+        ]
+      }
+    ]
+  },
+  "style": "painted",
+  "atlas": {
+    "size": 1024,
+    "charts": 292,
+    "shared_groups": 0,
+    "packing_efficiency": 0.7875,
+    "texel_density_ppm": 179.48,
+    "gutter_px": 6,
+    "base_color_bytes": 196388,
+    "orm_bytes": 0,
+    "normal_bytes": 0,
+    "total_bytes": 196388
+  },
+  "look": {
+    "preset": "painted",
+    "broad": {},
+    "dials": {
+      "detail": 0.25,
+      "light": 1.0,
+      "bands": 0.0,
+      "band_softness": 0.0,
+      "outline": 0.0,
+      "strokes": 0.5,
+      "edges": 0.6,
+      "warmth": 0.5,
+      "rim": 0.0,
+      "shadow_amount": 0.0,
+      "shadow": "#3a4a6a",
+      "saturation": 0.5,
+      "contrast": 0.5,
+      "value": 0.5,
+      "gloss": 0.0,
+      "rounding": 0.003,
+      "simplify": 0.0,
+      "weathering": 0.0,
+      "wetness": 0.0,
+      "snow": 0.0,
+      "moss": 0.0,
+      "dust": 0.0,
+      "variation": 0.0,
+      "crevices": 0.0,
+      "top_light": 0.0,
+      "highlights": 0.0,
+      "harmony": 0.0,
+      "key": "#6c8ea8",
+      "posterize": 0.0,
+      "inner_lines": 0.0,
+      "line_color": 0.0,
+      "line_hand": 0.0,
+      "light_dir": "up left front",
+      "outline_color": "#1d1b22"
+    }
+  },
+  "look_measured": {
+    "mean_saturation": 0.3426,
+    "value_contrast": 0.4353,
+    "outline_width_px": 0.0,
+    "crevice_darkness": 0.5128,
+    "gloss": 0.32
+  },
+  "engine": "2026.12.06.13"
+}

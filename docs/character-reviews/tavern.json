@@ -1,0 +1,14 @@
+{
+  "captures": {
+    "frame-0000.png": "9d161aad7927202177c394a1d3a5442bc8596ccd150f2d835b69824f2864b4ad",
+    "frame-0900.png": "e4766f8fe14dd79181a59ffee1dded21262b133386300690265cf7da79735a5d",
+    "frame-17999.png": "4caf984cf68bb975c878854b0000365835964dbf180018706d24705f87a70d75"
+  },
+  "motion_sha256": "a4e0006091685f823b1b229f709db93d1bbee1a14f2e66211f4a9e8e446a3331",
+  "normal_speed": "In both mirrored routes the view opens on the rain and follows the central aisle to Liv. She partly hides the handoff. The camera tilts down, looks along both sides of the bar, backs out and re-enters. In the separate 24-second tape a passer-by interrupts the approach before the sidestep and later dialogue close-up.",
+  "slow_motion": "Around frames 295–390 the free camera sweeps past Ivar and Liv to the musician. Ownership changes at frame 360 while the camera is turning. The dedicated takes resolve the grip. The repeated exterior checkpoints show the door and rain. Inspect the film interior with examples/hart-inspect.py.",
+  "failure_case": "Clear the pending offer on the reload at tick 700 or reset the line cursor during a choice. The restored copy must compare against the uninterrupted state on every tick. The independent keyboard tape also requires the second transfer to stay cancelled.",
+  "reuse": "The window, player recording and both directed takes share Game::step. Night Crossing uses the underlying portable jobs, dialogue, contact and handoff state.",
+  "limitations": "This is automated free-camera input with two alternating routes repeated ten times. Visual review used sampled frames and slow-motion sequences. There was no independent ten-minute human playtest. The native window and recorded film have different caption overlays.",
+  "open_issues": []
+}

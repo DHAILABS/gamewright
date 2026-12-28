@@ -1,0 +1,11 @@
+/target
+/out
+/.venv
+__pycache__/
+*.pyc
+*.pyo
+*.so
+*.pyd
+.pytest_cache/
+*_check.png
+*_check.jpg

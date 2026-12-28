@@ -1,0 +1,8 @@
+[workspace]
+[package]
+name = "gw-devices"
+edition = "2024"
+version = "0.3.0"
+publish = false
+[dependencies]
+libloading = "0.8"

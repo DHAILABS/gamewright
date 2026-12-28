@@ -1,0 +1,18 @@
+[workspace]
+
+[package]
+name = "night-crossing"
+edition = "2024"
+version = "0.1.0"
+publish = false
+
+[dependencies]
+gw-scene = { path = "../../crates/scene" }
+glam = { version = "0.30", features = ["serde"] }
+serde_json = "1"
+
+[profile.dev]
+debug = 0
+
+[profile.dev.package.gw-scene]
+opt-level = 2

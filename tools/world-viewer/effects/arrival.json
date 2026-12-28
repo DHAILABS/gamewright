@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "layers": [
+    {
+      "burst": 36, "spread": 0.58,
+      "velocity": [0, 1.75, 0], "scatter": 0.46, "acceleration": [0, -0.6, 0],
+      "life": 0.95, "radius": [0.074, 0.009], "color": [2, 0.71, 0.15, 1]
+    },
+    {
+      "delay": 0.09, "burst": 12, "rate": 54, "duration": 0.42, "spread": 0.48,
+      "velocity": [0, 1.4, 0], "scatter": 0.21,
+      "life": 1.36, "radius": [0.045, 0.012], "color": [0.58, 0.87, 1.4, 0.9]
+    },
+    {
+      "delay": 0.04, "burst": 12, "spread": 0.32, "velocity": [0, 0.52, 0], "scatter": 0.13,
+      "life": 0.69, "radius": [0.18, 0.42], "color": [1, 0.47, 0.09, 0.11]
+    }
+  ]
+}

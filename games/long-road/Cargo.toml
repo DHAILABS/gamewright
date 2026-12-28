@@ -1,0 +1,33 @@
+[workspace]
+
+[package]
+name = "long-road"
+version = "0.1.0-alpha.1"
+edition = "2024"
+publish = false
+
+[dependencies]
+world-viewer = { path = "../../tools/world-viewer" }
+gamewright = { path = "../../crates/gamewright" }
+gw-scene = { path = "../../crates/scene" }
+gw-physics = { path = "../../crates/physics" }
+gw-assets = { path = "../../crates/assets" }
+gw-audio = { path = "../../crates/audio" }
+gw-replica = { path = "../../crates/replica" }
+anyhow = "1"
+glam = "0.30"
+serde = {version="1", features=["derive"]}
+serde_json = "1"
+wgpu = "24"
+winit = "0.30"
+
+[profile.dev]
+debug = 0
+[profile.dev.package.png]
+opt-level = 3
+[profile.dev.package.flate2]
+opt-level = 3
+[profile.dev.package.miniz_oxide]
+opt-level = 3
+[profile.dev.package.sha2]
+opt-level = 3

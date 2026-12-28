@@ -1,0 +1,14 @@
+{"inputs": [
+  {"from": 1, "to": 40, "keys": ["up"]},
+  {"from": 41, "to": 64, "keys": ["right"]},
+  {"from": 65, "to": 144, "keys": ["down"]},
+  {"from": 145, "to": 228, "keys": ["right"]},
+  {"from": 229, "to": 302, "keys": ["up"]},
+  {"from": 303, "to": 322, "keys": ["left"]},
+  {"from": 323, "to": 374, "keys": ["right"]},
+  {"from": 375, "to": 448, "keys": ["down"]},
+  {"from": 449, "to": 475, "keys": ["right"]},
+  {"from": 476, "to": 558, "keys": ["up"]},
+  {"from": 559, "to": 576, "keys": ["right"]}
+ ],
+ "observe": [0, 63, 64, 203, 204, 319, 320, 464, 465, 574, 575, 600]}

@@ -1,0 +1,237 @@
+{
+  "version": 1,
+  "unit": 1,
+  "palette": {
+    "stone": [
+      0.36,
+      0.39,
+      0.4
+    ]
+  },
+  "parts": {
+    "stonework": [
+      {
+        "op": "mark",
+        "id": "plate",
+        "kind": "model:slab",
+        "at": [
+          1.5,
+          0,
+          1.5
+        ]
+      }
+    ]
+  },
+  "steps": [
+    {
+      "op": "add",
+      "min": [
+        -2,
+        -1,
+        -1
+      ],
+      "max": [
+        3,
+        0,
+        2
+      ],
+      "paint": "stone"
+    },
+    {
+      "op": "mark",
+      "id": "landing",
+      "kind": "entry",
+      "at": [
+        -1.5,
+        0,
+        -0.5
+      ]
+    },
+    {
+      "op": "mark",
+      "id": "arrival-2",
+      "kind": "entry",
+      "at": [
+        -0.5,
+        0,
+        -0.5
+      ]
+    },
+    {
+      "op": "mark",
+      "id": "arrival-3",
+      "kind": "entry",
+      "at": [
+        -1.5,
+        0,
+        0.5
+      ]
+    },
+    {
+      "op": "mark",
+      "id": "arrival-4",
+      "kind": "entry",
+      "at": [
+        -0.5,
+        0,
+        0.5
+      ]
+    },
+    {
+      "op": "mark",
+      "id": "arrival-5",
+      "kind": "entry",
+      "at": [
+        -1.5,
+        0,
+        1.5
+      ]
+    },
+    {
+      "op": "mark",
+      "id": "out",
+      "kind": "exit",
+      "at": [
+        2.5,
+        0,
+        1.5
+      ]
+    },
+    {
+      "op": "mark",
+      "id": "north-home",
+      "kind": "slot",
+      "at": [
+        -0.5,
+        0,
+        1.5
+      ]
+    },
+    {
+      "op": "mark",
+      "id": "east-home",
+      "kind": "slot",
+      "at": [
+        2.5,
+        0,
+        -0.5
+      ]
+    },
+    {
+      "op": "mark",
+      "id": "way-west",
+      "kind": "waypoint",
+      "at": [
+        -0.5,
+        0,
+        0.5
+      ]
+    },
+    {
+      "op": "mark",
+      "id": "way-east",
+      "kind": "waypoint",
+      "at": [
+        1.5,
+        0,
+        0.5
+      ]
+    },
+    {
+      "op": "mark",
+      "id": "gap",
+      "kind": "crossing",
+      "at": [
+        0.0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "op": "mark",
+      "id": "tablet",
+      "kind": "quest",
+      "at": [
+        1.5,
+        0,
+        1.5
+      ]
+    },
+    {
+      "op": "mark",
+      "id": "post",
+      "kind": "landmark",
+      "at": [
+        1.5,
+        0,
+        -0.5
+      ]
+    },
+    {
+      "op": "mark",
+      "id": "west",
+      "kind": "area",
+      "at": [
+        -1.5,
+        0,
+        0.5
+      ]
+    },
+    {
+      "op": "mark",
+      "id": "east",
+      "kind": "area",
+      "at": [
+        0.5,
+        0,
+        0.5
+      ]
+    },
+    {
+      "op": "mark",
+      "id": "lower-cut",
+      "kind": "area",
+      "at": [
+        -0.5,
+        0,
+        0.5
+      ]
+    },
+    {
+      "op": "mark",
+      "id": "upper-cut",
+      "kind": "area",
+      "at": [
+        1.5,
+        0,
+        0.5
+      ]
+    },
+    {
+      "op": "place",
+      "id": "reading",
+      "part": "stonework",
+      "at": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "op": "place",
+      "id": "spare",
+      "part": "stonework",
+      "at": [
+        -2,
+        0,
+        -1
+      ]
+    }
+  ],
+  "models": {
+    "slab": {
+      "path": "stone.gltf",
+      "solid": false
+    }
+  }
+}

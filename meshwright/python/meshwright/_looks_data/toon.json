@@ -1,0 +1,49 @@
+{
+  "name": "toon",
+  "labels": [
+    "toon",
+    "cel",
+    "cel-shaded",
+    "cartoon",
+    "anime",
+    "comic",
+    "ink",
+    "outlined",
+    "stylized"
+  ],
+  "description": "Crisp three-band cel shading with black ink outlines, rim light, cool shadows, and simplified fine details.",
+  "good_for": "Cartoon, anime, comic-book, and bold stylized worlds with clear silhouettes.",
+  "preset": "toon",
+  "dials": {
+    "detail": 0.0,
+    "light": 0.0,
+    "bands": 3.0,
+    "band_softness": 0.08,
+    "outline": 0.5,
+    "strokes": 0.0,
+    "edges": 0.0,
+    "warmth": 0.0,
+    "rim": 0.3,
+    "shadow_amount": 0.35,
+    "shadow": "#3a4a6a",
+    "saturation": 0.5,
+    "contrast": 0.5,
+    "value": 0.5,
+    "gloss": 0.0,
+    "rounding": 0.0,
+    "simplify": 0.5,
+    "light_dir": "up left front",
+    "outline_color": "#1d1b22"
+  },
+  "look_measured": {
+    "mean_saturation": 0.2577,
+    "value_contrast": 0.5898,
+    "outline_width_px": 2.4992,
+    "crevice_darkness": 0.5034,
+    "gloss": 0.28
+  },
+  "pictures": {
+    "probe": "pictures/toon_probe.png",
+    "chest": "pictures/toon_chest.png"
+  }
+}

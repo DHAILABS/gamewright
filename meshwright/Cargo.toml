@@ -1,0 +1,14 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/meshwright-core",
+    "crates/meshwright-py",
+]
+default-members = ["crates/meshwright-core"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+
+[profile.dev]
+opt-level = 2

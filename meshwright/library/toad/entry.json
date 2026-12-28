@@ -1,0 +1,50 @@
+{
+  "name": "toad",
+  "kind": "asset",
+  "description": "Warty toad sitting on a subdivided woodland mushroom with blended limbs, splayed toes, bumpy skin, cap spots lying on the cap, and an idle clip whose throat swells with a morph.",
+  "tags": [
+    "toad",
+    "frog",
+    "creature",
+    "mushroom",
+    "toadstool",
+    "organic",
+    "blob",
+    "cage",
+    "subdivide",
+    "skinned",
+    "idle",
+    "morph",
+    "throat"
+  ],
+  "size_m": {
+    "width": 0.2962,
+    "height": 0.3088,
+    "depth": 0.2934
+  },
+  "triangles": 4212,
+  "parts": [
+    "mushroom_stem",
+    "mushroom_gills",
+    "mushroom_cap",
+    "cap_spots",
+    "toad_body",
+    "eye_l",
+    "pupil_l",
+    "eye_r",
+    "pupil_r"
+  ],
+  "joints": [],
+  "sockets": [],
+  "palette": [
+    "#d5c8aa",
+    "#b79e78",
+    "#b5422e",
+    "#e2d6bc",
+    "#5b6b3a",
+    "#d89c2e",
+    "#282420"
+  ],
+  "added": "2026-12-05",
+  "source": "Slice 20 hero example"
+}

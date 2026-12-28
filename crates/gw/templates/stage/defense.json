@@ -1,0 +1,7 @@
+{
+ "version":1, "host":"stage", "name":"__NAME__", "hz":60,
+ "sources":["Cargo.toml","src/main.rs","pine.glb"],
+ "actions":{"select":"Click or tap a pad to build and upgrade","start":"Send wave or Space","camera":"Wheel zoom, right drag, Home","restart":"R"},
+ "observations":{"/tick":"Elapsed ticks","/coins":"Balance","/life":"Gates remaining","/wave":"Wave number","/ready":"Between waves","/kills":"Raiders eliminated","/towers":"Pad levels","/won":"Survived both waves"},
+ "cases":{"defend":"route.json","breach":"breach.json"}
+}

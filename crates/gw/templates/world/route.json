@@ -1,0 +1,11 @@
+{"version":1,"frames":[
+ {"ticks":0,"expect":{"/complete":false,"/flags":[]}},
+ {"ticks":60,"stick":[1,0],"accept":true,"expect":{"/flags":["keeper"]}},
+ {"ticks":60,"stick":[1,0],"accept":true,"expect":{"/flags":["amber","keeper"]}},
+ {"ticks":20,"accept":true,"expect":{"/hits/sentinel":1,"/hp":4}},
+ {"ticks":40,"stick":[1,0],"accept":true,"expect":{"/hits/sentinel":2}},
+ {"ticks":80,"stick":[1,0],"accept":true,"expect":{"/room":"hall"}},
+ {"ticks":15,"accept":true,"expect":{"/complete":true}},
+ {"ticks":240,"stick":[-1,0],"expect":{"/complete":true,"/room":null}},
+ {"ticks":240,"stick":[1,0],"expect":{"/complete":true,"/room":"hall","/hp":4}}
+]}

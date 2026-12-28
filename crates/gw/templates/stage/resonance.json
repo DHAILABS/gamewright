@@ -1,0 +1,7 @@
+{
+ "version":1,"host":"stage","name":"__NAME__","hz":60,
+ "sources":["Cargo.toml","src/main.rs","vault.json","seal.json"],
+ "actions":{"move":"A and D or click on the floor to catch the falling star","rewind":"Hold Backspace to try again","pause":"F6 to pause, F7 to step"},
+ "observations":{"/tick":"Elapsed ticks","/caught":"Star struck the plate","/won":"Seal opened","/missed":"Star fell past the plate","/x":"Plate position","/height":"Star height","/state":"Seal animation","/strikes":"First contacts","/chimes":"Animation markers"},
+ "cases":{"catch":"route.json","miss":"miss.json"}
+}

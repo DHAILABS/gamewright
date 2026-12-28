@@ -1,0 +1,7 @@
+{
+  "version":1, "host":"stage", "name":"__NAME__", "hz":60,
+  "sources":["Cargo.toml","src/main.rs","harbor_mill.glb"],
+  "actions":{"gust":"Click or Space to toggle a gust","exit":"Escape"},
+  "observations":{"/tick":"Gameplay ticks","/gust":"High wind","/angle":"Sail rotation in degrees"},
+  "cases":{"harbor":"route.json"}
+}

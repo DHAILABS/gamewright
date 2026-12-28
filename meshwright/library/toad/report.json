@@ -1,0 +1,399 @@
+{
+  "ok": true,
+  "asset": "toad",
+  "seed": 0,
+  "triangles": 4212,
+  "budget": 8000,
+  "size_m": {
+    "width": 0.2962,
+    "height": 0.3088,
+    "depth": 0.2934
+  },
+  "bounds_m": {
+    "min": [
+      -0.1481,
+      0.0,
+      -0.1455
+    ],
+    "max": [
+      0.1481,
+      0.3088,
+      0.1479
+    ]
+  },
+  "parts": [
+    {
+      "name": "mushroom_stem",
+      "path": "toad/mushroom/mushroom_stem",
+      "triangles": 380,
+      "color": {
+        "name": "stem_cream",
+        "hex": "#d5c8aa"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.058,
+          0.0,
+          -0.058
+        ],
+        "max": [
+          0.058,
+          0.145,
+          0.058
+        ]
+      },
+      "uv_charts": 3,
+      "uv_stretch": 1.3824
+    },
+    {
+      "name": "mushroom_gills",
+      "path": "toad/mushroom/mushroom_gills",
+      "triangles": 192,
+      "color": {
+        "name": "gill_tan",
+        "hex": "#b79e78"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.1031,
+          0.118,
+          -0.1031
+        ],
+        "max": [
+          0.1031,
+          0.144,
+          0.1031
+        ]
+      },
+      "uv_charts": 6,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "mushroom_cap",
+      "path": "toad/mushroom/mushroom_cap",
+      "triangles": 896,
+      "color": {
+        "name": "cap_red",
+        "hex": "#b5422e"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.1481,
+          0.1264,
+          -0.1455
+        ],
+        "max": [
+          0.1481,
+          0.2031,
+          0.1479
+        ]
+      },
+      "uv_charts": 6,
+      "uv_stretch": 1.0848
+    },
+    {
+      "name": "cap_spots",
+      "path": "toad/mushroom/cap_spots",
+      "triangles": 576,
+      "color": {
+        "name": "cap_spot",
+        "hex": "#e2d6bc"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.1318,
+          0.1441,
+          -0.1282
+        ],
+        "max": [
+          0.1364,
+          0.1872,
+          0.138
+        ]
+      },
+      "uv_charts": 38,
+      "uv_stretch": 1.3376
+    },
+    {
+      "name": "toad_body",
+      "path": "toad/toad_body",
+      "triangles": 1800,
+      "color": {
+        "name": "toad_skin",
+        "hex": "#5b6b3a"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.1034,
+          0.1789,
+          -0.0896
+        ],
+        "max": [
+          0.1038,
+          0.3088,
+          0.1016
+        ]
+      },
+      "uv_charts": 248,
+      "uv_stretch": 1.0897
+    },
+    {
+      "name": "eye_l",
+      "path": "toad/eyes/eye_l",
+      "triangles": 120,
+      "color": {
+        "name": "toad_eye",
+        "hex": "#d89c2e"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.0172,
+          0.2789,
+          0.0513
+        ],
+        "max": [
+          0.0428,
+          0.3052,
+          0.0777
+        ]
+      },
+      "uv_charts": 9,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "pupil_l",
+      "path": "toad/eyes/pupil_l",
+      "triangles": 64,
+      "color": {
+        "name": "toad_pupil",
+        "hex": "#282420"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.0302,
+          0.289,
+          0.0675
+        ],
+        "max": [
+          0.0408,
+          0.2962,
+          0.0785
+        ]
+      },
+      "uv_charts": 13,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "eye_r",
+      "path": "toad/eyes/eye_r",
+      "triangles": 120,
+      "color": {
+        "name": "toad_eye",
+        "hex": "#d89c2e"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.0428,
+          0.2789,
+          0.0513
+        ],
+        "max": [
+          -0.0172,
+          0.3052,
+          0.0777
+        ]
+      },
+      "uv_charts": 9,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "pupil_r",
+      "path": "toad/eyes/pupil_r",
+      "triangles": 64,
+      "color": {
+        "name": "toad_pupil",
+        "hex": "#282420"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.0408,
+          0.289,
+          0.0675
+        ],
+        "max": [
+          -0.0302,
+          0.2962,
+          0.0785
+        ]
+      },
+      "uv_charts": 13,
+      "uv_stretch": 1.0
+    }
+  ],
+  "joints": [],
+  "sockets": [],
+  "textures": [],
+  "texture_bytes": 983034,
+  "clips": [
+    {
+      "name": "idle",
+      "seconds": 1.4,
+      "keys": 5,
+      "loop": true,
+      "below_ground_m": 0.0,
+      "foot_slide_m": null,
+      "loop_diff_deg": 0.0,
+      "loop_diff_m": 0.0,
+      "floating_clusters": 1
+    }
+  ],
+  "library": [],
+  "errors": [],
+  "warnings": [],
+  "files": {
+    "report": "report.json",
+    "sheet": "sheet.png"
+  },
+  "timings_ms": {
+    "script": 636.4315,
+    "mesh": 99.9563,
+    "bake": 844.2762,
+    "bake_stages": {
+      "atlas": 23.8782,
+      "bvh": 0.6495,
+      "edges": 18.3822,
+      "raster": 25.0683,
+      "bake_from_bvh": 3.2254,
+      "masks": 425.2469,
+      "compose": 240.3511,
+      "dilate": 50.141,
+      "encode": 50.9322
+    },
+    "render": 1919.2268,
+    "render_tiles": {
+      "view": 1570.9085,
+      "front left": 671.4337,
+      "front": 366.877,
+      "left": 635.4373,
+      "back right": 766.1594,
+      "top": 1013.2249,
+      "parts": 16.7234,
+      "maps": 0.6973,
+      "pbr: front left": 105.4624,
+      "film idle": 214.6862
+    },
+    "encode": 18.6752,
+    "export": 2.3475,
+    "total": 3513.1552
+  },
+  "rig": {
+    "skeletons": [
+      {
+        "name": "toad_rig",
+        "root": "torso",
+        "bones": [
+          "torso",
+          "head",
+          "throat"
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "part": "mushroom_stem",
+        "binding": "static"
+      },
+      {
+        "part": "mushroom_gills",
+        "binding": "static"
+      },
+      {
+        "part": "mushroom_cap",
+        "binding": "static"
+      },
+      {
+        "part": "cap_spots",
+        "binding": "static"
+      },
+      {
+        "part": "toad_body",
+        "binding": "skinned",
+        "bones": {
+          "head": 1.0,
+          "throat": 0.9992,
+          "torso": 1.0
+        }
+      },
+      {
+        "part": "eye_l",
+        "binding": "on_bone",
+        "bone": "head"
+      },
+      {
+        "part": "pupil_l",
+        "binding": "on_bone",
+        "bone": "head"
+      },
+      {
+        "part": "eye_r",
+        "binding": "on_bone",
+        "bone": "head"
+      },
+      {
+        "part": "pupil_r",
+        "binding": "on_bone",
+        "bone": "head"
+      }
+    ],
+    "clips": [
+      {
+        "clip": "idle",
+        "moving_bones": [
+          {
+            "bone": "torso",
+            "max_angle_deg": 0.0,
+            "max_move_m": 0.002
+          },
+          {
+            "bone": "head",
+            "max_angle_deg": 2.5
+          },
+          {
+            "bone": "throat",
+            "max_angle_deg": 9.0
+          }
+        ]
+      }
+    ]
+  },
+  "style": "realistic",
+  "atlas": {
+    "size": 1024,
+    "charts": 345,
+    "shared_groups": 0,
+    "packing_efficiency": 0.7697,
+    "texel_density_ppm": 1110.77,
+    "gutter_px": 6,
+    "base_color_bytes": 117588,
+    "orm_bytes": 267561,
+    "normal_bytes": 597885,
+    "total_bytes": 983034
+  },
+  "morphs": [
+    {
+      "part": "toad_body",
+      "target": "throat_swell",
+      "max_displacement_m": 0.0183
+    }
+  ],
+  "engine": "2026.12.05.6"
+}

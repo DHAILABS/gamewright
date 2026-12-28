@@ -1,0 +1,6 @@
+{"version":2,"frames":[
+  {"ticks":0,"expect":{"/ticks":0,"/picked":false}},
+  {"ticks":1,"click":[504,315],"expect":{"/picked":true}},
+  {"ticks":12,"events":[{"event":"key","code":"KeyW","down":true}],"expect":{"/ticks":13}},
+  {"ticks":1,"events":[{"event":"key","code":"KeyW","down":false},{"event":"wheel","lines":[0,1]}],"expect":{"/ticks":14}}
+]}

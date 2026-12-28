@@ -1,0 +1,44 @@
+{
+  "name": "table_square",
+  "kind": "asset",
+  "description": "Square wooden table with four planked top boards laid with gaps in seeded wood shades, four inset square legs, and four horizontal apron rails underneath.",
+  "tags": [
+    "furniture",
+    "table",
+    "wood",
+    "legs",
+    "rails",
+    "planks"
+  ],
+  "size_m": {
+    "width": 0.86,
+    "height": 0.75,
+    "depth": 0.86
+  },
+  "triangles": 144,
+  "parts": [
+    "board_1",
+    "board_2",
+    "board_3",
+    "board_4",
+    "leg_front_left",
+    "leg_front_right",
+    "leg_back_left",
+    "leg_back_right",
+    "rail_front",
+    "rail_back",
+    "rail_left",
+    "rail_right"
+  ],
+  "joints": [],
+  "sockets": [],
+  "palette": [
+    "#7d5f3e",
+    "#94744d",
+    "#8a6a45",
+    "#5b4530",
+    "#49382a"
+  ],
+  "added": "2026-12-04",
+  "source": "table_square.py - slice 1 cold test (opus)"
+}

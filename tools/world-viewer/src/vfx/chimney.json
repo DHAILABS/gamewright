@@ -1,0 +1,6 @@
+{
+  "layers": [
+    {"shape":"mist","offset":[0,0.65,0],"life":0.94,"size":[0.008,0.032,0],"color":[[0.22,0.2,0.21,1],[0.22,0.2,0.21,0.76],[0.22,0.2,0.21,0]],"burst":14,"velocity":[0.41,1.04,0],"spread":0.36,"jitter":0.25,"rate":51,"duration":2.1,"turbulence":0.44}
+  ],
+  "advanced": {"volumes":[{"life":3,"offset":[0,0.65,0],"radius":[0.36,0.65,0.36],"end_radius":[0.5184,0.8255,0.5184],"drift":[0.41,1.04,0],"density":4,"color":[0.22,0.2,0.21],"heat":0,"swirl":0.44,"refraction":0.001,"far":150}]}
+}

@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "root": {
+    "id":"menu", "type":"VBox", "size":[520,465], "place":{"anchor":"center","offset":[0,0]},
+    "style":{"separation":18},
+    "children":[
+      {"id":"status", "type":"Label", "live":true, "text":"Gamewright   /   Paused"},
+      {"id":"resume", "type":"Button", "text":"Resume", "custom_minimum":[400,70]},
+      {"id":"motion", "type":"Button", "checked":false, "text":"Reduce motion", "custom_minimum":[400,64]},
+      {"id":"sound", "type":"Label", "text":"Volume"},
+      {"id":"volume", "type":"Meter", "step":5, "cap":100, "value":65, "accessible_name":"Volume", "custom_minimum":[400,30]},
+      {"id":"quit", "type":"Button", "text":"Quit", "custom_minimum":[400,70]}
+    ]
+  }
+}

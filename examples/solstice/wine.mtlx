@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<materialx version="1.39">
+  <gltf_pbr name="liquid" type="surfaceshader">
+    <input name="attenuation_color" type="color3" value="0.66, 0.003, 0.038" />
+    <input name="attenuation_distance" type="float" value="0.43" />
+    <input name="base_color" type="color3" value="0.36, 0.001, 0.015" />
+    <input name="ior" type="float" value="1.345" />
+    <input name="metallic" type="float" value="0" />
+    <input name="roughness" type="float" value="0.04" />
+    <input name="thickness" type="float" value="1" />
+    <input name="transmission" type="float" value="1" />
+  </gltf_pbr>
+  <surfacematerial name="wine" type="material">
+    <input name="surfaceshader" type="surfaceshader" nodename="liquid" />
+  </surfacematerial>
+</materialx>

@@ -1,0 +1,353 @@
+{
+  "revision": "11aee45de63da778d95f02caef60ada5a604621d",
+  "systems": [
+    {
+      "system": "Linux",
+      "arch": "x86_64",
+      "sha256": "d77fde819129d0e1fe64af24dd26bb2d79fa55b88b4435ebee2553a930b568b4",
+      "reports": [
+        {
+          "backend": "Vulkan",
+          "cold_ms": 47.493140000000004,
+          "device_type": "IntegratedGpu",
+          "driver": "Mesa 26.0.8-1ubuntu0.3",
+          "fps": 1,
+          "frames": 31,
+          "gpu": "AMD Radeon Graphics (RADV REMBRANDT)",
+          "gpu_timing": true,
+          "max_ms": 410.3023,
+          "median_ms": 74.10790300000001,
+          "p95_ms": 214.991384,
+          "p99_ms": 410.3023,
+          "peak_rss_kib": 100236,
+          "quality": "Low",
+          "sample": "The Shattered Kingdom",
+          "start": 0,
+          "segment": "tour"
+        },
+        {
+          "backend": "Vulkan",
+          "cold_ms": 50.571651,
+          "device_type": "IntegratedGpu",
+          "driver": "Mesa 26.0.8-1ubuntu0.3",
+          "fps": 60,
+          "frames": 1801,
+          "gpu": "AMD Radeon Graphics (RADV REMBRANDT)",
+          "gpu_timing": true,
+          "max_ms": 15.934323000000001,
+          "median_ms": 11.608096,
+          "p95_ms": 13.699236,
+          "p99_ms": 14.630389000000001,
+          "peak_rss_kib": 99608,
+          "quality": "Low",
+          "sample": "The Shattered Kingdom",
+          "start": 0,
+          "segment": "market"
+        },
+        {
+          "backend": "Vulkan",
+          "cold_ms": 1802.0836,
+          "device_type": "IntegratedGpu",
+          "driver": "Mesa 26.0.8-1ubuntu0.3",
+          "fps": 60,
+          "frames": 601,
+          "gpu": "AMD Radeon Graphics (RADV REMBRANDT)",
+          "gpu_timing": true,
+          "max_ms": 17.586041,
+          "median_ms": 9.329445,
+          "p95_ms": 10.665731,
+          "p99_ms": 11.130180999999999,
+          "peak_rss_kib": 99724,
+          "quality": "Low",
+          "sample": "The Shattered Kingdom",
+          "start": 104000,
+          "segment": "river"
+        },
+        {
+          "adapter": "AMD Radeon Graphics (RADV REMBRANDT)",
+          "backend": "Vulkan",
+          "device_type": "IntegratedGpu",
+          "launch_ms": 3327.325326,
+          "presented": 3,
+          "sample": "The Shattered Kingdom"
+        }
+      ],
+      "adapter_class": "hardware-reported",
+      "physical_attested": true,
+      "quick": false,
+      "ticks": 53991,
+      "distinct_images": 31,
+      "revision": "11aee45de63da778d95f02caef60ada5a604621d"
+    },
+    {
+      "system": "Darwin",
+      "arch": "arm64",
+      "sha256": "abadc649c9df2b14a14575c2ff49208afa8bed925fb42991106e4cde28a58fff",
+      "reports": [
+        {
+          "backend": "Metal",
+          "cold_ms": 1145.700833,
+          "device_type": "IntegratedGpu",
+          "driver": "",
+          "fps": 1,
+          "frames": 31,
+          "gpu": "Apple Paravirtual device",
+          "gpu_timing": false,
+          "max_ms": 435.373542,
+          "median_ms": 106.67708300000001,
+          "p95_ms": 293.068083,
+          "p99_ms": 435.373542,
+          "peak_rss_kib": null,
+          "quality": "Low",
+          "sample": "The Shattered Kingdom",
+          "start": 0,
+          "segment": "tour"
+        },
+        {
+          "backend": "Metal",
+          "cold_ms": 1001.221125,
+          "device_type": "IntegratedGpu",
+          "driver": "",
+          "fps": 60,
+          "frames": 61,
+          "gpu": "Apple Paravirtual device",
+          "gpu_timing": false,
+          "max_ms": 95.920375,
+          "median_ms": 8.267,
+          "p95_ms": 13.09825,
+          "p99_ms": 13.613,
+          "peak_rss_kib": null,
+          "quality": "Low",
+          "sample": "The Shattered Kingdom",
+          "start": 0,
+          "segment": "market"
+        },
+        {
+          "backend": "Metal",
+          "cold_ms": 2875.386291,
+          "device_type": "IntegratedGpu",
+          "driver": "",
+          "fps": 60,
+          "frames": 61,
+          "gpu": "Apple Paravirtual device",
+          "gpu_timing": false,
+          "max_ms": 11.287,
+          "median_ms": 7.264125,
+          "p95_ms": 10.501708,
+          "p99_ms": 11.123417,
+          "peak_rss_kib": null,
+          "quality": "Low",
+          "sample": "The Shattered Kingdom",
+          "start": 104000,
+          "segment": "river"
+        },
+        {
+          "adapter": "Apple Paravirtual device",
+          "backend": "Metal",
+          "device_type": "IntegratedGpu",
+          "launch_ms": 3306.8338329999997,
+          "presented": 3,
+          "sample": "The Shattered Kingdom"
+        }
+      ],
+      "adapter_class": "software-or-virtual",
+      "physical_attested": false,
+      "quick": true,
+      "ticks": 53991,
+      "distinct_images": 31,
+      "archive": "shattered-kingdom-0.1.0-alpha.3-aarch64-apple-darwin.zip",
+      "archive_sha256": "233cf6a438fbffdfa0ad3469d42b098a7224e0aea0b8426d0eca06dfff30141e",
+      "revision": "11aee45de63da778d95f02caef60ada5a604621d"
+    },
+    {
+      "system": "Windows",
+      "arch": "AMD64",
+      "sha256": "5b9ff7febb99f2b3248e69280f743a768636c29ee900d061b5318000da3391da",
+      "reports": [
+        {
+          "backend": "Dx12",
+          "cold_ms": 2050.6635,
+          "device_type": "Cpu",
+          "driver": "",
+          "fps": 1,
+          "frames": 31,
+          "gpu": "Microsoft Basic Render Driver",
+          "gpu_timing": true,
+          "max_ms": 1513.568,
+          "median_ms": 678.4125,
+          "p95_ms": 1145.1518,
+          "p99_ms": 1513.568,
+          "peak_rss_kib": null,
+          "quality": "Low",
+          "sample": "The Shattered Kingdom",
+          "start": 0,
+          "segment": "tour"
+        },
+        {
+          "backend": "Dx12",
+          "cold_ms": 1996.7375,
+          "device_type": "Cpu",
+          "driver": "",
+          "fps": 60,
+          "frames": 61,
+          "gpu": "Microsoft Basic Render Driver",
+          "gpu_timing": true,
+          "max_ms": 1498.9791,
+          "median_ms": 780.3528,
+          "p95_ms": 1390.3706,
+          "p99_ms": 1464.0608,
+          "peak_rss_kib": null,
+          "quality": "Low",
+          "sample": "The Shattered Kingdom",
+          "start": 0,
+          "segment": "market"
+        },
+        {
+          "backend": "Dx12",
+          "cold_ms": 4642.8981,
+          "device_type": "Cpu",
+          "driver": "",
+          "fps": 60,
+          "frames": 61,
+          "gpu": "Microsoft Basic Render Driver",
+          "gpu_timing": true,
+          "max_ms": 616.7791,
+          "median_ms": 460.29540000000003,
+          "p95_ms": 472.5179,
+          "p99_ms": 497.27139999999997,
+          "peak_rss_kib": null,
+          "quality": "Low",
+          "sample": "The Shattered Kingdom",
+          "start": 104000,
+          "segment": "river"
+        },
+        {
+          "adapter": "Microsoft Basic Render Driver",
+          "backend": "Dx12",
+          "device_type": "Cpu",
+          "launch_ms": 20306.8604,
+          "presented": 3,
+          "sample": "The Shattered Kingdom"
+        }
+      ],
+      "adapter_class": "software-or-virtual",
+      "physical_attested": false,
+      "quick": true,
+      "ticks": 53991,
+      "distinct_images": 31,
+      "archive": "shattered-kingdom-0.1.0-alpha.3-x86_64-pc-windows-msvc.zip",
+      "archive_sha256": "4ec2cd5f74db7169e87f33bfca96c42ec0bc6159489ba29afad5f9861c4935c7",
+      "revision": "11aee45de63da778d95f02caef60ada5a604621d"
+    }
+  ],
+  "earlier_linux_runs": [
+    {
+      "revision": "fded760",
+      "sha256": "c7399938d5a478ca9cf27dd21762912bd712bf98ce1a99c1b6171d385dea023c",
+      "market_p95_ms": 15.335182,
+      "river_p95_ms": 11.223597999999999
+    },
+    {
+      "revision": "8a5273a",
+      "sha256": "c7399938d5a478ca9cf27dd21762912bd712bf98ce1a99c1b6171d385dea023c",
+      "market_p95_ms": 13.59705,
+      "river_p95_ms": 10.678909
+    }
+  ],
+  "room_lighting": {
+    "direct": {
+      "adapter": "AMD Radeon Graphics (RADV REMBRANDT)",
+      "backend": "Vulkan",
+      "bake_ms": null,
+      "frames": 60,
+      "gpu_timing": true,
+      "median_ms": 6.107158,
+      "post_ms": 1.8826,
+      "quarter": false,
+      "radius": 4.0,
+      "reflect": false,
+      "strength": 0.0
+    },
+    "baked": {
+      "adapter": "AMD Radeon Graphics (RADV REMBRANDT)",
+      "backend": "Vulkan",
+      "bake_ms": 186.98328899999998,
+      "frames": 60,
+      "gpu_timing": true,
+      "median_ms": 9.125625,
+      "post_ms": 1.8852400000000002,
+      "quarter": false,
+      "radius": 4.0,
+      "reflect": false,
+      "strength": 0.0
+    },
+    "polished_floor": {
+      "adapter": "AMD Radeon Graphics (RADV REMBRANDT)",
+      "backend": "Vulkan",
+      "bake_ms": 182.829083,
+      "frames": 60,
+      "gpu_timing": true,
+      "median_ms": 11.208839999999999,
+      "post_ms": 3.8783600000000003,
+      "quarter": false,
+      "radius": 4.0,
+      "reflect": true,
+      "strength": 0.0
+    },
+    "panned": {
+      "adapter": "AMD Radeon Graphics (RADV REMBRANDT)",
+      "backend": "Vulkan",
+      "bake_ms": 181.786694,
+      "frames": 60,
+      "gpu_timing": true,
+      "median_ms": 10.212570000000001,
+      "post_ms": 4.22036,
+      "quarter": false,
+      "radius": 4.0,
+      "reflect": true,
+      "strength": 0.0
+    }
+  },
+  "local_checks": {
+    "renderer": {
+      "passed": 158,
+      "additional_opt_in_passed": 1
+    },
+    "lighting": {
+      "passed": 26,
+      "additional_opt_in_passed": 2
+    },
+    "ui": {
+      "passed": 23,
+      "additional_opt_in_passed": 1
+    },
+    "native_ui": {
+      "passed": 2
+    },
+    "at_spi": [
+      "checkbox",
+      "slider",
+      "state changes",
+      "quit"
+    ],
+    "engine_stages": [
+      "renderer",
+      "opengl",
+      "lighting",
+      "ui-scenes",
+      "adapter-report"
+    ],
+    "matching_captures": 40,
+    "lighting_sha256": {
+      "static-probe.png": "ef397ebe53a0cc521b56887864bb16946fcae6b7a33650e0a9ec1a673205b558",
+      "polished-floor.png": "a65950d76f9f38174a1ee6ef5ed6bd6aae86ab7cdffb93472ed8fff9fd9baf19"
+    },
+    "ui_sha256": "fc26d35e78a0dfc484d59f501b206fd2d6507eb9269b093a4c80a3e67bc23e3c"
+  },
+  "windows_ui_automation": [
+    "checkbox",
+    "slider",
+    "state changes",
+    "quit"
+  ]
+}

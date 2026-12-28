@@ -1,0 +1,94 @@
+<!doctype html><html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#131810">
+<title>Løvfall — A Gamewright film</title>
+<link rel="icon" href="mark.svg">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#11150f;color:#fdf7e9;font:1rem/1.5 system-ui,sans-serif}
+button,a{font:inherit;color:inherit;cursor:pointer}
+button{border:0;background:none;padding:0}
+a{text-underline-offset:.3em;text-decoration-thickness:1px}
+button:hover,a:hover{color:#ffd498}
+:focus-visible{outline:2px solid #ffd498;outline-offset:6px}
+main{position:relative;min-height:100svh;display:grid;grid-template-rows:auto 1fr auto;padding:clamp(22px,5vh,72px) 6vw;background:linear-gradient(0deg,#090e08f7,transparent 37%),linear-gradient(90deg,#0e120bc4,transparent 64%),url(cover.jpg) 56% 43% /cover}
+header,footer,nav,.brand,.play,.links{display:flex;align-items:center;gap:1.5rem}
+header,footer{justify-content:space-between}
+header{font-size:.94rem;text-shadow:0 1px 6px #08110e}
+.brand{gap:.6rem;text-decoration:none;font-size:1.32rem;font-weight:650;letter-spacing:-.06em}
+.brand img{filter:brightness(0) invert(1)}
+article{margin:clamp(4rem,13vh,12rem) 0;align-self:center}
+h1{font:normal clamp(5.5rem,11vw,13rem)/1 Georgia,serif;letter-spacing:-.068em;margin:.08em 0 .19em}
+.overline{font:600 .875rem/1.5 ui-monospace,monospace;letter-spacing:.18em;color:#ffce8b;text-transform:uppercase}
+.play{background:#f8ca83;color:#171b12;border-radius:5rem;padding:.91rem 1.44rem;gap:.84rem;font-weight:620}
+.play:hover{background:#ffdfab;color:#19190e}.play:before{content:"";border-left:11px solid;border-block:7px solid transparent}
+.play span{font-size:.875rem;font-variant-numeric:tabular-nums;opacity:.7}
+nav{gap:clamp(.55rem,2vw,2rem)}
+nav button{flex:1;text-align:left;display:flex;gap:.87rem;padding:1rem 0;border-top:1px solid #fff8}
+nav button:hover{border-color:currentColor}
+time{font:500 .875rem/1.75 ui-monospace,monospace;color:#ffd498}
+footer{margin-top:1.8rem;color:#dbdbcf;font-size:.875rem}
+dialog{position:fixed;inset:0;max-width:100%;max-height:100%;width:100%;height:100%;padding:0;border:none;background:black;color:white}
+video{width:100%;height:100%;display:block}
+#close{position:absolute;top:1rem;right:1rem;line-height:1;padding:.9rem 1.25rem;border-radius:30px;background:#0009}
+@media(max-width:780px){
+ main{background:linear-gradient(0deg,#10140e 6%,#10140eaa 36%,transparent 72%),linear-gradient(#10140e99,transparent 18%),url(cover.jpg) 52% top /auto 72% no-repeat,#10140e}
+ article{align-self:end;margin:34vh 0 3rem}header{font-size:.875rem}.brand{font-size:1.14rem}
+ nav{display:grid;grid-template-columns:1fr 1fr;gap:0 1.3rem}
+ nav button{font-size:.9375rem;gap:.42rem;padding:.75rem 0}
+ footer{align-items:start;flex-direction:column-reverse;gap:1rem;margin-top:1.2rem}
+ .links{gap:1.2rem}
+}
+</style></head>
+<body>
+<main>
+<header><a class="brand" href="https://gamewright.app/#demos"><img src="mark.svg" width="24" height="28" alt="">gamewright</a><span>Captured in engine</span></header>
+<article>
+<div class="overline">Norway &nbsp; / &nbsp; Autumn</div>
+<h1 lang="no">Løvfall</h1>
+<button class="play" data-from="0">Watch film <span>0:28</span></button>
+</article>
+<div>
+<nav aria-label="Film chapters">
+<button data-from="0"><time>0:00</time>The clearing</button>
+<button data-from="5"><time>0:05</time>Binoculars</button>
+<button data-from="10.5"><time>0:10</time>In orbit</button>
+<button data-from="17"><time>0:17</time>Ripples</button>
+<button data-from="20"><time>0:20</time>The bull</button>
+<button data-from="25"><time>0:25</time>Stillness</button>
+</nav>
+<footer><span>Music and sound by Cyberwave Orchestra</span>
+<div class="links"><a href="lovfall.mp4" download="Lovfall.mp4">Download 720p</a><a href="lovfall-small.mp4" download="Lovfall-small.mp4">Small MP4 · 2.7 MB</a></div>
+</footer>
+</div>
+</main>
+<dialog aria-label="Løvfall"><video controls playsinline preload="metadata" poster="opening.jpg" src="lovfall.mp4"></video><button id="close">Close</button></dialog>
+<script>
+const player=document.querySelector('video'), screenBox=document.querySelector('dialog');
+let copy;
+for(const b of document.querySelectorAll('[data-from]')) b.onclick=async()=>{
+  const start=Number(b.dataset.from);
+  screenBox.showModal();
+  // A static preview server may ignore range requests. Use a cached local
+  // copy for chapter seeks on those hosts so playback starts on the cut.
+  if(start>0 && (!player.seekable.length || player.seekable.end(0)<start)){
+    copy??=fetch("lovfall.mp4").then(r=>{
+      if(!r.ok)throw new Error('Film unavailable');
+      return r.blob();
+    }).then(blob=>URL.createObjectURL(blob));
+    try{
+      const url=await copy;
+      if(!screenBox.open)return;
+      if(player.src!==url)player.src=url;
+    }catch{copy=null;}
+  }
+  player.currentTime=start;
+  player.play().catch(()=>{});
+};
+document.querySelector('#close').onclick=()=>screenBox.close();
+screenBox.onclose=()=>player.pause();
+player.onended=()=>screenBox.close();
+</script>
+</body></html>

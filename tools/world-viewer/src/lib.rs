@@ -1,0 +1,54 @@
+/// The log's lines are kept for a while, too (`told`).
+macro_rules! eprintln {
+    ($($words:tt)*) => { $crate::told::line(::std::format_args!($($words)*)) };
+}
+pub mod calm;
+pub mod host;
+pub mod drive;
+pub mod accessibility;
+pub mod action_strip;
+mod glyphs;
+pub mod font;
+pub mod glass;
+pub mod landscape;
+pub mod labels;
+pub mod lights;
+pub mod lost;
+pub mod standing;
+pub mod post;
+pub use gamewright::diagnostics;
+pub mod film;
+pub mod lens;
+pub mod materials;
+pub mod materialx;
+pub mod cinema;
+pub mod overlay;
+pub mod paint;
+pub mod palette;
+pub mod panes;
+pub mod sprites;
+pub mod splats;
+pub use gw_spatial::Portal;
+pub mod particles;
+pub mod effects;
+pub mod vfx;
+pub mod renderer;
+pub use renderer::splash::opening_page;
+pub mod scene;
+pub mod timing;
+pub mod told;
+pub mod upload;
+pub mod panel;
+pub mod controller;
+pub mod movie;
+pub mod reel;
+pub mod page;
+pub mod widgets;
+pub mod look;
+pub mod arcade;
+pub mod locale;
+
+pub mod atmosphere;
+pub mod world;
+pub mod desktop;
+pub mod waiting;

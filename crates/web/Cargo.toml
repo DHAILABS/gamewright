@@ -1,0 +1,33 @@
+[workspace]
+
+[package]
+name = "gw-web"
+version = "0.3.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+glam = { version = "0.30", features = ["serde"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[target.'cfg(target_os = "android")'.dependencies]
+glow = "0.16"
+jni-sys = "0.3.1"
+libloading = "0.8"
+
+[dev-dependencies]
+anyhow = "1"
+gw-assets = { path = "../assets" }
+gw-scene = { path = "../scene" }
+
+[[example]]
+name = "tide"
+crate-type = ["cdylib"]
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+strip = true
+panic = "abort"

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Frame inspector · gamewright</title>
+<link rel="stylesheet" href="/frames.css">
+<script defer src="/frames.js"></script>
+</head>
+<body>
+<header><a href="/"><img src="/mark.svg" alt="">gamewright</a><span>Frame inspector</span><a href="/physics">Physics ↗</a><a href="/">Gallery ↗</a></header>
+<main>
+<div class="controls">
+<label>Capture<select id="profile"></select></label>
+<label>Compare with<select id="reference"></select></label>
+<label>Interval group<select id="group"></select></label>
+<button id="worst">Jump to slowest</button>
+</div>
+<p id="status" role="status">Loading captures…</p>
+<section id="report" hidden>
+<div class="summary" id="stats"></div>
+<article>
+<div class="heading"><h1 id="scope"></h1><span id="coverage"></span></div>
+<div class="legend" id="legend"></div>
+<div id="chart"><canvas id="plot" tabindex="0" role="slider" aria-label="Frame interval" aria-valuemin="1"></canvas></div>
+<div class="nav"><button id="previous" aria-label="Previous recorded interval">←</button>
+<span id="selection"></span><button id="next" aria-label="Next recorded interval">→</button>
+<span class="muted">Click a bar or use the arrow keys</span></div>
+</article>
+<div class="details">
+<article><h2>Frame breakdown</h2><div id="phases"></div></article>
+<article><h2>GPU passes</h2><div id="passes"></div></article>
+<article><h2>Update stages</h2><div id="stages"></div></article>
+<article><h2>Work submitted</h2><div id="counters"></div></article>
+</div>
+<p class="muted">Frame time spans consecutive presentation calls. GPU work overlaps the CPU. GPU main spans the scene through display scaling. Reflections and shadows run earlier. Without post-processing the scene includes the HUD. Input latency ends at the present call and excludes display scanout. Groups contain up to 120 intervals.</p>
+</section>
+</main>
+</body>
+</html>

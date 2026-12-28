@@ -1,0 +1,20 @@
+{
+  "advanced": {
+    "decals": [
+      {
+        "pattern": "fracture",
+        "radius": 1.35,
+        "life": 30,
+        "fade": 2,
+        "depth": 0.28,
+        "rotation": 0,
+        "color": [
+          0.02,
+          0.012,
+          0.01,
+          1
+        ]
+      }
+    ]
+  }
+}

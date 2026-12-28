@@ -1,0 +1,110 @@
+{
+  "version": 1,
+  "module": "settlement",
+  "checkpoints": [
+    {
+      "tick": 0,
+      "site": {
+        "stock": 30,
+        "delivered": 0,
+        "needed": 12,
+        "carriers": 0,
+        "status": "no_carriers"
+      }
+    },
+    {
+      "tick": 60,
+      "site": {
+        "stock": 30,
+        "delivered": 0,
+        "needed": 12,
+        "carriers": 0,
+        "status": "no_carriers"
+      }
+    },
+    {
+      "tick": 61,
+      "site": {
+        "stock": 28,
+        "delivered": 2,
+        "needed": 10,
+        "carriers": 2,
+        "status": "delivering"
+      }
+    },
+    {
+      "tick": 66,
+      "site": {
+        "stock": 18,
+        "delivered": 12,
+        "needed": 0,
+        "carriers": 2,
+        "status": "supplied"
+      }
+    },
+    {
+      "tick": 120,
+      "site": {
+        "stock": 18,
+        "delivered": 12,
+        "needed": 0,
+        "carriers": 2,
+        "status": "supplied"
+      }
+    }
+  ],
+  "events": [
+    {
+      "tick": 61,
+      "event": {
+        "delivered": {
+          "units": 2
+        }
+      }
+    },
+    {
+      "tick": 62,
+      "event": {
+        "delivered": {
+          "units": 2
+        }
+      }
+    },
+    {
+      "tick": 63,
+      "event": {
+        "delivered": {
+          "units": 2
+        }
+      }
+    },
+    {
+      "tick": 64,
+      "event": {
+        "delivered": {
+          "units": 2
+        }
+      }
+    },
+    {
+      "tick": 65,
+      "event": {
+        "delivered": {
+          "units": 2
+        }
+      }
+    },
+    {
+      "tick": 66,
+      "event": {
+        "delivered": {
+          "units": 2
+        }
+      }
+    },
+    {
+      "tick": 66,
+      "event": "supplied"
+    }
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "ok": true,
+  "asset": "leg_frame",
+  "seed": 0,
+  "triangles": 96,
+  "budget": null,
+  "size_m": {
+    "width": 0.77,
+    "height": 0.7,
+    "depth": 0.77
+  },
+  "bounds_m": {
+    "min": [
+      -0.385,
+      0.0,
+      -0.385
+    ],
+    "max": [
+      0.385,
+      0.7,
+      0.385
+    ]
+  },
+  "parts": [
+    {
+      "name": "leg_front_left",
+      "path": "leg_frame/leg_frame/leg_front_left",
+      "triangles": 12,
+      "color": {
+        "name": null,
+        "hex": "#5b4530"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.305,
+          0.0,
+          0.305
+        ],
+        "max": [
+          0.385,
+          0.7,
+          0.385
+        ]
+      }
+    },
+    {
+      "name": "leg_front_right",
+      "path": "leg_frame/leg_frame/leg_front_right",
+      "triangles": 12,
+      "color": {
+        "name": null,
+        "hex": "#5b4530"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.385,
+          0.0,
+          0.305
+        ],
+        "max": [
+          -0.305,
+          0.7,
+          0.385
+        ]
+      }
+    },
+    {
+      "name": "leg_back_left",
+      "path": "leg_frame/leg_frame/leg_back_left",
+      "triangles": 12,
+      "color": {
+        "name": null,
+        "hex": "#5b4530"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.305,
+          0.0,
+          -0.385
+        ],
+        "max": [
+          0.385,
+          0.7,
+          -0.305
+        ]
+      }
+    },
+    {
+      "name": "leg_back_right",
+      "path": "leg_frame/leg_frame/leg_back_right",
+      "triangles": 12,
+      "color": {
+        "name": null,
+        "hex": "#5b4530"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.385,
+          0.0,
+          -0.385
+        ],
+        "max": [
+          -0.305,
+          0.7,
+          -0.305
+        ]
+      }
+    },
+    {
+      "name": "rail_front",
+      "path": "leg_frame/leg_frame/rail_front",
+      "triangles": 12,
+      "color": {
+        "name": null,
+        "hex": "#49382a"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.305,
+          0.59,
+          0.325
+        ],
+        "max": [
+          0.305,
+          0.7,
+          0.365
+        ]
+      }
+    },
+    {
+      "name": "rail_back",
+      "path": "leg_frame/leg_frame/rail_back",
+      "triangles": 12,
+      "color": {
+        "name": null,
+        "hex": "#49382a"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.305,
+          0.59,
+          -0.365
+        ],
+        "max": [
+          0.305,
+          0.7,
+          -0.325
+        ]
+      }
+    },
+    {
+      "name": "rail_left",
+      "path": "leg_frame/leg_frame/rail_left",
+      "triangles": 12,
+      "color": {
+        "name": null,
+        "hex": "#49382a"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.325,
+          0.59,
+          -0.305
+        ],
+        "max": [
+          0.365,
+          0.7,
+          0.305
+        ]
+      }
+    },
+    {
+      "name": "rail_right",
+      "path": "leg_frame/leg_frame/rail_right",
+      "triangles": 12,
+      "color": {
+        "name": null,
+        "hex": "#49382a"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.365,
+          0.59,
+          -0.305
+        ],
+        "max": [
+          -0.325,
+          0.7,
+          0.305
+        ]
+      }
+    }
+  ],
+  "joints": [],
+  "sockets": [],
+  "library": [],
+  "errors": [],
+  "warnings": [],
+  "files": {
+    "report": "report.json",
+    "sheet": "sheet.png"
+  },
+  "timings_ms": {
+    "script": 0.7619,
+    "mesh": 0.0461,
+    "render": 292.9981,
+    "export": 0.0827,
+    "total": 294.6555
+  }
+}

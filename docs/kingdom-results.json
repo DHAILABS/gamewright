@@ -1,0 +1,408 @@
+{
+  "sdk": {
+    "version": "0.1.0-alpha.2",
+    "schema": 1,
+    "private": true,
+    "revision": "bf516b45e301d279bd4f0195e9302798cffa93ba",
+    "targets": [
+      "x86_64-unknown-linux-gnu",
+      "x86_64-pc-windows-msvc",
+      "aarch64-apple-darwin"
+    ],
+    "missing_text": [
+      "block-0.1.6",
+      "dispatch-0.2.0",
+      "malloc_buf-0.0.6"
+    ],
+    "sha256": "2d53ccb13a74e58b03aec5e8b6a2a123acf34db674635a330ab2fb0896aa1ee2",
+    "files": 957,
+    "archive": "gamewright-sdk-0.1.0-alpha.2.zip",
+    "indexed": 1922
+  },
+  "native": [
+    {
+      "archive": "living-kingdom-0.1.0-alpha.2-x86_64-unknown-linux-gnu.zip",
+      "sha256": "2512f8f0b24e35b8ebb9b98c643ba7e95beca221884c461cec79ef79f0c8c7bf",
+      "revision": "bf516b45e301d279bd4f0195e9302798cffa93ba",
+      "target": "x86_64-unknown-linux-gnu",
+      "ticks": 35968,
+      "network": {
+        "clients": 48,
+        "corrections": 48,
+        "dropped": 1181,
+        "duplicated": 715,
+        "elapsed": 7.8975982666015625,
+        "late_joins": 12,
+        "near": 16,
+        "reordered": 638,
+        "resumed": true,
+        "through": 210
+      },
+      "dependencies": 221,
+      "missing_text": [],
+      "update": {
+        "reused": 416,
+        "bytes": 12752,
+        "rollback": true
+      },
+      "graphics": {
+        "backend": "Vulkan",
+        "cold_ms": 46.224466,
+        "driver": "Mesa 26.0.8-1ubuntu0.3",
+        "fps": 1,
+        "frames": 21,
+        "gpu": "AMD Radeon Graphics (RADV REMBRANDT)",
+        "gpu_timing": true,
+        "max_ms": 111.27440600000001,
+        "median_ms": 67.025134,
+        "p95_ms": 86.851045,
+        "p99_ms": 111.27440600000001,
+        "peak_rss_kib": 105840,
+        "quality": "Low",
+        "sample": "The Living Kingdom",
+        "start": 0
+      }
+    },
+    {
+      "archive": "living-kingdom-0.1.0-alpha.2-x86_64-pc-windows-msvc.zip",
+      "sha256": "fbd43f97e40b26913373924edf1ba75d86741522bcd4ab6f48d510a5e32a4581",
+      "revision": "bf516b45e301d279bd4f0195e9302798cffa93ba",
+      "target": "x86_64-pc-windows-msvc",
+      "ticks": 35968,
+      "network": {
+        "clients": 48,
+        "corrections": 48,
+        "dropped": 1165,
+        "duplicated": 703,
+        "elapsed": 7.911534786224365,
+        "late_joins": 12,
+        "near": 16,
+        "reordered": 626,
+        "resumed": true,
+        "through": 210
+      },
+      "dependencies": 213,
+      "missing_text": [],
+      "update": {
+        "reused": 406,
+        "bytes": 11883,
+        "rollback": true
+      },
+      "graphics": {
+        "backend": "Dx12",
+        "cold_ms": 1742.1583,
+        "driver": "",
+        "fps": 1,
+        "frames": 21,
+        "gpu": "Microsoft Basic Render Driver",
+        "gpu_timing": true,
+        "max_ms": 570.1914999999999,
+        "median_ms": 387.39259999999996,
+        "p95_ms": 512.7624,
+        "p99_ms": 570.1914999999999,
+        "peak_rss_kib": null,
+        "quality": "Low",
+        "sample": "The Living Kingdom",
+        "start": 0
+      }
+    },
+    {
+      "archive": "living-kingdom-0.1.0-alpha.2-aarch64-apple-darwin.zip",
+      "sha256": "a2460f94df425847a371894c712838022d257ebef2d7539ec8da5a9f0aad801f",
+      "revision": "bf516b45e301d279bd4f0195e9302798cffa93ba",
+      "target": "aarch64-apple-darwin",
+      "ticks": 35968,
+      "network": {
+        "clients": 48,
+        "corrections": 48,
+        "dropped": 1085,
+        "duplicated": 652,
+        "elapsed": 30.289093017578125,
+        "late_joins": 12,
+        "near": 16,
+        "reordered": 581,
+        "resumed": true,
+        "through": 210
+      },
+      "dependencies": 211,
+      "missing_text": [
+        "block",
+        "dispatch",
+        "malloc_buf"
+      ],
+      "update": {
+        "reused": 369,
+        "bytes": 11422,
+        "rollback": true
+      },
+      "graphics": {
+        "backend": "Metal",
+        "cold_ms": 1048.914833,
+        "driver": "",
+        "fps": 1,
+        "frames": 21,
+        "gpu": "Apple Paravirtual device",
+        "gpu_timing": false,
+        "max_ms": 463.082125,
+        "median_ms": 177.993666,
+        "p95_ms": 291.046583,
+        "p99_ms": 463.082125,
+        "peak_rss_kib": null,
+        "quality": "Low",
+        "sample": "The Living Kingdom",
+        "start": 0
+      }
+    }
+  ],
+  "loading": {
+    "window": {
+      "adapter": "AMD Radeon Graphics (RADV REMBRANDT)",
+      "backend": "Vulkan",
+      "launch_ms": 5888.444908,
+      "presented": 3,
+      "sample": "The Living Kingdom"
+    },
+    "requests": 94,
+    "responses": 94,
+    "first_ms": 1853.8,
+    "last_ms": 5829.4
+  },
+  "previous_render_tests": {
+    "king-gpu": {
+      "passed": 229,
+      "ignored": 7
+    },
+    "king-vis": {
+      "passed": 63,
+      "ignored": 7
+    }
+  },
+  "timings": {
+    "full.jsonl": {
+      "adapter": "AMD Radeon Graphics (RADV REMBRANDT)",
+      "backend": "Vulkan",
+      "cold_ms": 48.333,
+      "warm": {
+        "frames": 36000,
+        "p50_ms": 5.695,
+        "p95_ms": 7.318,
+        "p99_ms": 9.474,
+        "p100_ms": 71.227,
+        "over_60hz": 112,
+        "over_30hz": 60
+      },
+      "switches": {
+        "frames": 80,
+        "p50_ms": 55.663,
+        "p95_ms": 66.001,
+        "p99_ms": 68.103,
+        "p100_ms": 71.227,
+        "over_60hz": 79,
+        "over_30hz": 59
+      },
+      "terrain_changes": 115,
+      "streamed": {
+        "frames": 114,
+        "p50_ms": 10.859,
+        "p95_ms": 13.242,
+        "p99_ms": 14.798,
+        "p100_ms": 16.794,
+        "over_60hz": 1,
+        "over_30hz": 0
+      },
+      "peak_rss_kib": 96876,
+      "peak": {
+        "cpu_payload": 4049776,
+        "gpu_payload": 3036900,
+        "triangles": 71584,
+        "instances": 407
+      },
+      "mode_frames": {
+        "indoors": 705,
+        "mounted": 8207,
+        "swimming": 990,
+        "climbing": 908
+      },
+      "metres": 3660.89
+    },
+    "optimized.jsonl": {
+      "adapter": "AMD Radeon Graphics (RADV REMBRANDT)",
+      "backend": "Vulkan",
+      "cold_ms": 42.222,
+      "warm": {
+        "frames": 36000,
+        "p50_ms": 5.864,
+        "p95_ms": 8.217,
+        "p99_ms": 15.29,
+        "p100_ms": 29.843,
+        "over_60hz": 207,
+        "over_30hz": 0
+      },
+      "switches": {
+        "frames": 80,
+        "p50_ms": 5.839,
+        "p95_ms": 8.228,
+        "p99_ms": 12.499,
+        "p100_ms": 15.956,
+        "over_60hz": 0,
+        "over_30hz": 0
+      },
+      "terrain_changes": 115,
+      "streamed": {
+        "frames": 114,
+        "p50_ms": 10.981,
+        "p95_ms": 15.367,
+        "p99_ms": 25.07,
+        "p100_ms": 29.843,
+        "over_60hz": 4,
+        "over_30hz": 0
+      },
+      "peak_rss_kib": 101920,
+      "peak": {
+        "cpu_payload": 4049776,
+        "gpu_payload": 3036900,
+        "triangles": 71584,
+        "instances": 407
+      },
+      "mode_frames": {
+        "indoors": 705,
+        "mounted": 8207,
+        "swimming": 990,
+        "climbing": 908
+      },
+      "metres": 3660.89
+    },
+    "qualified.jsonl": {
+      "adapter": "AMD Radeon Graphics (RADV REMBRANDT)",
+      "backend": "Vulkan",
+      "cold_ms": 46.5,
+      "warm": {
+        "frames": 36000,
+        "p50_ms": 5.766,
+        "p95_ms": 7.47,
+        "p99_ms": 8.206,
+        "p100_ms": 23.583,
+        "over_60hz": 6,
+        "over_30hz": 0
+      },
+      "switches": {
+        "frames": 80,
+        "p50_ms": 5.763,
+        "p95_ms": 7.399,
+        "p99_ms": 7.908,
+        "p100_ms": 8.85,
+        "over_60hz": 0,
+        "over_30hz": 0
+      },
+      "terrain_changes": 115,
+      "streamed": {
+        "frames": 114,
+        "p50_ms": 10.912,
+        "p95_ms": 12.215,
+        "p99_ms": 12.636,
+        "p100_ms": 13.411,
+        "over_60hz": 0,
+        "over_30hz": 0
+      },
+      "peak_rss_kib": 102640,
+      "peak": {
+        "cpu_payload": 4049776,
+        "gpu_payload": 3036900,
+        "triangles": 71584,
+        "instances": 407
+      },
+      "mode_frames": {
+        "indoors": 705,
+        "mounted": 8207,
+        "swimming": 990,
+        "climbing": 908
+      },
+      "metres": 3660.89
+    }
+  },
+  "sdk_update": {
+    "sha256_before": "c2e0756c02db97a35adb153d6538518fbd9785da20129b8746ae527e342ccabc",
+    "sha256_after": "2d53ccb13a74e58b03aec5e8b6a2a123acf34db674635a330ab2fb0896aa1ee2",
+    "bytes": 51893,
+    "full_bytes": 6029608,
+    "reused": 954,
+    "changed": [
+      "preview.json",
+      "tools/world-viewer/src/lens.rs",
+      "tools/world-viewer/src/renderer.rs"
+    ],
+    "rollback": true
+  },
+  "high_market": {
+    "high-market": {
+      "warm": {
+        "frames": 900,
+        "p50_ms": 16.263,
+        "p95_ms": 24.001,
+        "p99_ms": 24.683,
+        "p100_ms": 68.885,
+        "over_60hz": 352,
+        "over_30hz": 1
+      },
+      "frame_229": 68.88489
+    },
+    "high-market-repeat": {
+      "warm": {
+        "frames": 900,
+        "p50_ms": 16.337,
+        "p95_ms": 24.026,
+        "p99_ms": 24.928,
+        "p100_ms": 69.632,
+        "over_60hz": 392,
+        "over_30hz": 1
+      },
+      "frame_229": 69.632147
+    },
+    "high-fixed": {
+      "warm": {
+        "frames": 900,
+        "p50_ms": 16.286,
+        "p95_ms": 23.999,
+        "p99_ms": 24.64,
+        "p100_ms": 25.448,
+        "over_60hz": 355,
+        "over_30hz": 0
+      },
+      "frame_229": 22.0639
+    }
+  },
+  "additional_render_tests": {
+    "passed": 136,
+    "ignored": 13
+  },
+  "engine_stages": [
+    "disk passed 0.0",
+    "core passed 2.705",
+    "renderer passed 22.369",
+    "preview-install passed 0.123",
+    "kingdom passed 18.249"
+  ],
+  "checkpoints": {
+    "high": 41,
+    "same_state": 41,
+    "identical_png": 37,
+    "one_pixel_changed": 4
+  },
+  "reel": [
+    {
+      "name": "The-Living-Kingdom.mp4",
+      "bytes": 34452265,
+      "sha256": "dfdfec04a77dffbb20cf4a2e53737fa4d4fc5141c0b103ef9932ea19c989c34a"
+    },
+    {
+      "name": "kingdom-compact.mp4",
+      "bytes": 3350618,
+      "sha256": "fb049359dd151bae39256f59e140e46a555c1ec3d13e8af2dbb1e7c5e381d13c"
+    },
+    {
+      "name": "kingdom-small.mp4",
+      "bytes": 891657,
+      "sha256": "71c5038d37bcdead2443467ace9c11abb3c22b7507f0ecdbf952ca6577fbcd79"
+    }
+  ]
+}

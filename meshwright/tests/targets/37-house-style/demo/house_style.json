@@ -1,0 +1,114 @@
+{
+  "format": "meshwright.house_style",
+  "format_version": 1,
+  "name": "hearthwood",
+  "version": 2,
+  "words": "chunky, warm, storybook",
+  "look": {
+    "band_softness": 0.0,
+    "bands": 0.0,
+    "broad": {},
+    "chunkiness": 0.4,
+    "contrast": 0.5,
+    "crevices": 0.25,
+    "detail": 0.35,
+    "dust": 0.0,
+    "edges": 0.55,
+    "gloss": 0.0,
+    "harmony": 0.0,
+    "highlights": 0.0,
+    "inner_lines": 0.0,
+    "key": "#6c8ea8",
+    "light": 1.0,
+    "light_dir": "up left front",
+    "line_color": 0.85,
+    "line_hand": 0.0,
+    "moss": 0.0,
+    "outline": 0.15,
+    "outline_color": "#1d1b22",
+    "posterize": 0.0,
+    "preset": "storybook",
+    "rim": 0.0,
+    "rounding": 0.003,
+    "saturation": 0.55,
+    "shadow": "#3a4a6a",
+    "shadow_amount": 0.0,
+    "simplify": 0.0,
+    "snow": 0.0,
+    "softness": 0.4,
+    "strokes": 0.45,
+    "top_light": 0.35,
+    "value": 0.56,
+    "variation": 0.0,
+    "warmth": 0.75,
+    "weathering": 0.0,
+    "wetness": 0.0
+  },
+  "palette": [
+    {
+      "name": "wood",
+      "role": "wood",
+      "hex": "#8a5a33"
+    },
+    {
+      "name": "wood_dark",
+      "role": "wood",
+      "hex": "#5e3d22"
+    },
+    {
+      "name": "wood_light",
+      "role": "wood",
+      "hex": "#b8834a"
+    },
+    {
+      "name": "iron",
+      "role": "metal",
+      "hex": "#4a4d52"
+    },
+    {
+      "name": "brass",
+      "role": "metal",
+      "hex": "#b08a3e"
+    },
+    {
+      "name": "stone",
+      "role": "stone",
+      "hex": "#7d7a74"
+    },
+    {
+      "name": "accent",
+      "role": "accent",
+      "hex": "#b5402f"
+    },
+    {
+      "name": "foliage",
+      "role": "foliage",
+      "hex": "#5f7d3a"
+    }
+  ],
+  "budgets": {
+    "small": {
+      "triangles": 2000,
+      "texture_size": 512
+    },
+    "prop": {
+      "triangles": 20000,
+      "texture_size": 1024
+    },
+    "large": {
+      "triangles": 60000,
+      "texture_size": 2048
+    },
+    "character": {
+      "triangles": 30000,
+      "texture_size": 2048
+    }
+  },
+  "drift_delta_e": 12.0,
+  "pictures": {
+    "strip": "house_style/strip.png",
+    "looks": "house_style/looks.png",
+    "tune": "house_style/tune.png",
+    "palette": "house_style/palette.png"
+  }
+}

@@ -1,0 +1,3 @@
+#!/bin/sh
+# ./check SCRIPT.json OUT.json [LEVEL.json]: play a script with no window and write observations.
+exec "$(dirname "$0")/run" check "$@"

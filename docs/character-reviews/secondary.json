@@ -1,0 +1,14 @@
+{
+  "captures": {
+    "secondary-front-450.png": "b0848985845f97f5eed07bce3649969b14e8f27bf6a377492d51eed2815e4d6e",
+    "secondary-front-570.png": "c29d37df1206eb81aa064566bd82c7e150bb483d251e1a01bbd9521315c2af3a",
+    "secondary-reverse-480.png": "9220b86579624afd1bc5ecbebfd87f290b369d8f12c7fcc5effdc5077e759c96"
+  },
+  "motion_sha256": "3320a698b486db7cffd9a13ff9a79f925ea29ad5badb867ca15f4c5f039b7932",
+  "normal_speed": "The cloak trails the direction change without the room-spanning stretch seen in the initial shot. The pouch stays on the hip as the wearer turns.",
+  "slow_motion": "At 480 the pleats now face the camera. At 510 the hem separates from the turning leg in the reverse shot. At 540 the foreground cloak stays dark underneath instead of flashing white. See docs/media/hart-cloak.jpg.",
+  "failure_case": "The teleport test moves a pinned strip by tens of metres and checks all points. Retaining the old particles while moving the anchor produces a stretched cape.",
+  "reuse": "Night Crossing uses the same constraint solver for a nine-point cable attached to a moving lantern.",
+  "limitations": "Penetration is measured at free particles against body capsules, excluding pins. It does not measure the volume between mesh triangles. The garment has a regular pleat pattern and no self-collision.",
+  "open_issues": []
+}

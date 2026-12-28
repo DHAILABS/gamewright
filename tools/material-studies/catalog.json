@@ -1,0 +1,18 @@
+[
+ ["pelagic","Tidal knot","Stone","knot",23,"Bands of deep blue follow a warped height field. A second sine wave picks out the bright foam along the grain."],
+ ["caldera","Caldera","Magic","ring",22,"A slowly moving fracture splits the basalt. The same mask pushes down the cracks and raises the heat from ember red to white.",["Heat",0,6]],
+ ["jade","Gilded jade","Ceramic","vase",6,"A single noise field shapes the green glaze. Its zero crossings become raised gold seams that catch the studio lights."],
+ ["aurora","Aurora","Magic","fluted",29,"A time signal shifts the hue inside the opal. The flutes show how a slightly rough metallic finish changes with the viewing angle."],
+ ["frost","First frost","Stone","fluted",21,"An upward-facing surface gathers snow first. Raise the weather input to move the snow line down through the rock.",["Snow",-1.4,1.7]],
+ ["astrolabe","Astrolabe","Magic","vase",19,"Two crossing waves build a lattice in UV space. A pulse of green light travels through the enamel insets.",["Spell",0,6]],
+ ["midnight","Midnight","Magic","sphere",29,"Two coloured clouds meet over a nearly black sky. A fine Worley pattern places the stars and feeds the emission channel."],
+ ["verdigris","Verdigris","Metal","knot",28,"Corrosion alters colour, roughness and metalness together. The oxidised surface scatters the light where the copper once reflected it.",["Corrosion",-1.1,1.5]],
+ ["porcelain","Blue willow","Ceramic","vase",25,"A turbulent wave breaks the cobalt bands. Fine metallic outlines follow a second wave at twice the frequency."],
+ ["walnut","Heartwood","Organic","sphere",15,"Radial distance defines the growth rings. Stretched fractal noise runs through them to form the fine fibres."],
+ ["amethyst","Amethyst","Magic","block",28,"Ridges in the crystal light up as the proximity input increases. A slower pulse moves through the body of the stone.",["Proximity",0,3]],
+ ["damask","Folded steel","Metal","knot",25,"Fractal noise bends dozens of narrow steel layers. A small bump along the folds breaks up the reflection."],
+ ["pulse","Resonance","Magic","ring",25,"A travelling wave moves out from each cell centre. A game can drive its brightness from the amplitude of a sound.",["Amplitude",0,5]],
+ ["brocade","Brocade","Organic","sphere",8,"A red and indigo checkerboard sits beneath diagonal gold threads. Two sine waves form the woven relief."],
+ ["sirocco","Sirocco","Stone","vase",17,"Broad ripples and a much finer grain share a height channel. The same sand grains darken the ochre surface."],
+ ["wyrm","Wyrm scales","Metal","block",31,"Round bronze scales emerge from a blue-green ground. Distance from each cell centre controls the curve of the relief."]
+]

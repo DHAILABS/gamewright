@@ -1,0 +1,55 @@
+<?xml version="1.0"?>
+<materialx version="1.39">
+  <smoothstep name="agate" type="float">
+    <input name="high" type="float" value="0.9" />
+    <input name="in" type="float" nodename="folds" />
+    <input name="low" type="float" value="-0.5" />
+  </smoothstep>
+  <fractal3d name="folds" type="float">
+    <input name="diminish" type="float" value="0.54" />
+    <input name="octaves" type="integer" value="6" />
+    <input name="position" type="vector3" nodename="scale" />
+  </fractal3d>
+  <mix name="gild" type="color3">
+    <input name="bg" type="color3" value="1.0, 0.54, 0.12" />
+    <input name="fg" type="color3" nodename="jade" />
+    <input name="mix" type="float" nodename="seam" />
+  </mix>
+  <invert name="gold" type="float">
+    <input name="amount" type="float" value="1" />
+    <input name="in" type="float" nodename="seam" />
+  </invert>
+  <mix name="jade" type="color3">
+    <input name="bg" type="color3" value="0.003, 0.025, 0.031" />
+    <input name="fg" type="color3" value="0.028, 0.65, 0.38" />
+    <input name="mix" type="float" nodename="agate" />
+  </mix>
+  <bump name="relief" type="vector3">
+    <input name="height" type="float" nodename="gold" />
+    <input name="scale" type="float" value="0.003" />
+  </bump>
+  <multiply name="scale" type="vector3">
+    <input name="in1" type="vector3" nodename="stone" />
+    <input name="in2" type="vector3" value="2.4, 4.3, 3.0" />
+  </multiply>
+  <smoothstep name="seam" type="float">
+    <input name="high" type="float" value="0.065" />
+    <input name="in" type="float" nodename="vein" />
+    <input name="low" type="float" value="0.018" />
+  </smoothstep>
+  <position name="stone" type="vector3">
+    <input name="space" type="string" value="object" />
+  </position>
+  <gltf_pbr name="stoneware" type="surfaceshader">
+    <input name="base_color" type="color3" nodename="gild" />
+    <input name="metallic" type="float" nodename="gold" />
+    <input name="normal" type="vector3" nodename="relief" />
+    <input name="roughness" type="float" value="0.23" />
+  </gltf_pbr>
+  <absval name="vein" type="float">
+    <input name="in" type="float" nodename="folds" />
+  </absval>
+  <surfacematerial name="vessel" type="material">
+    <input name="surfaceshader" type="surfaceshader" nodename="stoneware" />
+  </surfacematerial>
+</materialx>

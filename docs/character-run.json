@@ -1,0 +1,221 @@
+{
+  "started_utc": "2026-12-17T09:42:40Z",
+  "checks": {
+    "cast-foundations": {
+      "status": "passed",
+      "evidence": {
+        "character::": 9,
+        "gait::": 9,
+        "agents::community::": 1,
+        "direction::": 1,
+        "fabric::": 3
+      },
+      "seconds": 0.673
+    },
+    "cast-build": {
+      "status": "passed",
+      "evidence": {
+        "artifacts": "target/engine-check/cast/1797500560490091731-908568",
+        "viewer_opt_level": 2
+      },
+      "seconds": 21.478
+    },
+    "cast-rendering": {
+      "status": "passed",
+      "evidence": {
+        "motion_sha256": "587e3a3f683ffdb90942ac092664ac0bf16dc95500671a787b4e9c01dd526f7c",
+        "independent_rigs": 4,
+        "cross_talk_frames": 0
+      },
+      "captures": {
+        "group0.png": "dd2a229053e7246f3c4ff584a5b7ebc56ce172bd445ba9089bbc38ceebf4818e",
+        "absent.png": "a47dbd9e1bc8ba9b364f0614cfd1241b0cf42441bcb0b6d1969c39f1b4aa83e9",
+        "group1.png": "f65470cb4d0ab9445f9f48467c4b87a563e893e59e7d79055e4fa916a34849ce"
+      },
+      "seconds": 4.318
+    },
+    "cast-crowd": {
+      "status": "passed",
+      "evidence": {
+        "motion_sha256": "ba50969fbb4e0a312680aed6bbdd02aeba3020759157b3d3b5196a86e0ea684a",
+        "coverage_sha256": "ab4a85ae55069dd0b406fc78a147de60a77660b3018de73f5feb2d1660f8f772",
+        "measured_frames": 1800,
+        "visible_actors": 32,
+        "warmup": 32,
+        "adapter": "AMD Radeon Graphics (RADV REMBRANDT)",
+        "output": [
+          1280,
+          720
+        ],
+        "peak_kib": 114948,
+        "profiled": true,
+        "p50_frame_ms": 8.094248,
+        "p95_frame_ms": 12.635555,
+        "p99_frame_ms": 15.259558,
+        "p50_gpu_ms": 6.89628,
+        "p95_gpu_ms": 10.558679999999999,
+        "p99_gpu_ms": 11.907359999999997,
+        "p50_cpu_submit_ms": 4.475778999999999,
+        "p95_cpu_submit_ms": 6.987175000000001,
+        "p99_cpu_submit_ms": 8.896984,
+        "projected_centres": 32,
+        "min_actor_pixels": 39,
+        "frames_with_occluded_actors": 0
+      },
+      "captures": {
+        "frame-0000.png": "fde032f80cd63c98138e54a3726ecd67f7eaa60cc4804497cd00b42523c3faac",
+        "frame-1831.png": "b07cb83203ae07a7982e13e9a47e340b3febc75e10545c197c8e97dd9834daa2",
+        "rig-ids-0000.png": "af76e17e50ea6133bfefe6b8a0bb215837811378de27df284c9199bf89e8b42d",
+        "rig-ids-1831.png": "28cabae7b9ec41ba6a30aa93e7d131b24e9500c651c55edc99534b5b614b9291"
+      },
+      "seconds": 71.526
+    },
+    "cast-simulation": {
+      "status": "passed",
+      "seconds": 3.574
+    },
+    "cast-window": {
+      "status": "passed",
+      "seconds": 5.106
+    },
+    "cast-angles": {
+      "status": "passed",
+      "seconds": 59.481
+    },
+    "cast-face": {
+      "status": "passed",
+      "evidence": {
+        "motion_sha256": "2b57f077a344ce6d9e05fb2e48619066ce3784be53c0af105df24ea1d7818114",
+        "closures_and_releases": 26,
+        "held_out_lines": 10,
+        "marks": 47,
+        "p95_sync_ms": 59,
+        "stop_p95_ms": 55,
+        "vowels": 21,
+        "worst_ms": 61
+      },
+      "captures": {
+        "face-front-60.png": "eb25bc23592f833428c517c3060a7465b8c454c4ecfda20069aad6b8496055c6",
+        "face-front-90.png": "96f9192bcd594ee383b4841d4c068db30c091d4a49466d46e8ce828bae2a878b",
+        "face-reverse-120.png": "6f00b6185af49d88ed387127406e41996701e4a9c9d1c3ef194e94380b4880c3"
+      },
+      "seconds": 0.007
+    },
+    "cast-interaction": {
+      "status": "passed",
+      "evidence": {
+        "motion_sha256": "b5fa58a050afab50715e61611138ea2dc206c1a159e4dc3102c84b1e2d6276c0",
+        "handoffs": 30,
+        "max_grip_error_mm": 0.0,
+        "ownership_errors": 0
+      },
+      "captures": {
+        "interaction-front-180.png": "180205726f7416d69577189bf6ece36c44e26ede44d28aad57ffaa3c6c5358c4",
+        "interaction-front-210.png": "4f29093eba11fa2c597ef4bc417f97a28f8d24858ce00536fbc751d2c69afa55",
+        "interaction-reverse-180.png": "815eaaec45592e7d514bf4c705d0f9ba86f36394be19d2596ba540cacfda349d"
+      },
+      "seconds": 0.007
+    },
+    "cast-residents": {
+      "status": "passed",
+      "evidence": {
+        "motion_sha256": "8f1229c2ad286cda00cf8ff5e260796ae1800cdc1f4475f25f9cf6f7b0744fd5",
+        "duplicate_claims": 0,
+        "interruptions": 288,
+        "stuck_residents": 0
+      },
+      "captures": {
+        "residents-front-240.png": "6e6b3d779380fff6796cdea8906c92fffe0aec31a740dd617eeff30802ce0fce",
+        "residents-front-270.png": "09066d73ccc3f314598c3b809e637cfff274a7386bf09ff9fc314164a00ee8ae",
+        "residents-reverse-270.png": "994498709694f639012e308b3b6d525cc19d70a1d244141373274670941bc8b9"
+      },
+      "seconds": 0.005
+    },
+    "cast-direction": {
+      "status": "passed",
+      "evidence": {
+        "motion_sha256": "8f1229c2ad286cda00cf8ff5e260796ae1800cdc1f4475f25f9cf6f7b0744fd5",
+        "branch_runs": 16,
+        "camera_collisions": 0,
+        "cue_errors": 0
+      },
+      "captures": {
+        "direction-front-90.png": "96f9192bcd594ee383b4841d4c068db30c091d4a49466d46e8ce828bae2a878b",
+        "direction-front-240.png": "6e6b3d779380fff6796cdea8906c92fffe0aec31a740dd617eeff30802ce0fce",
+        "direction-reverse-330.png": "d27a3361d3442d8c95ebdebcd8113fd6c5f01d7e345dfbf879508d74e9ecce64"
+      },
+      "seconds": 0.006
+    },
+    "cast-locomotion": {
+      "status": "passed",
+      "evidence": {
+        "motion_sha256": "a1decde947f90ccde7b56b1670394a8948ae4b3405b97c6a427ee903e88b1955",
+        "max_slide_mm": 3.7912676334381104,
+        "plants": 556,
+        "annotated_intervals": 549
+      },
+      "captures": {
+        "locomotion-front-450.png": "b0848985845f97f5eed07bce3649969b14e8f27bf6a377492d51eed2815e4d6e",
+        "locomotion-front-540.png": "c34cc1c8fdc283400b45a8d4df9515e544e1f2d1fe9ddfc22ae132fabec78bfb",
+        "locomotion-reverse-510.png": "bfcdfe06784b8840b0773707263244e71db6b78607938ae87ad2f316e7d2c03a"
+      },
+      "seconds": 0.048
+    },
+    "cast-secondary": {
+      "status": "passed",
+      "evidence": {
+        "motion_sha256": "3320a698b486db7cffd9a13ff9a79f925ea29ad5badb867ca15f4c5f039b7932",
+        "persistent_penetrations": 0,
+        "simulated_seconds": 132.00000565499067,
+        "unstable_frames": 0
+      },
+      "captures": {
+        "secondary-front-450.png": "b0848985845f97f5eed07bce3649969b14e8f27bf6a377492d51eed2815e4d6e",
+        "secondary-front-570.png": "c29d37df1206eb81aa064566bd82c7e150bb483d251e1a01bbd9521315c2af3a",
+        "secondary-reverse-480.png": "9220b86579624afd1bc5ecbebfd87f290b369d8f12c7fcc5effdc5077e759c96"
+      },
+      "seconds": 0.015
+    },
+    "cast-tavern": {
+      "status": "passed",
+      "evidence": {
+        "motion_sha256": "a4e0006091685f823b1b229f709db93d1bbee1a14f2e66211f4a9e8e446a3331",
+        "compared_ticks": 36000,
+        "crossings": 80,
+        "deliveries": 20,
+        "free_play_seconds": 600,
+        "replay_divergences": 0,
+        "successful_restores": 60
+      },
+      "captures": {
+        "frame-0000.png": "9d161aad7927202177c394a1d3a5442bc8596ccd150f2d835b69824f2864b4ad",
+        "frame-0900.png": "e4766f8fe14dd79181a59ffee1dded21262b133386300690265cf7da79735a5d",
+        "frame-17999.png": "4caf984cf68bb975c878854b0000365835964dbf180018706d24705f87a70d75"
+      },
+      "seconds": 449.169
+    }
+  },
+  "archive": "target/engine-check/history/1797500560490091731-908568.json",
+  "visual_version": 1,
+  "selected": [
+    "cast-foundations",
+    "cast-build",
+    "cast-rendering",
+    "cast-crowd",
+    "cast-simulation",
+    "cast-window",
+    "cast-angles",
+    "cast-face",
+    "cast-interaction",
+    "cast-residents",
+    "cast-direction",
+    "cast-locomotion",
+    "cast-secondary",
+    "cast-tavern"
+  ],
+  "source_sha256": "036be8c1be607ded05d4477b881edd3f6f2090291a8826e5ab3a116ae8b40ef5",
+  "changed_during_run": [],
+  "finished_utc": "2026-12-17T09:52:56Z",
+  "passed": true,
+  "character_issues": {}
+}

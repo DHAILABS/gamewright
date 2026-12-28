@@ -1,0 +1,344 @@
+{
+  "ok": true,
+  "asset": "cabinet",
+  "seed": 0,
+  "triangles": 160,
+  "budget": 300,
+  "size_m": {
+    "width": 0.56,
+    "height": 0.76,
+    "depth": 0.344
+  },
+  "bounds_m": {
+    "min": [
+      -0.28,
+      0.0,
+      -0.15
+    ],
+    "max": [
+      0.28,
+      0.76,
+      0.194
+    ]
+  },
+  "parts": [
+    {
+      "name": "base",
+      "path": "cabinet/carcass/base",
+      "triangles": 12,
+      "color": {
+        "name": "oak_frame",
+        "hex": "#7a5434"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.28,
+          0.0,
+          -0.15
+        ],
+        "max": [
+          0.28,
+          0.022,
+          0.15
+        ]
+      }
+    },
+    {
+      "name": "top",
+      "path": "cabinet/carcass/top",
+      "triangles": 12,
+      "color": {
+        "name": "oak_frame",
+        "hex": "#7a5434"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.28,
+          0.738,
+          -0.15
+        ],
+        "max": [
+          0.28,
+          0.76,
+          0.15
+        ]
+      }
+    },
+    {
+      "name": "side_left",
+      "path": "cabinet/carcass/side_left",
+      "triangles": 12,
+      "color": {
+        "name": "oak_frame",
+        "hex": "#7a5434"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.258,
+          0.022,
+          -0.15
+        ],
+        "max": [
+          0.28,
+          0.738,
+          0.15
+        ]
+      }
+    },
+    {
+      "name": "side_right",
+      "path": "cabinet/carcass/side_right",
+      "triangles": 12,
+      "color": {
+        "name": "oak_frame",
+        "hex": "#7a5434"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.28,
+          0.022,
+          -0.15
+        ],
+        "max": [
+          -0.258,
+          0.738,
+          0.15
+        ]
+      }
+    },
+    {
+      "name": "back",
+      "path": "cabinet/carcass/back",
+      "triangles": 12,
+      "color": {
+        "name": "oak_inner",
+        "hex": "#6b492c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.258,
+          0.022,
+          -0.15
+        ],
+        "max": [
+          0.258,
+          0.738,
+          -0.135
+        ]
+      }
+    },
+    {
+      "name": "divider",
+      "path": "cabinet/carcass/divider",
+      "triangles": 12,
+      "color": {
+        "name": "oak_frame",
+        "hex": "#7a5434"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.258,
+          0.182,
+          -0.135
+        ],
+        "max": [
+          0.258,
+          0.204,
+          0.15
+        ]
+      }
+    },
+    {
+      "name": "shelf",
+      "path": "cabinet/carcass/shelf",
+      "triangles": 12,
+      "color": {
+        "name": "oak_inner",
+        "hex": "#6b492c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.258,
+          0.46,
+          -0.12
+        ],
+        "max": [
+          0.258,
+          0.482,
+          0.145
+        ]
+      }
+    },
+    {
+      "name": "door_panel",
+      "path": "cabinet/door/door_panel",
+      "triangles": 12,
+      "color": {
+        "name": "oak_panel",
+        "hex": "#926842"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.28,
+          0.204,
+          0.15
+        ],
+        "max": [
+          0.28,
+          0.76,
+          0.17
+        ]
+      }
+    },
+    {
+      "name": "door_knob",
+      "path": "cabinet/door/door_knob",
+      "triangles": 28,
+      "color": {
+        "name": "brass",
+        "hex": "#c8a246"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.241,
+          0.466,
+          0.17
+        ],
+        "max": [
+          -0.209,
+          0.498,
+          0.194
+        ]
+      }
+    },
+    {
+      "name": "drawer_box",
+      "path": "cabinet/drawer/drawer_box",
+      "triangles": 12,
+      "color": {
+        "name": "oak_inner",
+        "hex": "#6b492c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.256,
+          0.022,
+          -0.125
+        ],
+        "max": [
+          0.256,
+          0.178,
+          0.15
+        ]
+      }
+    },
+    {
+      "name": "drawer_front",
+      "path": "cabinet/drawer/drawer_front",
+      "triangles": 12,
+      "color": {
+        "name": "oak_panel",
+        "hex": "#926842"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.28,
+          0.0,
+          0.15
+        ],
+        "max": [
+          0.28,
+          0.182,
+          0.17
+        ]
+      }
+    },
+    {
+      "name": "drawer_pull",
+      "path": "cabinet/drawer/drawer_pull",
+      "triangles": 12,
+      "color": {
+        "name": "brass",
+        "hex": "#c8a246"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.055,
+          0.082,
+          0.17
+        ],
+        "max": [
+          0.055,
+          0.1,
+          0.192
+        ]
+      }
+    }
+  ],
+  "joints": [
+    {
+      "node": "door",
+      "type": "hinge",
+      "pivot_m": [
+        0.28,
+        0.482,
+        0.15
+      ],
+      "axis": "up",
+      "min": 0.0,
+      "max": 101.1105,
+      "unit": "deg"
+    },
+    {
+      "node": "drawer",
+      "type": "slider",
+      "pivot_m": [
+        0.0,
+        0.091,
+        0.0335
+      ],
+      "axis": "front",
+      "min": 0.0,
+      "max": 0.18,
+      "unit": "m"
+    }
+  ],
+  "sockets": [
+    {
+      "name": "top_mount",
+      "path": "cabinet/top_mount",
+      "position_m": [
+        0.0,
+        0.76,
+        0.0
+      ],
+      "facing": "up"
+    }
+  ],
+  "library": [],
+  "errors": [],
+  "warnings": [],
+  "files": {
+    "report": "report.json",
+    "sheet": "sheet.png"
+  },
+  "timings_ms": {
+    "script": 0.9237,
+    "mesh": 0.0926,
+    "render": 368.9999,
+    "export": 0.1156,
+    "total": 371.0325
+  }
+}

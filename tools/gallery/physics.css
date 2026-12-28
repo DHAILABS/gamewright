@@ -1,0 +1,26 @@
+*{box-sizing:border-box}
+body{margin:0;background:#091120;color:#eaf0f8;font:15px/1.5 system-ui,sans-serif}
+header,.row,header a,#keys{display:flex;align-items:center;gap:16px}
+header{background:#101b2b;border-bottom:1px solid #22324c;padding:15px 4vw}
+header a{font-weight:720;font-size:18px;gap:10px}
+header a:last-child{margin-left:auto;font-size:14px;color:#88dfea}
+a{color:inherit;text-decoration:none}img{height:32px;width:32px}
+main{max-width:1520px;margin:auto;padding:1.4vw 4vw}
+h1{font-size:26px;letter-spacing:-.03em}
+h2,label{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#9fb9d0}
+small,dt,header span{color:#a1b8d1}small{margin-left:auto}
+section{display:grid;grid-template-columns:minmax(0,1fr) 290px;gap:16px}
+aside,.viewer{background:#111d2f;border:1px solid #293952;border-radius:14px;padding:16px}
+.viewer{align-self:start}canvas{width:100%;aspect-ratio:1.64;display:block;background:#091423;border-radius:9px}
+#keys{justify-content:center;flex-wrap:wrap;font-size:13px;margin:16px 0;color:#66e9e1}
+#keys span:nth-child(2){color:#caafff}#keys span:nth-child(3){color:#ffc474}#keys span:last-child{color:#98b3d7}
+button,select{color:inherit;background:#182b43;padding:8px 13px;border:1px solid #405675;border-radius:7px;cursor:pointer;font:inherit}
+button:hover,select:hover{border-color:#70e6d9}#play{background:#68ebda;color:#081828;font-weight:700;min-width:78px}
+input{flex:1;min-width:30px;accent-color:#68ebda}
+output,dd,.event{font:13px/1.6 ui-monospace,monospace}output{min-width:96px;text-align:right}
+label select{display:block;margin-top:8px;width:100%;color:white;font:16px system-ui}
+dl{display:grid;grid-template-columns:auto auto;gap:7px;font-size:13px}dd{margin:0;text-align:right}
+#events{display:grid;gap:6px;max-height:340px;overflow:auto}.event{text-align:left;font-size:12px;padding:6px 7px;overflow-wrap:anywhere}.on{border-color:#ffd399;color:#ffd399}
+@media(max-width:950px){section{grid-template-columns:1fr}.row{gap:6px}.viewer{padding:8px}header span,small{display:none}output{font-size:11px;min-width:64px}button{padding:6px}}
+:root{color-scheme:dark}
+@media(min-width:951px){canvas{height:clamp(260px,calc(100vh - 326px),670px)}#events{max-height:clamp(125px,calc(100vh - 462px),425px)}}

@@ -1,0 +1,5 @@
+{
+  "initial":"curious",
+  "states":{"curious":{"clip":"idle","repeat":true},"guide":{"clip":"trot","repeat":true}},
+  "transitions":[{"from":"curious","event":"lead","to":"guide","fade":0.25},{"from":"guide","event":"rest","to":"curious","fade":0.3}]
+}

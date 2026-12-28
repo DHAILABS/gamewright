@@ -1,0 +1,490 @@
+{
+  "ok": true,
+  "clean": true,
+  "asset": "toy_robot",
+  "seed": 0,
+  "triangles": 2260,
+  "budget": null,
+  "size_m": {
+    "width": 0.222,
+    "height": 0.358,
+    "depth": 0.11
+  },
+  "bounds_m": {
+    "min": [
+      -0.111,
+      0.0,
+      -0.05
+    ],
+    "max": [
+      0.111,
+      0.358,
+      0.06
+    ]
+  },
+  "parts": [
+    {
+      "name": "foot_left",
+      "path": "toy_robot/foot_left",
+      "triangles": 44,
+      "color": {
+        "name": "rubber",
+        "hex": "#26282b"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.01,
+          0.0,
+          -0.04
+        ],
+        "max": [
+          0.08,
+          0.03,
+          0.06
+        ]
+      },
+      "uv_charts": 6,
+      "uv_stretch": 1.4142
+    },
+    {
+      "name": "foot_right",
+      "path": "toy_robot/foot_right",
+      "triangles": 44,
+      "color": {
+        "name": "rubber",
+        "hex": "#26282b"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.08,
+          0.0,
+          -0.04
+        ],
+        "max": [
+          -0.01,
+          0.03,
+          0.06
+        ]
+      },
+      "uv_charts": 6,
+      "uv_stretch": 1.4142
+    },
+    {
+      "name": "leg_left",
+      "path": "toy_robot/leg_left",
+      "triangles": 60,
+      "color": {
+        "name": "limb_grey",
+        "hex": "#7d838c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.025,
+          0.028,
+          -0.02
+        ],
+        "max": [
+          0.065,
+          0.103,
+          0.02
+        ]
+      },
+      "uv_charts": 3,
+      "uv_stretch": 1.0131
+    },
+    {
+      "name": "leg_right",
+      "path": "toy_robot/leg_right",
+      "triangles": 60,
+      "color": {
+        "name": "limb_grey",
+        "hex": "#7d838c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.065,
+          0.028,
+          -0.02
+        ],
+        "max": [
+          -0.025,
+          0.103,
+          0.02
+        ]
+      },
+      "uv_charts": 3,
+      "uv_stretch": 1.0131
+    },
+    {
+      "name": "hips",
+      "path": "toy_robot/hips",
+      "triangles": 60,
+      "color": {
+        "name": null,
+        "hex": "#d2d5d8"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.065,
+          0.09,
+          -0.018
+        ],
+        "max": [
+          0.065,
+          0.126,
+          0.018
+        ]
+      },
+      "uv_charts": 3,
+      "uv_stretch": 1.0131
+    },
+    {
+      "name": "torso",
+      "path": "toy_robot/torso",
+      "triangles": 44,
+      "color": {
+        "name": "shell_red",
+        "hex": "#c8352c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.075,
+          0.112,
+          -0.05
+        ],
+        "max": [
+          0.075,
+          0.242,
+          0.05
+        ]
+      },
+      "uv_charts": 6,
+      "uv_stretch": 1.4142
+    },
+    {
+      "name": "neck",
+      "path": "toy_robot/neck",
+      "triangles": 348,
+      "color": {
+        "name": null,
+        "hex": "#d2d5d8"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.024,
+          0.232,
+          -0.024
+        ],
+        "max": [
+          0.024,
+          0.28,
+          0.024
+        ]
+      },
+      "uv_charts": 3,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "head",
+      "path": "toy_robot/head",
+      "triangles": 44,
+      "color": {
+        "name": "shell_cream",
+        "hex": "#ece4d4"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.06,
+          0.268,
+          -0.0475
+        ],
+        "max": [
+          0.06,
+          0.358,
+          0.0475
+        ]
+      },
+      "uv_charts": 6,
+      "uv_stretch": 1.4142
+    },
+    {
+      "name": "visor",
+      "path": "toy_robot/visor",
+      "triangles": 44,
+      "color": {
+        "name": "visor",
+        "hex": "#5ad2ff"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.045,
+          0.288,
+          0.0435
+        ],
+        "max": [
+          0.045,
+          0.318,
+          0.0535
+        ]
+      },
+      "uv_charts": 6,
+      "uv_stretch": 1.4142
+    },
+    {
+      "name": "shoulder_left",
+      "path": "toy_robot/arm_unit_left/shoulder_left",
+      "triangles": 348,
+      "color": {
+        "name": null,
+        "hex": "#d2d5d8"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.071,
+          0.195,
+          -0.02
+        ],
+        "max": [
+          0.111,
+          0.235,
+          0.02
+        ]
+      },
+      "uv_charts": 3,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "arm_left",
+      "path": "toy_robot/arm_unit_left/arm_left",
+      "triangles": 60,
+      "color": {
+        "name": "limb_grey",
+        "hex": "#7d838c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.075,
+          0.127,
+          -0.016
+        ],
+        "max": [
+          0.107,
+          0.212,
+          0.016
+        ]
+      },
+      "uv_charts": 3,
+      "uv_stretch": 1.0131
+    },
+    {
+      "name": "hand_left",
+      "path": "toy_robot/arm_unit_left/hand_left",
+      "triangles": 348,
+      "color": {
+        "name": null,
+        "hex": "#d2d5d8"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.072,
+          0.093,
+          -0.019
+        ],
+        "max": [
+          0.11,
+          0.131,
+          0.019
+        ]
+      },
+      "uv_charts": 3,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "shoulder_right",
+      "path": "toy_robot/arm_unit_right/shoulder_right",
+      "triangles": 348,
+      "color": {
+        "name": null,
+        "hex": "#d2d5d8"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.111,
+          0.195,
+          -0.02
+        ],
+        "max": [
+          -0.071,
+          0.235,
+          0.02
+        ]
+      },
+      "uv_charts": 3,
+      "uv_stretch": 1.0
+    },
+    {
+      "name": "arm_right",
+      "path": "toy_robot/arm_unit_right/arm_right",
+      "triangles": 60,
+      "color": {
+        "name": "limb_grey",
+        "hex": "#7d838c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.107,
+          0.127,
+          -0.016
+        ],
+        "max": [
+          -0.075,
+          0.212,
+          0.016
+        ]
+      },
+      "uv_charts": 3,
+      "uv_stretch": 1.0131
+    },
+    {
+      "name": "hand_right",
+      "path": "toy_robot/arm_unit_right/hand_right",
+      "triangles": 348,
+      "color": {
+        "name": null,
+        "hex": "#d2d5d8"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.11,
+          0.093,
+          -0.019
+        ],
+        "max": [
+          -0.072,
+          0.131,
+          0.019
+        ]
+      },
+      "uv_charts": 3,
+      "uv_stretch": 1.0
+    }
+  ],
+  "joints": [],
+  "sockets": [],
+  "textures": [],
+  "texture_bytes": 1140438,
+  "clips": [],
+  "library": [],
+  "errors": [],
+  "warnings": [],
+  "files": {
+    "report": "report.json",
+    "sheet": "sheet.png"
+  },
+  "timings_ms": {
+    "script": 2.3791,
+    "mesh": 4.6355,
+    "bake": 883.7841,
+    "bake_stages": {
+      "atlas": 7.1418,
+      "bvh": 0.3987,
+      "edges": 4.1101,
+      "raster": 28.0917,
+      "masks": 414.7062,
+      "compose": 348.3956,
+      "dilate": 32.771,
+      "encode": 39.0921
+    },
+    "render": 1197.8251,
+    "render_tiles": {
+      "view": 1179.5476,
+      "front left": 837.7747,
+      "front": 671.1702,
+      "left": 437.032,
+      "back right": 896.409,
+      "top": 673.2886,
+      "parts": 13.4874,
+      "maps": 0.7396,
+      "pbr: front left": 111.883
+    },
+    "encode": 7.6163,
+    "export": 4.7166,
+    "total": 2119.9825
+  },
+  "style": "realistic",
+  "atlas": {
+    "size": 1024,
+    "charts": 60,
+    "shared_groups": 0,
+    "packing_efficiency": 0.8324,
+    "texel_density_ppm": 1829.64,
+    "gutter_px": 6,
+    "base_color_bytes": 85805,
+    "orm_bytes": 285471,
+    "normal_bytes": 769162,
+    "total_bytes": 1140438
+  },
+  "look": {
+    "preset": "realistic",
+    "broad": {},
+    "dials": {
+      "detail": 1.0,
+      "light": 0.0,
+      "bands": 0.0,
+      "band_softness": 0.0,
+      "outline": 0.0,
+      "strokes": 0.0,
+      "edges": 0.0,
+      "warmth": 0.0,
+      "rim": 0.0,
+      "shadow_amount": 0.0,
+      "shadow": "#3a4a6a",
+      "saturation": 0.5,
+      "contrast": 0.5,
+      "value": 0.5,
+      "gloss": 0.0,
+      "rounding": 0.003,
+      "simplify": 0.0,
+      "weathering": 0.0,
+      "wetness": 0.0,
+      "snow": 0.0,
+      "moss": 0.0,
+      "dust": 0.0,
+      "variation": 0.0,
+      "crevices": 0.0,
+      "top_light": 0.0,
+      "highlights": 0.0,
+      "harmony": 0.0,
+      "key": "#6c8ea8",
+      "posterize": 0.0,
+      "inner_lines": 0.0,
+      "line_color": 0.0,
+      "line_hand": 0.0,
+      "light_dir": "up left front",
+      "outline_color": "#1d1b22"
+    }
+  },
+  "look_measured": {
+    "mean_saturation": 0.2909,
+    "value_contrast": 0.7922,
+    "outline_width_px": 0.0,
+    "crevice_darkness": 0.8146,
+    "gloss": 0.4907
+  },
+  "engine": "2026.12.06.11"
+}

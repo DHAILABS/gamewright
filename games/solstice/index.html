@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101720"><title>Solstice | Gamewright</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M32 1 53 32 32 63 11 32Z' fill='%23edbf71'/%3E%3C/svg%3E">
+<style>
+*{box-sizing:border-box} [hidden]{display:none!important}
+:root{color-scheme:dark;background:#0c131d;color:#faf2e1;font:16px/1.5 system-ui,sans-serif;--gold:#ffda8b;--line:#bbcce135}
+body{margin:0}main,header,footer{max-width:1440px;margin:auto;width:91vw}
+header,nav,.bar,footer,.controls,.touch{display:flex;align-items:center;gap:1.3rem}
+header,footer,.bar{justify-content:space-between}header{height:78px}header a:first-child{color:#fff5df}header b{letter-spacing:.23em;font-size:13px;text-transform:uppercase}
+a{color:inherit;text-decoration:none}a:hover{color:var(--gold)}nav,footer,.tools{font-size:14px;color:#ccdae7}
+button,.action{border:1px solid #fff7;background:#0c131d88;color:#fff;font:600 .92rem system-ui,sans-serif;border-radius:4px;padding:.86rem 1.65rem;cursor:pointer;touch-action:manipulation}button:disabled{opacity:.6}
+button:hover,.action:hover,.ready{color:var(--gold);border-color:var(--gold)}.primary,.primary:hover{background:var(--gold);color:#252027;border-color:var(--gold)}
+#intro,#live{overflow:hidden;position:relative;border-radius:6px;background:#090f16}
+#intro{min-height:min(66vh,720px);display:flex;align-items:flex-end;background:linear-gradient(88deg,#050f20ee 0%,#070e1a96 25%,#070e1a04 70%),linear-gradient(0deg,#10182077,transparent 52%),url('crossing.jpg') center 57%/cover;padding:5%}
+h1,h2,h3{font-family:Georgia,serif;font-weight:400;line-height:1.05;margin:0;letter-spacing:-.041em}
+h1{font-size:clamp(5.6rem,10.5vw,11rem);margin:.16em 0 .14em -.04em}h2{font-size:clamp(2.2rem,4.5vw,4.6rem)}
+p{color:#c4d2e1;max-width:62ch;text-wrap:pretty}
+#intro p{color:#f6f2ee;font-size:clamp(16px,1.34vw,22px);line-height:1.58;max-width:32ch}
+.small{font-size:11px;color:var(--gold);text-transform:uppercase;font-weight:700;letter-spacing:.22em}
+.diamond{font-size:21px;color:var(--gold);margin-right:.6em;vertical-align:-1px}.controls{gap:10px;flex-wrap:wrap;margin-top:1.75rem}
+.tools{display:flex;flex-wrap:wrap;gap:1em 2em;padding:1.25rem 0;color:#b8c6d5}kbd{border:1px solid var(--line);padding:.15rem .42rem;border-radius:4px;color:white;font-size:13px}
+section{margin:5rem 0 6rem;scroll-margin-top:1.4em}.bar{margin-bottom:1.8em;align-items:end;flex-wrap:wrap}
+.bar a,footer a{text-decoration:underline;text-decoration-color:#ffffff4f;text-underline-offset:.3em}
+video,img,canvas{display:block;width:100%;border-radius:4px}video,canvas{aspect-ratio:16/9}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:38px 20px}figure{margin:0}
+h3{font-size:1.9rem;margin-top:.6em}figcaption p{font-size:15px;margin:.5rem 0}
+.two{display:grid;grid-template-columns:1.56fr 1fr;gap:6%;align-items:center}
+footer{border-top:1px solid var(--line);padding:2em 0 3em}
+#live{aspect-ratio:16/9;touch-action:none;user-select:none}
+#live:fullscreen{display:grid;place-items:center}#live:fullscreen canvas{max-height:100%;object-fit:contain}
+.hud{position:absolute;top:0;left:0;right:0;padding:1.5rem;display:flex;justify-content:space-between;align-items:start;gap:5px;background:linear-gradient(#060e1bd9,transparent);padding-bottom:6rem;pointer-events:none}
+.hud div{display:flex;gap:6px;align-items:center;flex-wrap:wrap;justify-content:end}
+.hud button,.touch button{padding:.62rem .8rem;pointer-events:auto;background:#0c131dab;font-size:13px}
+#objective{font:clamp(18px,2.35vw,35px) Georgia,serif;text-shadow:0 1px 3px #000}
+#next{display:block;color:#fff0c0;font-size:.95rem;margin-top:.35rem;text-shadow:0 1px 2px #111}
+#compass{display:inline-block;color:var(--gold);margin-right:.65em}
+.touch{position:absolute;bottom:4%;left:3%;right:3%;justify-content:space-between}
+.touch div{display:flex;gap:5px}.touch button{min-width:44px;min-height:44px;touch-action:none}#cast{min-width:84px}
+@media(max-width:760px){
+header{height:60px}header b{font-size:10px}nav{gap:1em;font-size:13px}
+#intro{min-height:60vh;background-position:55% center;padding:8% 6%}#intro p{font-size:16px}
+h1{font-size:5rem}.grid,.two{display:flex;gap:1.5rem;flex-direction:column}.two{align-items:stretch}
+section{margin:3.5rem 0}.bar{gap:1em;margin-bottom:1em}.tools{gap:.7em 1em;font-size:12px}
+.hud{padding:8px}#next{font-size:12px}.hud button{padding:5px 7px;font-size:11px}.hud div{max-width:46%}
+#live{width:100vw;margin:0 -4.5vw}.touch{bottom:5px;left:6px;right:6px}.touch button{min-width:36px;min-height:34px;padding:5px}footer{flex-wrap:wrap}
+}
+</style></head>
+<body>
+<header><a href="#journey"><span class="diamond">◆</span><b>Gamewright</b></a><nav><a href="#journey">Play</a><a href="#film">Film</a><a href="#studies">Studies</a></nav></header>
+<main>
+<div id="journey">
+<div id="intro"><div><span class="small">A winter journey</span>
+<h1>Solstice</h1>
+<p>Burn the thorns. Cross a lake of your own making. Bring dawn to the shrine.</p>
+<div class="controls"><button class="primary" id="play">Play</button><a href="#film" class="action" id="watch">▷ &nbsp; Watch film</a></div>
+<p id="warning" hidden role="status"></p></div></div>
+<div id="live" hidden>
+<canvas width="1280" height="720" id="canvas" aria-label="Solstice game"></canvas>
+<div class="hud"><span><span id="compass">↑</span><span id="objective"></span><span id="next"></span></span>
+<div><button id="listen">Sound on</button><button id="restart">Restart</button><button id="expand">Full screen</button><button id="close">Exit</button></div></div>
+<div class="touch"><div><button data-move="ArrowLeft" aria-label="Turn left">↶</button><button data-move="KeyW" aria-label="Forward">↑</button><button data-move="KeyS" aria-label="Back">↓</button><button data-move="ArrowRight" aria-label="Turn right">↷</button></div><button id="cast">Ember</button></div>
+</div>
+<div class="tools"><span><kbd>W A S D</kbd> Move</span><span><kbd>← →</kbd> Turn</span><span><kbd>E</kbd> Cast suggested spell</span><span><kbd>1 2 3</kbd> Ember · Frost · Light</span><span>WebGPU · Auto-save</span></div>
+</div>
+<section id="film">
+<div class="bar"><h2>The crossing</h2><nav><a download href="solstice.mp4">720p film</a><a download href="solstice-small.mp4">Under 1 MB</a></nav></div>
+<video id="movie" src="solstice.mp4" preload="metadata" controls playsinline poster="thorns.jpg" aria-label="46 second playthrough with music and spell sounds"></video>
+<p>A guided run, captured in Gamewright. The traveler casts four spells on the way to the shrine. The last spell opens a passage to a garden suspended above the clouds.</p>
+</section>
+<section id="studies">
+<div class="bar"><h2>Inside the spells</h2><a href="graphs.json" download>Download the nine graphs ↓</a></div>
+<div class="grid">
+<figure><img loading="lazy" src="ward.jpg" alt="An amber shell forms around the traveler"><figcaption><h3>Ember</h3><p>A shell catches the color of the spell. Sparks soften where they meet the world. Fire eats through the branches and their shadows.</p></figcaption></figure>
+<figure><img loading="lazy" src="lake.jpg" alt="Ripples in the lake before the frost spell"><figcaption><h3>Open water</h3><p>A vertex graph displaces the lake. The distance to the submerged ground controls refraction, the deep blue tint and the line of foam.</p></figcaption></figure>
+<figure><img loading="lazy" src="freeze.jpg" alt="The bright line of the ice front reaches across the lake"><figcaption><h3>Frost</h3><p>The spell stills the waves and lights the edge of the growing ice. Footsteps leave a trail across the surface.</p></figcaption></figure>
+<figure><img loading="lazy" src="light.jpg" alt="A glowing spiral opens the shrine"><figcaption><h3>Light</h3><p>The ring opens a live view into spring. Walk through to see a garden of flowering trees, then turn around and look back into winter.</p></figcaption></figure>
+</div></section>
+<section class="two">
+<img src="goblets.png" loading="lazy" alt="Water, wine and milk in the same stemmed glass">
+<div><span class="small">Material studies</span><h2 style="margin-top:.25em">In a glass</h2><p>Water lets the background through. Wine darkens along longer paths through the bowl. Milk scatters light near the surface. The glass and fill level stay fixed across all three studies.</p>
+<nav><a download href="water.mtlx">Water ↓</a><a download href="wine.mtlx">Wine ↓</a><a download href="milk.mtlx">Milk ↓</a></nav></div>
+</section>
+<section class="two">
+<img src="inlay.jpg" loading="lazy" alt="Cold, warm and hot volcanic stone with glowing seams">
+<div><span class="small">Baked material</span><h2 style="margin-top:.25em">Volcanic inlay</h2>
+<p>One stone, three temperatures. The original procedural graph was baked into four textures. The new graph keeps two controls live. Adjust <code>gw_energy</code> for glow and <code>gw_depth</code> for the apparent depth of the seams.</p>
+<nav><a href="solstice-materials.zip" download>Download the material kit ↓</a></nav>
+</div></section>
+</main><footer><span>Gamewright &nbsp; / &nbsp; Solstice</span><a href="#journey">Back to the valley ↑</a></footer>
+<script>
+@@GAME@@
+game(Uint8Array.from(atob("@@WASM@@"), c=>c.charCodeAt(0)),@@FULL@@,@@ECONOMY@@);
+document.getElementById("watch").onclick=()=>document.getElementById("movie").play().catch(()=>{});
+</script>
+</body></html>

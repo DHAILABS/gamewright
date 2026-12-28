@@ -1,0 +1,20 @@
+{
+  "advanced": {
+    "decals": [
+      {
+        "pattern": "tracks",
+        "radius": 0.56,
+        "life": 24,
+        "fade": 2,
+        "depth": 0.14,
+        "rotation": 0,
+        "color": [
+          0.19,
+          0.06,
+          0.014,
+          1
+        ]
+      }
+    ]
+  }
+}

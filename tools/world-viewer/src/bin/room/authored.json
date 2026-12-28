@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "half_size": [3, 5],
+  "spawn": {"xz": [0, 3.65]},
+  "altar": [0, -3.7],
+  "partitions": [
+    {"id":"entrance", "asset":"courtyard", "pose":{"xz":[0,0]}, "width":6},
+    {"id":"east", "asset":"courtyard", "pose":{"xz":[1.5,-2.5],"yaw_deg":90}, "width":5}
+  ]
+}

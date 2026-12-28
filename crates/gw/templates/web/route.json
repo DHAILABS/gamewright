@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "frames": [
+    {"ticks": 0, "expect": {"/lit": 0, "/complete": false}},
+    {"ticks": 80, "stick": [0,-1], "expect": {"/lit": 1}},
+    {"ticks": 60, "stick": [1,0], "expect": {"/lit": 2}},
+    {"ticks": 80, "stick": [0,-1], "expect": {"/lit": 3, "/complete": true}}
+  ]
+}

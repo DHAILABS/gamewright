@@ -1,0 +1,122 @@
+{
+  "ok": true,
+  "asset": "hinged_lid",
+  "seed": 0,
+  "triangles": 36,
+  "budget": null,
+  "size_m": {
+    "width": 0.72,
+    "height": 0.05,
+    "depth": 0.452
+  },
+  "bounds_m": {
+    "min": [
+      -0.36,
+      0.0,
+      -0.226
+    ],
+    "max": [
+      0.36,
+      0.05,
+      0.226
+    ]
+  },
+  "parts": [
+    {
+      "name": "lid",
+      "path": "hinged_lid/hinged_lid/lid",
+      "triangles": 12,
+      "color": {
+        "name": null,
+        "hex": "#7a5434"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.36,
+          0.0,
+          -0.214
+        ],
+        "max": [
+          0.36,
+          0.05,
+          0.226
+        ]
+      }
+    },
+    {
+      "name": "hinge_1",
+      "path": "hinged_lid/hinged_lid/hinge_1",
+      "triangles": 12,
+      "color": {
+        "name": null,
+        "hex": "#303338"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.261,
+          0.0,
+          -0.226
+        ],
+        "max": [
+          -0.171,
+          0.028,
+          -0.214
+        ]
+      }
+    },
+    {
+      "name": "hinge_2",
+      "path": "hinged_lid/hinged_lid/hinge_2",
+      "triangles": 12,
+      "color": {
+        "name": null,
+        "hex": "#303338"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.171,
+          0.0,
+          -0.226
+        ],
+        "max": [
+          0.261,
+          0.028,
+          -0.214
+        ]
+      }
+    }
+  ],
+  "joints": [
+    {
+      "node": "hinged_lid",
+      "type": "hinge",
+      "pivot_m": [
+        0.0,
+        0.0,
+        -0.214
+      ],
+      "axis": "right",
+      "min": 0.0,
+      "max": 85.0,
+      "unit": "deg"
+    }
+  ],
+  "sockets": [],
+  "library": [],
+  "errors": [],
+  "warnings": [],
+  "files": {
+    "report": "report.json",
+    "sheet": "sheet.png"
+  },
+  "timings_ms": {
+    "script": 1.0295,
+    "mesh": 0.0187,
+    "render": 379.2463,
+    "export": 0.0599,
+    "total": 381.1091
+  }
+}

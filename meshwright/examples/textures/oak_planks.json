@@ -1,0 +1,31 @@
+{
+  "name": "oak_planks",
+  "file": "oak_planks.jpg",
+  "use": "tile",
+  "size_m": 1.2,
+  "width": 1024,
+  "height": 1024,
+  "has_alpha": false,
+  "bytes": 283995,
+  "source": "generate_image: weathered warm-brown oak horizontal wooden planks, orthographic top-down, flat even diffuse lighting, seamless",
+  "sha256": "e19843951b0b51f1fac27f6ab6051b0c4f3a8b234dad926431be78f9b7fe9352",
+  "analysis": {
+    "seam_strength": 0.2493,
+    "seam_h": 0.0533,
+    "seam_v": 0.2493,
+    "baked_light": 0.0368,
+    "delight_removed": 0.0167,
+    "baked_light_after": 0.0201,
+    "busyness": 0.3756,
+    "average_color": "#765a42",
+    "main_colors": [
+      "#84664c",
+      "#462e1a",
+      "#6e5239",
+      "#97795d"
+    ]
+  },
+  "warnings": [
+    "seam detected (strength 0.25); tile='auto' will repair borders"
+  ]
+}

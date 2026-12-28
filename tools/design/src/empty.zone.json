@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "title": "New zone",
+  "spawn": [0, 0],
+  "finish": "signal",
+  "objects": {
+    "signal": {
+      "kind": "beacon",
+      "at": [5, 0],
+      "size": [0.8, 1, 0.8],
+      "color": [253, 179, 98],
+      "line": "Signal lit."
+    }
+  }
+}

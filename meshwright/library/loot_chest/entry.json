@@ -1,0 +1,81 @@
+{
+  "name": "loot_chest",
+  "kind": "asset",
+  "description": "Treasure chest of wooden boards banded with iron straps, corner posts, an iron lock plate and hasp, and a rounded barrel-vaulted lid hinged along the back edge that opens to 110 degrees, with a loot socket on the floor inside.",
+  "tags": [
+    "chest",
+    "container",
+    "wood",
+    "iron",
+    "hinge",
+    "lid",
+    "loot",
+    "treasure"
+  ],
+  "size_m": {
+    "width": 1.004,
+    "height": 0.64,
+    "depth": 0.6659
+  },
+  "triangles": 672,
+  "parts": [
+    "post_front_left",
+    "post_back_left",
+    "post_front_right",
+    "post_back_right",
+    "floor",
+    "board_front_0",
+    "board_back_0",
+    "board_left_0",
+    "board_right_0",
+    "board_front_1",
+    "board_back_1",
+    "board_left_1",
+    "board_right_1",
+    "board_front_2",
+    "board_back_2",
+    "board_left_2",
+    "board_right_2",
+    "strap_front_0",
+    "strap_back_0",
+    "strap_front_1",
+    "strap_back_1",
+    "strap_left",
+    "strap_right",
+    "lock_plate",
+    "hinge_knuckle_0",
+    "hinge_knuckle_1",
+    "lid_cap_left",
+    "lid_cap_right",
+    "lid_skirt_front",
+    "lid_skirt_back",
+    "lid_board_0",
+    "lid_board_1",
+    "lid_board_2",
+    "lid_board_3",
+    "lid_board_4",
+    "lid_board_5",
+    "lid_board_6",
+    "lid_strap_0",
+    "lid_strap_1",
+    "hasp"
+  ],
+  "joints": [
+    "lid"
+  ],
+  "sockets": [
+    "loot"
+  ],
+  "palette": [
+    "#5e4127",
+    "#805935",
+    "#7a532f",
+    "#744d29",
+    "#4c4f53",
+    "#282625",
+    "#46494d",
+    "#64472d"
+  ],
+  "added": "2026-12-04",
+  "source": "Claude Opus 5.5, cold test of slice 3 (2 builds); Gemini 4 Neon as critic passed it with one minor note."
+}

@@ -1,0 +1,42 @@
+{
+  "name": "pastel_toon",
+  "labels": [
+    "pastel",
+    "toon",
+    "cute",
+    "kawaii",
+    "soft",
+    "light",
+    "cel-shaded",
+    "candy",
+    "gentle",
+    "cartoon"
+  ],
+  "description": "Soft cel shading in light pastel colours with lilac shadows, thin tinted outlines and a gentle rim light.",
+  "good_for": "Cute, cozy and kawaii games, life sims, and gentle cartoon worlds.",
+  "preset": "toon",
+  "dials": {
+    "saturation": 0.52,
+    "value": 0.74,
+    "contrast": 0.32,
+    "shadow": "#8a7fb0",
+    "shadow_amount": 0.4,
+    "outline": 0.3,
+    "line_color": 0.7,
+    "band_softness": 0.45,
+    "rim": 0.35,
+    "harmony": 0.3,
+    "key": "#e6a6c6"
+  },
+  "look_measured": {
+    "mean_saturation": 0.1231,
+    "value_contrast": 0.2915,
+    "outline_width_px": 1.5375,
+    "crevice_darkness": 0.4933,
+    "gloss": 0.28
+  },
+  "pictures": {
+    "probe": "pictures/pastel_toon_probe.png",
+    "chest": "pictures/pastel_toon_chest.png"
+  }
+}

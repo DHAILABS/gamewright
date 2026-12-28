@@ -1,0 +1,5 @@
+{
+  "fields": [
+    {"blocks":1,"duration":4,"cycle":2.9,"spread":1.43,"drift":[0.05,0.21,0.05],"curl":0.72,"radius":0.058,"color":[2,0.22,6,0.84],"offset":[0,0.38,0]}
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "gritty",
+  "labels": [
+    "gritty",
+    "realistic",
+    "grim",
+    "dark",
+    "desaturated",
+    "aged",
+    "worn",
+    "grimy",
+    "war",
+    "survival"
+  ],
+  "description": "Realistic materials aged hard: worn, grimy and dusty, drained of colour, with deep crevices and punchy contrast.",
+  "good_for": "Grim fantasy, survival, post-apocalyptic and war settings that want dirt and weight.",
+  "preset": "realistic",
+  "dials": {
+    "age": 0.75,
+    "moss": 0.08,
+    "saturation": 0.3,
+    "contrast": 0.62,
+    "value": 0.45,
+    "crevices": 0.75
+  },
+  "look_measured": {
+    "mean_saturation": 0.1903,
+    "value_contrast": 0.6927,
+    "outline_width_px": 0.0,
+    "crevice_darkness": 0.7097,
+    "gloss": 0.1441
+  },
+  "pictures": {
+    "probe": "pictures/gritty_probe.png",
+    "chest": "pictures/gritty_chest.png"
+  }
+}

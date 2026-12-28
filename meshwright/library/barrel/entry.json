@@ -1,0 +1,38 @@
+{
+  "name": "barrel",
+  "kind": "asset",
+  "description": "Bulged twelve-sided oak barrel turned with lathe(), wrapped in three iron hoops via band(), with a fitted lid and wooden bung; seed varies stave shade order and bulge.",
+  "tags": [
+    "container",
+    "barrel",
+    "wood",
+    "iron",
+    "lathe",
+    "bands"
+  ],
+  "size_m": {
+    "width": 0.6343,
+    "height": 0.883,
+    "depth": 0.6343
+  },
+  "triangles": 344,
+  "parts": [
+    "body",
+    "hoop_bottom",
+    "hoop_mid",
+    "hoop_top",
+    "lid",
+    "bung"
+  ],
+  "joints": [],
+  "sockets": [],
+  "palette": [
+    "#7b5431",
+    "#654224",
+    "#91663c",
+    "#855d37",
+    "#303338"
+  ],
+  "added": "2026-12-04",
+  "source": "examples/barrel.py - slice 2 reference example"
+}

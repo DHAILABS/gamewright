@@ -1,0 +1,353 @@
+{
+  "ok": true,
+  "asset": "gate",
+  "seed": 0,
+  "triangles": 212,
+  "budget": 300,
+  "size_m": {
+    "width": 1.32,
+    "height": 1.98,
+    "depth": 0.26
+  },
+  "bounds_m": {
+    "min": [
+      -0.66,
+      0.0,
+      -0.13
+    ],
+    "max": [
+      0.66,
+      1.98,
+      0.13
+    ]
+  },
+  "parts": [
+    {
+      "name": "plinth_left",
+      "path": "gate/archway/plinth_left",
+      "triangles": 12,
+      "color": {
+        "name": "stone_dark",
+        "hex": "#6c7074"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.42,
+          0.0,
+          -0.13
+        ],
+        "max": [
+          0.66,
+          0.14,
+          0.13
+        ]
+      }
+    },
+    {
+      "name": "plinth_right",
+      "path": "gate/archway/plinth_right",
+      "triangles": 12,
+      "color": {
+        "name": "stone_dark",
+        "hex": "#6c7074"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.66,
+          0.0,
+          -0.13
+        ],
+        "max": [
+          -0.42,
+          0.14,
+          0.13
+        ]
+      }
+    },
+    {
+      "name": "pier_left",
+      "path": "gate/archway/pier_left",
+      "triangles": 12,
+      "color": {
+        "name": "stone",
+        "hex": "#868a8e"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.45,
+          0.0,
+          -0.1
+        ],
+        "max": [
+          0.63,
+          1.35,
+          0.1
+        ]
+      }
+    },
+    {
+      "name": "pier_right",
+      "path": "gate/archway/pier_right",
+      "triangles": 12,
+      "color": {
+        "name": "stone",
+        "hex": "#868a8e"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.63,
+          0.0,
+          -0.1
+        ],
+        "max": [
+          -0.45,
+          1.35,
+          0.1
+        ]
+      }
+    },
+    {
+      "name": "arch",
+      "path": "gate/archway/arch",
+      "triangles": 68,
+      "color": {
+        "name": "stone_dark",
+        "hex": "#6c7074"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.63,
+          1.35,
+          -0.1
+        ],
+        "max": [
+          0.63,
+          1.98,
+          0.1
+        ]
+      }
+    },
+    {
+      "name": "rail_low",
+      "path": "gate/gate_leaf/rail_low",
+      "triangles": 12,
+      "color": {
+        "name": "timber",
+        "hex": "#6e4b2c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.45,
+          0.14,
+          -0.02
+        ],
+        "max": [
+          0.45,
+          0.23,
+          0.02
+        ]
+      }
+    },
+    {
+      "name": "rail_high",
+      "path": "gate/gate_leaf/rail_high",
+      "triangles": 12,
+      "color": {
+        "name": "timber",
+        "hex": "#6e4b2c"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.45,
+          0.92,
+          -0.02
+        ],
+        "max": [
+          0.45,
+          1.01,
+          0.02
+        ]
+      }
+    },
+    {
+      "name": "picket_1",
+      "path": "gate/gate_leaf/picket_1",
+      "triangles": 12,
+      "color": {
+        "name": "timber_light",
+        "hex": "#845c38"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.35,
+          0.09,
+          0.02
+        ],
+        "max": [
+          0.43,
+          1.13,
+          0.05
+        ]
+      }
+    },
+    {
+      "name": "picket_2",
+      "path": "gate/gate_leaf/picket_2",
+      "triangles": 12,
+      "color": {
+        "name": "timber_light",
+        "hex": "#845c38"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          0.155,
+          0.09,
+          0.02
+        ],
+        "max": [
+          0.235,
+          1.2,
+          0.05
+        ]
+      }
+    },
+    {
+      "name": "picket_3",
+      "path": "gate/gate_leaf/picket_3",
+      "triangles": 12,
+      "color": {
+        "name": "timber_light",
+        "hex": "#845c38"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.04,
+          0.09,
+          0.02
+        ],
+        "max": [
+          0.04,
+          1.27,
+          0.05
+        ]
+      }
+    },
+    {
+      "name": "picket_4",
+      "path": "gate/gate_leaf/picket_4",
+      "triangles": 12,
+      "color": {
+        "name": "timber_light",
+        "hex": "#845c38"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.235,
+          0.09,
+          0.02
+        ],
+        "max": [
+          -0.155,
+          1.2,
+          0.05
+        ]
+      }
+    },
+    {
+      "name": "picket_5",
+      "path": "gate/gate_leaf/picket_5",
+      "triangles": 12,
+      "color": {
+        "name": "timber_light",
+        "hex": "#845c38"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.43,
+          0.09,
+          0.02
+        ],
+        "max": [
+          -0.35,
+          1.13,
+          0.05
+        ]
+      }
+    },
+    {
+      "name": "latch",
+      "path": "gate/gate_leaf/latch",
+      "triangles": 12,
+      "color": {
+        "name": "iron",
+        "hex": "#2e3136"
+      },
+      "visible": true,
+      "bounds_m": {
+        "min": [
+          -0.41,
+          0.945,
+          -0.025
+        ],
+        "max": [
+          -0.32,
+          0.985,
+          0.025
+        ]
+      }
+    }
+  ],
+  "joints": [
+    {
+      "node": "gate_leaf",
+      "type": "hinge",
+      "pivot_m": [
+        0.45,
+        0.965,
+        0.02
+      ],
+      "axis": "up",
+      "min": 0.0,
+      "max": 90.0,
+      "unit": "deg"
+    }
+  ],
+  "sockets": [
+    {
+      "name": "lantern",
+      "path": "gate/lantern",
+      "position_m": [
+        0.0,
+        1.98,
+        0.0
+      ],
+      "facing": "up"
+    }
+  ],
+  "library": [],
+  "errors": [],
+  "warnings": [],
+  "files": {
+    "report": "report.json",
+    "sheet": "sheet.png"
+  },
+  "timings_ms": {
+    "script": 1.0371,
+    "mesh": 0.1024,
+    "render": 359.0192,
+    "export": 0.1175,
+    "total": 361.3603
+  }
+}

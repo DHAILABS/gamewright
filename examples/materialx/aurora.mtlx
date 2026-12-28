@@ -1,0 +1,67 @@
+<?xml version="1.0"?>
+<materialx version="1.39">
+  <surfacematerial name="aurora" type="material">
+    <input name="surfaceshader" type="surfaceshader" nodename="finish" />
+  </surfacematerial>
+  <time name="clock" type="float">
+  </time>
+  <fractal3d name="cloud" type="float">
+    <input name="diminish" type="float" value="0.49" />
+    <input name="lacunarity" type="float" value="2.035" />
+    <input name="octaves" type="integer" value="6" />
+    <input name="position" type="vector3" nodename="domain" />
+  </fractal3d>
+  <multiply name="domain" type="vector3">
+    <input name="in1" type="vector3" nodename="point" />
+    <input name="in2" type="vector3" value="1.0, 1.45, 1.0" />
+  </multiply>
+  <open_pbr_surface name="finish" type="surfaceshader">
+    <input name="base_color" type="color3" nodename="opal" />
+    <input name="base_metalness" type="float" value="0.61" />
+    <input name="emission_color" type="color3" nodename="lustre" />
+    <input name="emission_luminance" type="float" value="1.0" />
+    <input name="geometry_normal" type="vector3" nodename="relief" />
+    <input name="specular_roughness" type="float" value="0.206" />
+  </open_pbr_surface>
+  <remap name="hue" type="float">
+    <input name="in" type="float" nodename="tide" />
+    <input name="inhigh" type="float" value="1.0" />
+    <input name="inlow" type="float" value="-1.0" />
+    <input name="outhigh" type="float" value="1.06" />
+    <input name="outlow" type="float" value="0.32" />
+  </remap>
+  <multiply name="lustre" type="color3">
+    <input name="in1" type="color3" nodename="opal" />
+    <input name="in2" type="float" value="0.08" />
+  </multiply>
+  <hsvtorgb name="opal" type="color3">
+    <input name="in" type="color3" nodename="pigment" />
+  </hsvtorgb>
+  <multiply name="phase" type="float">
+    <input name="in1" type="float" nodename="clock" />
+    <input name="in2" type="float" value="2.094395" />
+  </multiply>
+  <combine3 name="pigment" type="color3">
+    <input name="in1" type="float" nodename="hue" />
+    <input name="in2" type="float" value="0.86" />
+    <input name="in3" type="float" value="0.72" />
+  </combine3>
+  <position name="point" type="vector3">
+    <input name="space" type="string" value="object" />
+  </position>
+  <bump name="relief" type="vector3">
+    <input name="height" type="float" nodename="cloud" />
+    <input name="scale" type="float" value="0.008" />
+  </bump>
+  <sin name="sound" type="float">
+    <input name="in" type="float" nodename="phase" />
+  </sin>
+  <multiply name="sway" type="float">
+    <input name="in1" type="float" nodename="sound" />
+    <input name="in2" type="float" value="0.14" />
+  </multiply>
+  <add name="tide" type="float">
+    <input name="in1" type="float" nodename="cloud" />
+    <input name="in2" type="float" nodename="sway" />
+  </add>
+</materialx>

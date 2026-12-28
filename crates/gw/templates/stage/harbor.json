@@ -1,0 +1,8 @@
+{"version":2,"frames":[
+  {"ticks":0,"expect":{"/tick":0,"/angle":0}},
+  {"ticks":90,"expect":{"/angle":90,"/gust":false}},
+  {"ticks":30,"click":[504,315]},
+  {"ticks":90,"expect":{"/tick":210,"/angle":330,"/gust":true}},
+  {"ticks":30,"events":[{"event":"key","code":"Space","down":true}]},
+  {"ticks":120,"events":[{"event":"key","code":"Space","down":false}],"expect":{"/tick":360,"/angle":120,"/gust":false}}
+]}
